@@ -1,0 +1,50 @@
+{
+  "source": "train-4/weights/best.pt",
+  "source_names": {
+    "0": "0",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4"
+  },
+  "labels": [
+    "Ball",
+    "Ball in Basket",
+    "Player",
+    "Basket",
+    "Player Shooting"
+  ],
+  "input": "RGB float32 NCHW /255, centered letterbox pad=114",
+  "output": "[1,9,N]: cx,cy,w,h and 5 class probabilities; no objectness",
+  "sha256": "ac3f2034153889d2eea3015de3574d5d87ed3b4c0c07fb560d15595e85d8b0ab",
+  "checks": [
+    {
+      "size": 320,
+      "output_shape": [
+        1,
+        9,
+        2100
+      ],
+      "max_abs_error": 0.00223541259765625
+    },
+    {
+      "size": 480,
+      "output_shape": [
+        1,
+        9,
+        4725
+      ],
+      "max_abs_error": 0.002197265625
+    },
+    {
+      "size": 640,
+      "output_shape": [
+        1,
+        9,
+        8400
+      ],
+      "max_abs_error": 0.0018768310546875
+    }
+  ],
+  "class_mapping_basis": "Existing project mapping checked against training validation label images; source class names are numeric; no data.yaml supplied."
+}

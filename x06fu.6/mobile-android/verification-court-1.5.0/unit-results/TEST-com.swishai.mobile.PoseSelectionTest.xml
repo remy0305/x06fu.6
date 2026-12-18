@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.PoseSelectionTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:55:22" hostname="DESKTOP-UBE3S3C" time="0.015">
+  <properties/>
+  <testcase name="occludedBallIsUnknownNotMiss" classname="com.swishai.mobile.PoseSelectionTest" time="0.001"/>
+  <testcase name="freshMissDoesNotShowPreviousMade" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="ambiguousSidesAreUnknown" classname="com.swishai.mobile.PoseSelectionTest" time="0.002"/>
+  <testcase name="missingHoopCannotClaimMade" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="unknownNumericValuesNeverShowNan" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="leftHandNearBallIsChosen" classname="com.swishai.mobile.PoseSelectionTest" time="0.008"/>
+  <testcase name="unreliableJointsNeverCreateAngles" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="nonFiniteCoordinatesNeverCreateAngles" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="raisedRightArmIsChosen" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="confirmedReleaseIsKeptWithoutInventingFlightAngle" classname="com.swishai.mobile.PoseSelectionTest" time="0.002"/>
+  <testcase name="poseRunsOnlyWhenOneDisplayNeedsIt" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <testcase name="normalAnglesAndFlightAngleRemainSeparate" classname="com.swishai.mobile.PoseSelectionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

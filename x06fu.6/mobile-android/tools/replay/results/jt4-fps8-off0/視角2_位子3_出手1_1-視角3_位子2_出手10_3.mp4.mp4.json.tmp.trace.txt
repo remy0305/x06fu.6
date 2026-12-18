@@ -1,0 +1,955 @@
+0.000 IDLE ball=- rim=- pose=nobody
+0.125 IDLE ball=- rim=- pose=nobody
+0.250 IDLE ball=424,203,0.30 rim=- pose=nobody
+0.375 IDLE ball=- rim=- pose=nobody
+0.500 IDLE ball=- rim=- pose=nobody
+0.625 IDLE ball=- rim=- pose=nobody
+0.750 IDLE ball=- rim=- pose=sh=213 hip=179 torso=35 hand=-
+0.875 IDLE ball=- rim=- pose=sh=221 hip=182 torso=39 hand=-
+1.000 IDLE ball=- rim=- pose=sh=216 hip=183 torso=34 hand=-
+1.125 IDLE ball=439,196,0.53 rim=- pose=sh=216 hip=183 torso=35 hand=1.09
+1.250 IDLE ball=- rim=- pose=sh=218 hip=184 torso=37 hand=-
+1.375 FLIGHT ball=437,200,0.29 rim=- pose=sh=218 hip=183 torso=39 hand=1.29
+1.500 FLIGHT ball=- rim=- pose=sh=211 hip=179 torso=34 hand=-
+1.625 FLIGHT ball=438,232,0.50 rim=- pose=sh=211 hip=181 torso=35 hand=1.52
+1.750 FLIGHT ball=- rim=- pose=sh=210 hip=180 torso=31 hand=-
+1.875 FLIGHT ball=436,196,0.24 rim=- pose=sh=206 hip=179 torso=27 hand=1.79
+2.000 FLIGHT ball=436,192,0.59 rim=- pose=sh=192 hip=179 torso=14 hand=3.36
+2.125 FLIGHT ball=436,193,0.68 rim=- pose=sh=193 hip=186 torso=8 hand=7.29
+2.250 FLIGHT ball=- rim=- pose=sh=210 hip=189 torso=26 hand=-
+2.375 FLIGHT ball=- rim=- pose=sh=211 hip=195 torso=21 hand=-
+2.500 FLIGHT ball=437,239,0.54 rim=- pose=sh=215 hip=195 torso=22 hand=2.64
+2.625 FLIGHT ball=- rim=- pose=sh=208 hip=193 torso=18 hand=-
+2.750 FLIGHT ball=437,211,0.61 rim=- pose=sh=210 hip=193 torso=19 hand=1.59
+2.875 FLIGHT ball=- rim=- pose=sh=220 hip=194 torso=30 hand=-
+3.000 FLIGHT ball=- rim=- pose=sh=221 hip=193 torso=30 hand=-
+3.125 FLIGHT ball=- rim=- pose=sh=221 hip=196 torso=27 hand=-
+3.250 FLIGHT ball=461,216,0.47 rim=- pose=sh=216 hip=190 torso=26 hand=0.80
+3.375 FLIGHT ball=- rim=- pose=sh=214 hip=190 torso=25 hand=-
+3.500 IDLE ball=- rim=- pose=sh=212 hip=184 torso=29 hand=-
+3.625 IDLE ball=- rim=- pose=sh=210 hip=181 torso=31 hand=-
+3.750 IDLE ball=- rim=- pose=sh=209 hip=179 torso=31 hand=-
+3.875 FLIGHT ball=446,204,0.27 rim=- pose=sh=208 hip=181 torso=28 hand=1.26
+4.000 FLIGHT ball=- rim=- pose=sh=211 hip=186 torso=26 hand=-
+4.125 FLIGHT ball=- rim=- pose=sh=216 hip=190 torso=27 hand=-
+4.250 FLIGHT ball=- rim=- pose=sh=218 hip=189 torso=29 hand=-
+4.375 FLIGHT ball=- rim=- pose=sh=214 hip=189 torso=27 hand=-
+4.500 FLIGHT ball=425,124,0.16 rim=- pose=sh=204 hip=180 torso=25 hand=4.29
+4.625 FLIGHT ball=- rim=- pose=sh=205 hip=178 torso=27 hand=-
+4.750 FLIGHT ball=379,87,0.74 rim=265,121,283,137 pose=sh=207 hip=180 torso=27 hand=5.90
+4.875 FLIGHT ball=355,77,0.39 rim=265,121,283,137 pose=sh=217 hip=191 torso=26 hand=7.10
+5.000 FLIGHT ball=337,75,0.50 rim=265,121,283,137 pose=sh=213 hip=186 torso=28 hand=6.95
+5.125 FLIGHT ball=323,77,0.50 rim=265,121,283,137 pose=sh=200 hip=181 torso=22 hand=7.97
+5.250 FLIGHT ball=305,86,0.49 rim=265,121,283,137 pose=sh=202 hip=190 torso=12 hand=15.92
+5.375 FLIGHT ball=290,100,0.65 rim=265,121,283,137 pose=sh=210 hip=189 torso=23 hand=8.90
+5.500 FLIGHT ball=276,118,0.23 rim=265,121,283,137 pose=sh=211 hip=188 torso=24 hand=8.38
+5.625 FLIGHT ball=- rim=265,121,283,137 pose=sh=212 hip=188 torso=25 hand=-
+5.750 FLIGHT ball=- rim=265,121,283,137 pose=sh=212 hip=191 torso=21 hand=-
+5.875 FLIGHT ball=276,131,0.42 rim=265,121,283,137 pose=sh=215 hip=191 torso=25 hand=7.76
+6.000 FLIGHT ball=- rim=265,121,283,137 pose=sh=215 hip=191 torso=25 hand=-
+6.125 FLIGHT ball=- rim=265,121,283,137 pose=sh=219 hip=193 torso=27 hand=-
+6.250 JUDGED ball=272,152,0.18 rim=265,121,283,137 pose=sh=219 hip=196 torso=24 hand=7.55
+6.375 JUDGED ball=- rim=265,121,283,137 pose=sh=218 hip=196 torso=23 hand=-
+6.500 JUDGED ball=- rim=265,121,283,138 pose=sh=219 hip=195 torso=24 hand=-
+6.625 JUDGED ball=271,208,0.19 rim=265,120,283,138 pose=sh=221 hip=195 torso=26 hand=5.88
+6.750 JUDGED ball=- rim=265,120,283,138 pose=sh=213 hip=199 torso=16 hand=-
+6.875 IDLE ball=- rim=265,121,283,138 pose=sh=212 hip=205 torso=10 hand=-
+7.000 IDLE ball=- rim=266,121,282,138 pose=sh=213 hip=202 torso=13 hand=-
+7.125 IDLE ball=- rim=266,121,282,138 pose=sh=217 hip=200 torso=19 hand=-
+7.250 IDLE ball=- rim=266,121,282,138 pose=sh=214 hip=199 torso=17 hand=-
+7.375 IDLE ball=271,170,0.22 rim=266,121,282,138 pose=sh=214 hip=196 torso=18 hand=7.50
+7.500 IDLE ball=- rim=266,121,282,138 pose=sh=211 hip=195 torso=17 hand=-
+7.625 IDLE ball=368,190,0.20 rim=267,121,282,138 pose=sh=211 hip=192 torso=19 hand=2.25
+7.750 IDLE ball=265,117,0.16 rim=267,121,282,138 pose=sh=207 hip=191 torso=16 hand=9.01
+7.875 IDLE ball=265,117,0.19 rim=267,121,282,138 pose=sh=209 hip=192 torso=18 hand=8.29
+8.000 IDLE ball=265,117,0.18 rim=267,121,282,138 pose=sh=209 hip=193 torso=16 hand=7.95
+8.125 IDLE ball=- rim=267,121,282,138 pose=sh=205 hip=186 torso=19 hand=-
+8.250 IDLE ball=- rim=267,121,282,138 pose=sh=210 hip=189 torso=22 hand=-
+8.375 IDLE ball=271,185,0.23 rim=267,121,282,138 pose=sh=209 hip=190 torso=19 hand=4.09
+8.500 IDLE ball=- rim=267,121,282,138 pose=sh=205 hip=187 torso=19 hand=-
+8.625 IDLE ball=265,117,0.17 rim=267,121,282,138 pose=sh=201 hip=186 torso=17 hand=6.00
+8.750 IDLE ball=- rim=267,121,282,139 pose=sh=203 hip=187 torso=17 hand=-
+8.875 FLIGHT ball=271,200,0.54 rim=267,121,282,139 pose=sh=209 hip=188 torso=22 hand=2.78
+9.000 FLIGHT ball=- rim=267,121,282,139 pose=nobody
+9.125 FLIGHT ball=- rim=267,121,282,139 pose=nobody
+9.250 FLIGHT ball=- rim=267,121,282,138 pose=nobody
+9.375 FLIGHT ball=- rim=267,121,282,138 pose=nobody
+9.500 FLIGHT ball=272,208,0.34 rim=267,121,282,138 pose=nobody
+9.625 FLIGHT ball=325,184,0.27 rim=267,121,282,138 pose=nobody
+9.750 FLIGHT ball=265,117,0.24 rim=267,121,282,138 pose=nobody
+9.875 JUDGED ball=273,195,0.55 rim=267,121,282,139 pose=nobody
+10.000 JUDGED ball=273,199,0.51 rim=267,121,282,139 pose=nobody
+10.125 JUDGED ball=265,117,0.25 rim=267,121,282,139 pose=nobody
+10.250 JUDGED ball=- rim=267,121,283,139 pose=nobody
+10.375 JUDGED ball=- rim=267,122,283,139 pose=nobody
+10.500 IDLE ball=- rim=267,122,283,139 pose=nobody
+10.625 IDLE ball=- rim=267,122,283,139 pose=nobody
+10.750 IDLE ball=- rim=267,122,283,139 pose=nobody
+10.875 IDLE ball=- rim=267,122,283,139 pose=nobody
+11.000 IDLE ball=- rim=267,122,283,139 pose=nobody
+11.125 IDLE ball=- rim=267,122,283,139 pose=nobody
+11.250 IDLE ball=- rim=267,122,283,139 pose=nobody
+11.375 IDLE ball=- rim=267,123,283,139 pose=nobody
+11.500 IDLE ball=- rim=267,123,284,139 pose=nobody
+11.625 IDLE ball=- rim=267,123,284,139 pose=nobody
+11.750 IDLE ball=- rim=266,123,284,139 pose=nobody
+11.875 IDLE ball=- rim=266,123,284,139 pose=nobody
+12.000 IDLE ball=- rim=266,123,284,139 pose=nobody
+12.125 IDLE ball=- rim=265,123,284,139 pose=nobody
+12.250 IDLE ball=- rim=265,123,283,139 pose=nobody
+12.375 IDLE ball=- rim=265,123,283,139 pose=nobody
+12.500 IDLE ball=- rim=265,123,283,139 pose=nobody
+12.625 IDLE ball=- rim=265,123,283,139 pose=nobody
+12.750 IDLE ball=- rim=265,123,283,139 pose=nobody
+12.875 IDLE ball=- rim=264,123,283,139 pose=nobody
+13.000 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.125 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.250 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.375 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.500 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.625 IDLE ball=- rim=264,122,283,139 pose=nobody
+13.750 IDLE ball=388,114,0.44 rim=264,122,283,139 pose=nobody
+13.875 IDLE ball=368,100,0.32 rim=264,122,283,139 pose=nobody
+14.000 IDLE ball=- rim=264,122,283,139 pose=nobody
+14.125 IDLE ball=- rim=264,122,283,139 pose=nobody
+14.250 IDLE ball=321,94,0.17 rim=264,122,283,139 pose=nobody
+14.375 IDLE ball=304,104,0.73 rim=264,122,283,139 pose=nobody
+14.500 IDLE ball=286,118,0.66 rim=264,122,283,139 pose=nobody
+14.625 IDLE ball=- rim=264,122,283,139 pose=nobody
+14.750 IDLE ball=276,145,0.61 rim=264,122,283,139 pose=nobody
+14.875 IDLE ball=273,169,0.15 rim=263,122,283,140 pose=nobody
+15.000 IDLE ball=- rim=263,122,283,140 pose=nobody
+15.125 IDLE ball=266,233,0.10 rim=264,122,283,140 pose=nobody
+15.250 IDLE ball=267,210,0.47 rim=265,122,283,140 pose=nobody
+15.375 IDLE ball=- rim=265,122,283,140 pose=nobody
+15.500 IDLE ball=267,167,0.62 rim=265,122,283,140 pose=nobody
+15.625 IDLE ball=269,159,0.57 rim=266,123,283,140 pose=nobody
+15.750 IDLE ball=271,152,0.11 rim=266,123,283,140 pose=nobody
+15.875 IDLE ball=270,155,0.72 rim=266,123,283,141 pose=nobody
+16.000 IDLE ball=272,169,0.68 rim=265,123,283,142 pose=nobody
+16.125 IDLE ball=275,190,0.55 rim=265,123,283,142 pose=nobody
+16.250 IDLE ball=276,225,0.74 rim=266,123,283,141 pose=nobody
+16.375 IDLE ball=- rim=266,123,283,141 pose=nobody
+16.500 IDLE ball=- rim=266,123,283,141 pose=nobody
+16.625 IDLE ball=281,231,0.79 rim=266,123,283,141 pose=nobody
+16.750 IDLE ball=283,210,0.84 rim=266,123,283,140 pose=nobody
+16.875 IDLE ball=286,200,0.58 rim=266,123,283,140 pose=nobody
+17.000 IDLE ball=383,254,0.17 rim=266,123,283,140 pose=nobody
+17.125 IDLE ball=288,166,0.18 rim=266,123,283,140 pose=nobody
+17.250 IDLE ball=- rim=266,123,283,140 pose=nobody
+17.375 IDLE ball=- rim=266,123,283,140 pose=nobody
+17.500 IDLE ball=- rim=266,123,283,140 pose=nobody
+17.625 IDLE ball=288,166,0.21 rim=266,123,283,140 pose=nobody
+17.750 IDLE ball=- rim=266,123,283,140 pose=nobody
+17.875 IDLE ball=- rim=- pose=nobody
+18.000 IDLE ball=- rim=- pose=nobody
+18.125 IDLE ball=- rim=- pose=nobody
+18.250 IDLE ball=- rim=- pose=nobody
+18.375 IDLE ball=- rim=- pose=nobody
+18.500 IDLE ball=- rim=- pose=nobody
+18.625 IDLE ball=- rim=- pose=nobody
+18.750 IDLE ball=- rim=- pose=nobody
+18.875 IDLE ball=408,237,0.37 rim=290,169,305,186 pose=nobody
+19.000 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.125 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.250 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.375 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.500 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.625 IDLE ball=- rim=290,169,305,186 pose=sh=177 hip=228 torso=49 hand=-
+19.750 IDLE ball=- rim=290,169,305,186 pose=nobody
+19.875 IDLE ball=- rim=290,169,305,186 pose=nobody
+20.000 IDLE ball=- rim=290,169,305,186 pose=sh=171 hip=222 torso=48 hand=-
+20.125 IDLE ball=- rim=290,169,305,186 pose=nobody
+20.250 IDLE ball=- rim=290,169,305,186 pose=sh=173 hip=223 torso=49 hand=-
+20.375 IDLE ball=- rim=290,169,305,186 pose=sh=168 hip=218 torso=48 hand=-
+20.500 IDLE ball=- rim=290,169,305,186 pose=nobody
+20.625 IDLE ball=- rim=290,169,305,186 pose=nobody
+20.750 IDLE ball=- rim=290,169,305,186 pose=nobody
+20.875 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.000 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.125 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.250 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.375 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.500 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.625 IDLE ball=213,265,0.15 rim=290,169,306,186 pose=nobody
+21.750 IDLE ball=- rim=290,169,306,186 pose=nobody
+21.875 IDLE ball=- rim=290,169,306,186 pose=nobody
+22.000 IDLE ball=391,149,0.29 rim=290,169,306,186 pose=nobody
+22.125 IDLE ball=379,145,0.47 rim=290,169,306,186 pose=nobody
+22.250 IDLE ball=362,143,0.73 rim=290,170,305,186 pose=nobody
+22.375 IDLE ball=346,145,0.45 rim=290,170,306,186 pose=nobody
+22.500 IDLE ball=- rim=290,170,306,186 pose=nobody
+22.625 IDLE ball=- rim=290,170,306,186 pose=nobody
+22.750 IDLE ball=- rim=290,170,306,186 pose=nobody
+22.875 IDLE ball=- rim=290,170,306,186 pose=nobody
+23.000 IDLE ball=- rim=290,170,306,186 pose=nobody
+23.125 IDLE ball=315,254,0.56 rim=290,170,306,186 pose=nobody
+23.250 IDLE ball=- rim=290,170,306,186 pose=nobody
+23.375 IDLE ball=327,242,0.53 rim=290,170,306,186 pose=nobody
+23.500 IDLE ball=335,221,0.63 rim=290,170,306,186 pose=nobody
+23.625 IDLE ball=- rim=290,170,306,186 pose=nobody
+23.750 IDLE ball=351,198,0.60 rim=289,170,306,186 pose=nobody
+23.875 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.000 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.125 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.250 IDLE ball=392,235,0.67 rim=289,170,306,186 pose=nobody
+24.375 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.500 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.625 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.750 IDLE ball=- rim=289,170,306,186 pose=nobody
+24.875 IDLE ball=- rim=289,170,305,187 pose=nobody
+25.000 IDLE ball=- rim=289,170,306,187 pose=nobody
+25.125 IDLE ball=- rim=289,170,306,187 pose=sh=232 hip=265 torso=33 hand=-
+25.250 IDLE ball=191,217,0.16 rim=289,170,306,187 pose=sh=216 hip=243 torso=26 hand=10.61
+25.375 IDLE ball=539,253,0.62 rim=289,170,306,187 pose=sh=189 hip=228 torso=39 hand=1.18
+25.500 IDLE ball=571,310,0.41 rim=289,170,306,187 pose=sh=185 hip=225 torso=40 hand=2.46
+25.625 IDLE ball=599,302,0.49 rim=289,170,306,187 pose=sh=181 hip=225 torso=42 hand=2.21
+25.750 IDLE ball=191,217,0.16 rim=289,170,306,187 pose=sh=194 hip=236 torso=41 hand=9.39
+25.875 IDLE ball=- rim=289,170,306,187 pose=sh=205 hip=235 torso=32 hand=-
+26.000 IDLE ball=- rim=289,170,306,187 pose=nobody
+26.125 IDLE ball=- rim=266,122,281,138 pose=nobody
+26.250 IDLE ball=- rim=266,122,281,138 pose=nobody
+26.375 IDLE ball=190,216,0.18 rim=266,122,281,138 pose=nobody
+26.500 IDLE ball=- rim=266,122,281,138 pose=nobody
+26.625 IDLE ball=- rim=266,122,281,138 pose=nobody
+26.750 IDLE ball=- rim=266,122,281,138 pose=nobody
+26.875 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.000 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.125 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.250 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.375 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.500 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.625 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.750 IDLE ball=- rim=266,122,281,138 pose=nobody
+27.875 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.000 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.125 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.250 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.375 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.500 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.625 IDLE ball=189,217,0.16 rim=266,122,281,138 pose=nobody
+28.750 IDLE ball=- rim=266,122,281,138 pose=nobody
+28.875 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.000 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.125 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.250 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.375 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.500 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.625 IDLE ball=- rim=266,122,281,138 pose=nobody
+29.750 IDLE ball=189,217,0.16 rim=266,122,281,138 pose=nobody
+29.875 IDLE ball=- rim=266,122,281,138 pose=nobody
+30.000 IDLE ball=- rim=266,122,281,138 pose=nobody
+30.125 IDLE ball=- rim=266,122,281,138 pose=nobody
+30.250 IDLE ball=- rim=266,122,281,139 pose=nobody
+30.375 IDLE ball=- rim=266,122,281,139 pose=nobody
+30.500 IDLE ball=189,217,0.18 rim=266,122,281,139 pose=nobody
+30.625 IDLE ball=- rim=266,122,281,139 pose=nobody
+30.750 IDLE ball=- rim=266,122,281,139 pose=nobody
+30.875 IDLE ball=- rim=266,122,281,139 pose=nobody
+31.000 IDLE ball=- rim=266,122,281,139 pose=nobody
+31.125 IDLE ball=530,209,0.31 rim=266,122,281,139 pose=nobody
+31.250 IDLE ball=189,216,0.17 rim=266,122,281,139 pose=nobody
+31.375 IDLE ball=- rim=266,122,281,139 pose=nobody
+31.500 IDLE ball=- rim=266,122,281,139 pose=nobody
+31.625 IDLE ball=- rim=266,122,281,139 pose=nobody
+31.750 IDLE ball=189,217,0.16 rim=266,122,281,139 pose=nobody
+31.875 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.000 IDLE ball=497,215,0.19 rim=266,122,281,139 pose=nobody
+32.125 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.250 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.375 IDLE ball=189,217,0.19 rim=266,122,281,139 pose=nobody
+32.500 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.625 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.750 IDLE ball=- rim=266,122,281,139 pose=nobody
+32.875 IDLE ball=189,217,0.15 rim=266,122,281,139 pose=nobody
+33.000 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.125 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.250 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.375 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.500 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.625 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.750 IDLE ball=- rim=266,122,281,139 pose=nobody
+33.875 IDLE ball=- rim=266,122,281,139 pose=nobody
+34.000 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.125 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.250 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.375 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.500 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.625 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.750 IDLE ball=- rim=266,123,281,139 pose=nobody
+34.875 IDLE ball=- rim=266,123,281,139 pose=nobody
+35.000 IDLE ball=378,101,0.47 rim=266,123,281,139 pose=nobody
+35.125 IDLE ball=- rim=266,123,281,139 pose=nobody
+35.250 IDLE ball=- rim=266,123,281,139 pose=nobody
+35.375 IDLE ball=- rim=266,123,281,139 pose=nobody
+35.500 IDLE ball=310,102,0.45 rim=266,123,281,139 pose=nobody
+35.625 IDLE ball=- rim=266,123,281,139 pose=nobody
+35.750 IDLE ball=288,122,0.62 rim=266,123,281,139 pose=nobody
+35.875 IDLE ball=304,118,0.73 rim=266,123,281,139 pose=nobody
+36.000 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.125 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.250 IDLE ball=348,137,0.30 rim=266,123,281,139 pose=nobody
+36.375 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.500 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.625 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.750 IDLE ball=- rim=266,123,281,139 pose=nobody
+36.875 IDLE ball=- rim=266,123,281,139 pose=nobody
+37.000 IDLE ball=- rim=266,123,281,139 pose=nobody
+37.125 IDLE ball=- rim=266,123,281,139 pose=nobody
+37.250 IDLE ball=- rim=266,123,281,140 pose=nobody
+37.375 IDLE ball=189,218,0.18 rim=266,123,281,140 pose=nobody
+37.500 IDLE ball=- rim=266,123,281,140 pose=nobody
+37.625 IDLE ball=- rim=266,123,281,140 pose=nobody
+37.750 IDLE ball=- rim=266,123,281,140 pose=nobody
+37.875 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.000 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.125 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.250 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.375 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.500 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.625 IDLE ball=- rim=266,123,281,140 pose=nobody
+38.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+38.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+39.875 IDLE ball=361,102,0.66 rim=266,124,281,140 pose=nobody
+40.000 IDLE ball=343,98,0.43 rim=266,124,281,140 pose=nobody
+40.125 IDLE ball=330,99,0.52 rim=266,124,281,140 pose=nobody
+40.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+40.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+40.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+40.625 IDLE ball=293,149,0.15 rim=266,124,281,140 pose=nobody
+40.750 IDLE ball=- rim=266,124,281,141 pose=nobody
+40.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+41.000 IDLE ball=- rim=266,124,281,142 pose=nobody
+41.125 IDLE ball=324,197,0.51 rim=266,124,281,141 pose=nobody
+41.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+41.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+41.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+41.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+41.750 IDLE ball=383,151,0.64 rim=266,124,281,141 pose=nobody
+41.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.000 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+42.750 IDLE ball=497,189,0.18 rim=266,124,281,141 pose=nobody
+42.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+43.000 IDLE ball=526,220,0.38 rim=266,124,281,141 pose=nobody
+43.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+43.250 IDLE ball=534,220,0.12 rim=266,124,281,141 pose=nobody
+43.375 IDLE ball=- rim=266,124,281,141 pose=sh=189 hip=198 torso=30 hand=-
+43.500 IDLE ball=541,194,0.19 rim=266,124,281,141 pose=sh=183 hip=195 torso=22 hand=1.33
+43.625 IDLE ball=544,201,0.13 rim=266,124,281,141 pose=sh=184 hip=195 torso=19 hand=0.89
+43.750 IDLE ball=548,228,0.63 rim=- pose=sh=178 hip=188 torso=18 hand=1.39
+43.875 IDLE ball=- rim=- pose=sh=177 hip=184 torso=16 hand=-
+44.000 IDLE ball=- rim=- pose=nobody
+44.125 IDLE ball=- rim=266,123,280,141 pose=nobody
+44.250 IDLE ball=- rim=266,123,280,141 pose=nobody
+44.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+44.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+44.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+44.750 IDLE ball=- rim=266,124,281,141 pose=nobody
+44.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+45.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+46.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+47.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.625 IDLE ball=189,218,0.17 rim=266,124,281,140 pose=nobody
+48.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+48.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+49.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+49.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+49.250 IDLE ball=189,218,0.17 rim=266,124,281,140 pose=nobody
+49.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+49.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+49.625 IDLE ball=353,99,0.37 rim=266,124,281,140 pose=nobody
+49.750 IDLE ball=190,218,0.19 rim=266,124,281,140 pose=nobody
+49.875 IDLE ball=316,99,0.23 rim=266,124,281,140 pose=nobody
+50.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+50.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+50.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+50.375 IDLE ball=274,144,0.41 rim=266,124,281,140 pose=nobody
+50.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+50.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+50.750 IDLE ball=- rim=266,124,281,142 pose=nobody
+50.875 IDLE ball=292,215,0.37 rim=266,124,281,141 pose=nobody
+51.000 IDLE ball=- rim=266,124,281,141 pose=nobody
+51.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+51.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+51.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+51.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+51.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+51.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+51.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.000 IDLE ball=347,208,0.34 rim=266,124,281,140 pose=nobody
+52.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.625 IDLE ball=367,182,0.25 rim=266,124,281,140 pose=nobody
+52.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+52.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.125 IDLE ball=381,204,0.38 rim=266,124,281,140 pose=nobody
+53.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+53.750 IDLE ball=189,218,0.19 rim=266,124,281,140 pose=nobody
+53.875 IDLE ball=189,218,0.17 rim=266,124,281,140 pose=nobody
+54.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.500 IDLE ball=189,218,0.17 rim=266,124,281,140 pose=nobody
+54.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+54.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.000 IDLE ball=189,218,0.21 rim=266,124,281,140 pose=nobody
+55.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.625 IDLE ball=189,218,0.18 rim=266,124,281,140 pose=nobody
+55.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+55.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.125 IDLE ball=189,218,0.19 rim=266,124,281,140 pose=nobody
+56.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+56.750 IDLE ball=189,218,0.16 rim=266,124,281,140 pose=nobody
+56.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.250 IDLE ball=189,218,0.15 rim=266,124,281,140 pose=nobody
+57.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+57.875 IDLE ball=189,218,0.15 rim=266,124,281,140 pose=nobody
+58.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+58.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+58.250 IDLE ball=305,110,0.29 rim=266,124,281,140 pose=nobody
+58.375 IDLE ball=285,125,0.67 rim=266,124,281,140 pose=nobody
+58.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+58.625 IDLE ball=315,147,0.24 rim=266,124,281,140 pose=nobody
+58.750 IDLE ball=334,170,0.08 rim=266,124,281,141 pose=nobody
+58.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.000 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.750 IDLE ball=- rim=266,124,281,141 pose=nobody
+59.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.000 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.750 IDLE ball=- rim=266,124,281,141 pose=nobody
+60.875 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.000 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.125 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.250 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.375 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.500 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.625 IDLE ball=- rim=266,124,281,141 pose=nobody
+61.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+61.875 IDLE ball=531,213,0.30 rim=266,124,281,140 pose=nobody
+62.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.625 IDLE ball=494,214,0.18 rim=266,124,281,140 pose=nobody
+62.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+62.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+63.625 IDLE ball=- rim=267,124,281,140 pose=nobody
+63.750 IDLE ball=- rim=267,124,281,140 pose=nobody
+63.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.000 IDLE ball=- rim=267,124,281,140 pose=nobody
+64.125 IDLE ball=- rim=267,124,281,140 pose=nobody
+64.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+64.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+65.750 IDLE ball=383,114,0.42 rim=266,124,281,140 pose=nobody
+65.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+66.000 IDLE ball=343,98,0.38 rim=266,124,281,140 pose=nobody
+66.125 IDLE ball=330,98,0.42 rim=266,124,281,140 pose=nobody
+66.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+66.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+66.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+66.625 IDLE ball=277,115,0.58 rim=266,124,281,140 pose=nobody
+66.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+66.875 IDLE ball=283,111,0.51 rim=266,124,281,140 pose=nobody
+67.000 IDLE ball=288,116,0.59 rim=266,124,281,140 pose=nobody
+67.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+67.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+67.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+67.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+67.625 IDLE ball=188,221,0.17 rim=266,124,281,140 pose=nobody
+67.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+67.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.125 IDLE ball=188,221,0.19 rim=266,124,281,140 pose=nobody
+68.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+68.750 IDLE ball=188,221,0.24 rim=266,124,281,140 pose=nobody
+68.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.125 IDLE ball=327,210,0.18 rim=266,124,281,140 pose=nobody
+69.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.625 IDLE ball=334,180,0.21 rim=266,124,281,140 pose=nobody
+69.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+69.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.250 IDLE ball=188,220,0.25 rim=266,124,281,140 pose=nobody
+70.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+70.750 IDLE ball=188,220,0.23 rim=265,124,281,140 pose=nobody
+70.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.000 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.375 IDLE ball=188,220,0.21 rim=265,124,281,140 pose=nobody
+71.500 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.625 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+71.875 IDLE ball=189,220,0.17 rim=265,124,281,140 pose=nobody
+72.000 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.375 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.500 IDLE ball=188,220,0.18 rim=265,124,281,140 pose=nobody
+72.625 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+72.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.000 IDLE ball=188,220,0.16 rim=265,124,281,140 pose=nobody
+73.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.375 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.500 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.625 IDLE ball=188,220,0.19 rim=265,124,281,140 pose=nobody
+73.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+73.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.000 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.125 IDLE ball=189,220,0.20 rim=265,124,281,140 pose=nobody
+74.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.375 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.500 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.625 IDLE ball=- rim=265,124,281,140 pose=nobody
+74.750 IDLE ball=189,220,0.19 rim=265,124,281,140 pose=nobody
+74.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+75.000 IDLE ball=- rim=265,124,281,140 pose=nobody
+75.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+75.250 IDLE ball=189,220,0.18 rim=265,124,281,140 pose=nobody
+75.375 IDLE ball=377,97,0.32 rim=265,124,281,140 pose=nobody
+75.500 IDLE ball=356,89,0.20 rim=265,124,281,140 pose=nobody
+75.625 IDLE ball=343,87,0.41 rim=265,124,281,140 pose=nobody
+75.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+75.875 IDLE ball=308,100,0.51 rim=265,124,281,140 pose=nobody
+76.000 IDLE ball=290,115,0.46 rim=265,124,281,140 pose=nobody
+76.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+76.250 IDLE ball=293,114,0.71 rim=265,124,281,140 pose=nobody
+76.375 IDLE ball=303,113,0.69 rim=265,124,281,140 pose=nobody
+76.500 IDLE ball=- rim=265,124,281,140 pose=nobody
+76.625 IDLE ball=321,126,0.58 rim=265,124,281,140 pose=nobody
+76.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+76.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.000 IDLE ball=360,203,0.09 rim=265,124,281,140 pose=nobody
+77.125 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.375 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.500 IDLE ball=189,220,0.17 rim=265,124,281,140 pose=nobody
+77.625 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.750 IDLE ball=- rim=265,124,281,140 pose=nobody
+77.875 IDLE ball=- rim=265,124,281,140 pose=nobody
+78.000 IDLE ball=- rim=265,124,281,140 pose=nobody
+78.125 IDLE ball=189,220,0.15 rim=265,124,281,140 pose=nobody
+78.250 IDLE ball=- rim=265,124,281,140 pose=nobody
+78.375 IDLE ball=491,263,0.31 rim=265,124,281,140 pose=sh=179 hip=208 torso=28 hand=2.11
+78.500 IDLE ball=507,240,0.22 rim=265,124,281,140 pose=sh=181 hip=210 torso=29 hand=1.27
+78.625 IDLE ball=- rim=265,124,281,140 pose=sh=183 hip=215 torso=32 hand=-
+78.750 IDLE ball=540,198,0.46 rim=265,124,281,140 pose=sh=184 hip=218 torso=33 hand=0.90
+78.875 IDLE ball=- rim=266,124,281,140 pose=sh=185 hip=220 torso=35 hand=-
+79.000 IDLE ball=- rim=266,124,281,140 pose=sh=187 hip=224 torso=37 hand=-
+79.125 IDLE ball=603,248,0.39 rim=266,124,281,140 pose=sh=187 hip=225 torso=38 hand=0.81
+79.250 IDLE ball=625,291,0.42 rim=266,124,281,140 pose=sh=186 hip=225 torso=39 hand=1.86
+79.375 IDLE ball=- rim=266,124,281,140 pose=sh=186 hip=227 torso=41 hand=-
+79.500 IDLE ball=- rim=266,124,281,140 pose=sh=186 hip=228 torso=41 hand=-
+79.625 IDLE ball=- rim=266,124,281,140 pose=sh=186 hip=225 torso=39 hand=-
+79.750 IDLE ball=- rim=266,124,281,140 pose=sh=186 hip=227 torso=40 hand=-
+79.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+80.750 IDLE ball=- rim=266,124,281,140 pose=sh=130 hip=182 torso=50 hand=-
+80.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.000 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.125 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.250 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.375 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.500 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.625 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.750 IDLE ball=- rim=266,124,281,140 pose=nobody
+81.875 IDLE ball=- rim=266,124,281,140 pose=nobody
+82.000 IDLE ball=- rim=266,124,281,140 pose=sh=184 hip=203 torso=27 hand=-
+82.125 IDLE ball=- rim=266,124,281,140 pose=sh=181 hip=202 torso=26 hand=-
+82.250 IDLE ball=- rim=266,124,281,140 pose=sh=179 hip=199 torso=25 hand=-
+82.375 IDLE ball=- rim=266,124,281,140 pose=sh=171 hip=195 torso=27 hand=-
+82.500 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=197 torso=23 hand=-
+82.625 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=204 torso=28 hand=-
+82.750 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=203 torso=27 hand=-
+82.875 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=204 torso=28 hand=-
+83.000 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=204 torso=27 hand=-
+83.125 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=203 torso=27 hand=-
+83.250 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=201 torso=25 hand=-
+83.375 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=200 torso=25 hand=-
+83.500 IDLE ball=- rim=266,124,281,140 pose=sh=176 hip=199 torso=23 hand=-
+83.625 IDLE ball=485,207,0.22 rim=266,124,281,140 pose=sh=176 hip=200 torso=23 hand=0.93
+83.750 IDLE ball=484,220,0.20 rim=266,124,281,140 pose=sh=176 hip=200 torso=23 hand=1.21
+83.875 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=199 torso=24 hand=-
+84.000 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=198 torso=23 hand=-
+84.125 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=198 torso=23 hand=-
+84.250 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=197 torso=22 hand=-
+84.375 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=196 torso=20 hand=-
+84.500 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=196 torso=21 hand=-
+84.625 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=196 torso=21 hand=-
+84.750 IDLE ball=- rim=266,124,281,140 pose=sh=176 hip=196 torso=20 hand=-
+84.875 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=195 torso=20 hand=-
+85.000 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=194 torso=19 hand=-
+85.125 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=195 torso=20 hand=-
+85.250 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=194 torso=20 hand=-
+85.375 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=194 torso=19 hand=-
+85.500 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=192 torso=17 hand=-
+85.625 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=192 torso=18 hand=-
+85.750 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=192 torso=17 hand=-
+85.875 IDLE ball=- rim=266,124,281,140 pose=sh=174 hip=192 torso=17 hand=-
+86.000 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=193 torso=17 hand=-
+86.125 IDLE ball=- rim=266,124,281,140 pose=sh=176 hip=193 torso=17 hand=-
+86.250 IDLE ball=- rim=266,124,281,140 pose=sh=178 hip=195 torso=17 hand=-
+86.375 IDLE ball=- rim=266,124,281,140 pose=sh=178 hip=196 torso=18 hand=-
+86.500 IDLE ball=- rim=266,124,281,140 pose=sh=175 hip=194 torso=19 hand=-
+86.625 IDLE ball=- rim=266,124,281,140 pose=sh=168 hip=188 torso=18 hand=-
+86.750 IDLE ball=- rim=266,124,281,140 pose=sh=166 hip=185 torso=19 hand=-
+86.875 FLIGHT ball=382,111,0.65 rim=266,124,281,140 pose=sh=168 hip=187 torso=19 hand=3.80
+87.000 FLIGHT ball=364,99,0.25 rim=266,124,281,140 pose=sh=173 hip=193 torso=19 hand=4.16
+87.125 FLIGHT ball=- rim=266,124,281,140 pose=sh=175 hip=193 torso=18 hand=-
+87.250 FLIGHT ball=- rim=266,124,281,140 pose=sh=175 hip=192 torso=17 hand=-
+87.375 FLIGHT ball=- rim=266,124,281,140 pose=sh=175 hip=192 torso=18 hand=-
+87.500 FLIGHT ball=297,108,0.56 rim=266,124,281,140 pose=sh=174 hip=191 torso=17 hand=9.01
+87.625 FLIGHT ball=283,119,0.69 rim=266,124,281,140 pose=sh=174 hip=191 torso=17 hand=9.64
+87.750 FLIGHT ball=- rim=266,124,281,140 pose=sh=175 hip=192 torso=17 hand=-
+87.875 FLIGHT ball=263,120,0.37 rim=266,124,281,140 pose=sh=175 hip=191 torso=16 hand=9.64
+88.000 JUDGED ball=254,127,0.32 rim=266,124,281,140 pose=sh=175 hip=191 torso=16 hand=10.19
+88.125 JUDGED ball=- rim=266,124,281,140 pose=sh=175 hip=192 torso=16 hand=-
+88.250 JUDGED ball=256,141,0.47 rim=266,124,281,140 pose=sh=175 hip=193 torso=17 hand=9.94
+88.375 JUDGED ball=257,158,0.57 rim=266,124,281,141 pose=sh=176 hip=193 torso=17 hand=10.41
+88.500 JUDGED ball=- rim=266,124,281,141 pose=sh=176 hip=194 torso=17 hand=-
+88.625 IDLE ball=260,204,0.49 rim=265,124,281,141 pose=sh=177 hip=195 torso=17 hand=9.40
+88.750 IDLE ball=- rim=265,124,281,141 pose=sh=179 hip=196 torso=16 hand=-
+88.875 IDLE ball=189,218,0.09 rim=265,124,281,141 pose=sh=180 hip=197 torso=17 hand=12.21
+89.000 IDLE ball=189,218,0.12 rim=265,124,281,141 pose=sh=179 hip=196 torso=17 hand=11.84
+89.125 IDLE ball=- rim=265,124,281,141 pose=sh=177 hip=196 torso=18 hand=-
+89.250 IDLE ball=- rim=265,124,281,141 pose=sh=177 hip=196 torso=18 hand=-
+89.375 IDLE ball=- rim=265,124,281,141 pose=sh=179 hip=198 torso=19 hand=-
+89.500 IDLE ball=262,167,0.58 rim=266,124,281,141 pose=sh=179 hip=198 torso=19 hand=5.70
+89.625 IDLE ball=- rim=266,124,281,141 pose=sh=179 hip=200 torso=20 hand=-
+89.750 IDLE ball=261,197,0.49 rim=266,124,281,140 pose=sh=179 hip=199 torso=20 hand=4.68
+89.875 IDLE ball=262,228,0.46 rim=266,123,281,140 pose=sh=178 hip=199 torso=20 hand=4.62
+90.000 IDLE ball=- rim=266,123,281,140 pose=sh=179 hip=201 torso=22 hand=-
+90.125 IDLE ball=263,219,0.68 rim=266,123,281,140 pose=sh=179 hip=201 torso=22 hand=3.60
+90.250 IDLE ball=263,202,0.59 rim=266,123,281,140 pose=sh=179 hip=203 torso=24 hand=2.78
+90.375 IDLE ball=- rim=266,123,281,140 pose=sh=183 hip=207 torso=24 hand=-
+90.500 IDLE ball=262,198,0.31 rim=266,123,281,140 pose=sh=182 hip=206 torso=24 hand=1.52
+90.625 IDLE ball=263,202,0.74 rim=266,123,281,140 pose=sh=182 hip=207 torso=26 hand=1.26
+90.750 IDLE ball=- rim=266,123,281,140 pose=sh=182 hip=210 torso=28 hand=-
+90.875 IDLE ball=262,252,0.27 rim=266,123,281,140 pose=sh=181 hip=210 torso=28 hand=2.78
+91.000 IDLE ball=264,253,0.40 rim=266,123,281,139 pose=sh=182 hip=212 torso=29 hand=2.09
+91.125 IDLE ball=- rim=266,123,281,139 pose=sh=185 hip=218 torso=32 hand=-
+91.250 IDLE ball=266,227,0.29 rim=266,122,281,139 pose=sh=190 hip=222 torso=31 hand=1.17
+91.375 IDLE ball=274,244,0.64 rim=266,122,281,139 pose=sh=191 hip=223 torso=31 hand=0.64
+91.500 IDLE ball=- rim=266,122,281,139 pose=sh=191 hip=222 torso=30 hand=-
+91.625 IDLE ball=- rim=266,122,281,139 pose=sh=191 hip=223 torso=32 hand=-
+91.750 IDLE ball=304,218,0.43 rim=266,122,282,139 pose=sh=190 hip=223 torso=33 hand=0.38
+91.875 IDLE ball=- rim=266,122,282,139 pose=sh=189 hip=223 torso=33 hand=-
+92.000 IDLE ball=341,201,0.62 rim=266,122,282,139 pose=sh=186 hip=222 torso=35 hand=0.33
+92.125 IDLE ball=357,214,0.14 rim=266,122,282,139 pose=sh=186 hip=223 torso=36 hand=0.12
+92.250 IDLE ball=- rim=266,122,282,139 pose=sh=186 hip=223 torso=37 hand=-
+92.375 IDLE ball=- rim=266,122,282,139 pose=sh=185 hip=223 torso=39 hand=-
+92.500 IDLE ball=- rim=266,122,282,139 pose=sh=185 hip=224 torso=39 hand=-
+92.625 IDLE ball=- rim=266,122,282,139 pose=sh=185 hip=223 torso=38 hand=-
+92.750 IDLE ball=358,213,0.37 rim=266,122,282,139 pose=sh=183 hip=223 torso=39 hand=0.23
+92.875 IDLE ball=- rim=266,122,282,139 pose=sh=184 hip=223 torso=39 hand=-
+93.000 IDLE ball=- rim=266,122,282,139 pose=sh=184 hip=223 torso=38 hand=-
+93.125 IDLE ball=- rim=266,122,282,139 pose=sh=184 hip=220 torso=36 hand=-
+93.250 IDLE ball=377,220,0.65 rim=266,122,282,139 pose=sh=183 hip=219 torso=36 hand=0.26
+93.375 IDLE ball=- rim=266,122,282,139 pose=sh=183 hip=219 torso=35 hand=-
+93.500 IDLE ball=- rim=266,122,282,139 pose=sh=183 hip=218 torso=34 hand=-
+93.625 IDLE ball=- rim=266,122,282,139 pose=sh=182 hip=215 torso=33 hand=-
+93.750 IDLE ball=- rim=266,122,282,139 pose=sh=182 hip=214 torso=32 hand=-
+93.875 IDLE ball=- rim=266,122,282,139 pose=sh=182 hip=214 torso=31 hand=-
+94.000 IDLE ball=- rim=267,122,282,139 pose=sh=177 hip=209 torso=31 hand=-
+94.125 IDLE ball=451,184,0.38 rim=267,122,282,139 pose=sh=175 hip=206 torso=30 hand=0.17
+94.250 IDLE ball=- rim=267,122,282,139 pose=sh=176 hip=208 torso=31 hand=-
+94.375 IDLE ball=460,188,0.36 rim=267,122,282,139 pose=sh=177 hip=208 torso=30 hand=0.02
+94.500 IDLE ball=456,192,0.43 rim=267,122,282,139 pose=sh=178 hip=208 torso=30 hand=0.01
+94.625 IDLE ball=- rim=267,122,282,139 pose=sh=178 hip=209 torso=30 hand=-
+94.750 IDLE ball=- rim=267,122,282,139 pose=sh=178 hip=208 torso=30 hand=-
+94.875 IDLE ball=- rim=267,122,282,139 pose=sh=178 hip=207 torso=29 hand=-
+95.000 IDLE ball=- rim=267,122,282,138 pose=sh=178 hip=206 torso=27 hand=-
+95.125 IDLE ball=- rim=267,122,282,138 pose=sh=178 hip=206 torso=28 hand=-
+95.250 IDLE ball=- rim=267,122,282,138 pose=sh=177 hip=205 torso=27 hand=-
+95.375 IDLE ball=- rim=267,122,282,138 pose=sh=177 hip=204 torso=26 hand=-
+95.500 IDLE ball=- rim=267,122,282,138 pose=sh=177 hip=203 torso=26 hand=-
+95.625 IDLE ball=- rim=267,122,282,138 pose=sh=177 hip=203 torso=26 hand=-
+95.750 IDLE ball=- rim=267,122,282,138 pose=sh=176 hip=201 torso=24 hand=-
+95.875 IDLE ball=- rim=267,122,282,138 pose=sh=176 hip=201 torso=24 hand=-
+96.000 IDLE ball=- rim=267,122,282,138 pose=sh=176 hip=201 torso=24 hand=-
+96.125 IDLE ball=- rim=268,122,282,138 pose=sh=175 hip=198 torso=22 hand=-
+96.250 IDLE ball=- rim=268,122,282,138 pose=sh=175 hip=198 torso=22 hand=-
+96.375 IDLE ball=- rim=268,122,282,138 pose=sh=175 hip=198 torso=22 hand=-
+96.500 IDLE ball=- rim=268,122,282,138 pose=sh=174 hip=196 torso=22 hand=-
+96.625 IDLE ball=- rim=268,122,282,138 pose=sh=174 hip=195 torso=21 hand=-
+96.750 IDLE ball=- rim=268,122,282,138 pose=sh=174 hip=196 torso=22 hand=-
+96.875 IDLE ball=- rim=268,122,282,138 pose=sh=176 hip=197 torso=20 hand=-
+97.000 IDLE ball=- rim=268,122,282,138 pose=sh=177 hip=197 torso=20 hand=-
+97.125 IDLE ball=- rim=268,122,282,138 pose=sh=178 hip=197 torso=19 hand=-
+97.250 IDLE ball=- rim=268,122,283,138 pose=sh=178 hip=195 torso=18 hand=-
+97.375 IDLE ball=- rim=268,122,283,138 pose=sh=177 hip=196 torso=19 hand=-
+97.500 IDLE ball=- rim=268,122,283,138 pose=sh=176 hip=195 torso=18 hand=-
+97.625 IDLE ball=- rim=268,122,283,138 pose=sh=175 hip=194 torso=18 hand=-
+97.750 IDLE ball=- rim=268,122,283,138 pose=sh=174 hip=194 torso=19 hand=-
+97.875 IDLE ball=- rim=268,122,283,138 pose=sh=174 hip=194 torso=19 hand=-
+98.000 IDLE ball=- rim=268,122,283,138 pose=sh=175 hip=193 torso=18 hand=-
+98.125 IDLE ball=- rim=268,122,283,138 pose=sh=175 hip=193 torso=18 hand=-
+98.250 IDLE ball=- rim=268,122,283,138 pose=sh=173 hip=191 torso=18 hand=-
+98.375 IDLE ball=- rim=268,122,283,138 pose=sh=173 hip=192 torso=18 hand=-
+98.500 IDLE ball=- rim=268,122,283,138 pose=sh=174 hip=192 torso=18 hand=-
+98.625 IDLE ball=- rim=268,122,283,138 pose=sh=174 hip=192 torso=18 hand=-
+98.750 IDLE ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=-
+98.875 IDLE ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=16 hand=-
+99.000 IDLE ball=- rim=267,122,283,138 pose=sh=174 hip=190 torso=16 hand=-
+99.125 IDLE ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=-
+99.250 IDLE ball=- rim=267,122,283,138 pose=sh=175 hip=192 torso=17 hand=-
+99.375 IDLE ball=- rim=267,122,283,138 pose=sh=178 hip=195 torso=17 hand=-
+99.500 IDLE ball=- rim=267,122,283,138 pose=sh=177 hip=194 torso=18 hand=-
+99.625 IDLE ball=- rim=267,122,283,138 pose=sh=175 hip=194 torso=19 hand=-
+99.750 IDLE ball=- rim=267,122,283,138 pose=sh=168 hip=187 torso=18 hand=-
+99.875 IDLE ball=- rim=267,122,283,138 pose=sh=165 hip=185 torso=20 hand=-
+100.000 FLIGHT ball=383,108,0.68 rim=267,122,283,138 pose=sh=168 hip=187 torso=19 hand=2.99
+100.125 FLIGHT ball=368,100,0.48 rim=267,122,283,138 pose=sh=172 hip=191 torso=18 hand=4.21
+100.250 FLIGHT ball=351,93,0.16 rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=6.14
+100.375 FLIGHT ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=18 hand=-
+100.500 FLIGHT ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=-
+100.625 FLIGHT ball=- rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=-
+100.750 FLIGHT ball=283,121,0.25 rim=267,122,283,138 pose=sh=174 hip=191 torso=17 hand=9.55
+100.875 FLIGHT ball=- rim=267,122,283,138 pose=sh=173 hip=190 torso=16 hand=-
+101.000 FLIGHT ball=- rim=267,122,283,138 pose=sh=173 hip=190 torso=16 hand=-
+101.125 FLIGHT ball=- rim=267,122,283,138 pose=sh=174 hip=190 torso=16 hand=-
+101.250 FLIGHT ball=- rim=267,122,283,138 pose=sh=174 hip=190 torso=16 hand=-
+101.375 JUDGED ball=258,140,0.32 rim=267,122,283,138 pose=sh=175 hip=190 torso=15 hand=10.78
+101.500 JUDGED ball=258,158,0.41 rim=267,122,283,139 pose=sh=175 hip=191 torso=16 hand=10.87
+101.625 JUDGED ball=- rim=267,122,283,139 pose=sh=176 hip=193 torso=16 hand=-
+101.750 JUDGED ball=261,205,0.35 rim=267,122,283,139 pose=sh=176 hip=194 torso=17 hand=9.45
+101.875 JUDGED ball=262,222,0.37 rim=267,122,283,139 pose=sh=178 hip=194 torso=16 hand=9.39
+102.000 IDLE ball=- rim=267,122,283,139 pose=sh=179 hip=196 torso=16 hand=-
+102.125 IDLE ball=260,184,0.16 rim=267,122,283,139 pose=sh=178 hip=196 torso=17 hand=7.44
+102.250 IDLE ball=261,172,0.54 rim=267,122,283,139 pose=sh=177 hip=195 torso=18 hand=6.96
+102.375 IDLE ball=- rim=267,122,283,139 pose=sh=178 hip=196 torso=18 hand=-
+102.500 IDLE ball=261,165,0.60 rim=267,122,283,139 pose=sh=178 hip=197 torso=19 hand=6.55
+102.625 IDLE ball=261,171,0.56 rim=267,122,283,139 pose=sh=177 hip=196 torso=19 hand=6.34
+102.750 IDLE ball=- rim=267,122,283,139 pose=sh=179 hip=199 torso=20 hand=-
+102.875 IDLE ball=260,208,0.62 rim=267,122,283,139 pose=sh=178 hip=199 torso=20 hand=4.97
+103.000 IDLE ball=260,241,0.14 rim=267,122,283,139 pose=sh=178 hip=200 torso=21 hand=4.89
+103.125 IDLE ball=- rim=267,122,283,139 pose=sh=180 hip=202 torso=22 hand=-
+103.250 IDLE ball=260,213,0.62 rim=267,122,283,139 pose=sh=179 hip=201 torso=22 hand=4.08
+103.375 IDLE ball=258,200,0.61 rim=267,122,283,139 pose=sh=180 hip=204 torso=24 hand=3.36
+103.500 IDLE ball=- rim=267,122,283,139 pose=sh=181 hip=207 torso=26 hand=-
+103.625 IDLE ball=256,198,0.45 rim=267,122,283,139 pose=sh=181 hip=207 torso=26 hand=2.40
+103.750 IDLE ball=257,211,0.71 rim=267,122,283,139 pose=sh=182 hip=210 torso=28 hand=1.89
+103.875 IDLE ball=- rim=267,122,283,139 pose=sh=182 hip=213 torso=30 hand=-
+104.000 IDLE ball=- rim=267,122,283,139 pose=sh=182 hip=212 torso=29 hand=-
+104.125 IDLE ball=254,251,0.56 rim=267,122,283,139 pose=sh=183 hip=215 torso=31 hand=2.40
+104.250 IDLE ball=- rim=267,122,283,139 pose=sh=189 hip=223 torso=33 hand=-
+104.375 IDLE ball=252,229,0.79 rim=267,122,283,139 pose=sh=190 hip=224 torso=32 hand=0.54
+104.500 IDLE ball=- rim=267,122,283,139 pose=sh=191 hip=228 torso=34 hand=-
+104.625 IDLE ball=258,269,0.47 rim=267,122,283,139 pose=sh=192 hip=229 torso=35 hand=1.09
+104.750 IDLE ball=264,233,0.74 rim=267,122,283,139 pose=sh=190 hip=229 torso=37 hand=0.24
+104.875 IDLE ball=271,210,0.63 rim=267,122,283,139 pose=sh=189 hip=227 torso=38 hand=0.26
+105.000 IDLE ball=290,199,0.16 rim=267,122,283,139 pose=sh=189 hip=227 torso=38 hand=0.16
+105.125 IDLE ball=301,199,0.27 rim=267,122,283,139 pose=sh=189 hip=229 torso=41 hand=0.05
+105.250 IDLE ball=338,208,0.57 rim=267,122,283,139 pose=sh=188 hip=231 torso=43 hand=0.20
+105.375 IDLE ball=361,213,0.15 rim=267,122,283,139 pose=sh=187 hip=229 torso=42 hand=0.05
+105.500 IDLE ball=- rim=267,122,283,139 pose=sh=188 hip=230 torso=43 hand=-
+105.625 IDLE ball=- rim=267,122,283,139 pose=sh=188 hip=230 torso=43 hand=-
+105.750 IDLE ball=- rim=267,122,283,139 pose=sh=186 hip=229 torso=44 hand=-
+105.875 IDLE ball=191,217,0.15 rim=267,122,283,139 pose=sh=186 hip=229 torso=43 hand=4.62
+106.000 IDLE ball=- rim=267,122,283,139 pose=sh=186 hip=229 torso=43 hand=-
+106.125 IDLE ball=- rim=267,122,283,139 pose=sh=187 hip=230 torso=43 hand=-
+106.250 IDLE ball=- rim=267,122,283,139 pose=sh=185 hip=227 torso=42 hand=-
+106.375 IDLE ball=- rim=267,122,283,139 pose=sh=182 hip=224 torso=41 hand=-
+106.500 IDLE ball=- rim=267,122,283,139 pose=sh=182 hip=223 torso=41 hand=-
+106.625 IDLE ball=- rim=267,122,283,139 pose=sh=181 hip=223 torso=42 hand=-
+106.750 IDLE ball=- rim=267,122,283,139 pose=sh=180 hip=222 torso=42 hand=-
+106.875 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=219 torso=41 hand=-
+107.000 IDLE ball=- rim=267,122,283,139 pose=sh=178 hip=219 torso=41 hand=-
+107.125 IDLE ball=- rim=267,122,283,139 pose=sh=179 hip=219 torso=40 hand=-
+107.250 IDLE ball=- rim=267,122,283,139 pose=sh=178 hip=217 torso=39 hand=-
+107.375 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=215 torso=37 hand=-
+107.500 IDLE ball=- rim=267,122,283,139 pose=sh=176 hip=214 torso=36 hand=-
+107.625 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=213 torso=35 hand=-
+107.750 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=213 torso=35 hand=-
+107.875 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=211 torso=33 hand=-
+108.000 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=211 torso=33 hand=-
+108.125 IDLE ball=- rim=267,122,283,139 pose=sh=178 hip=211 torso=33 hand=-
+108.250 IDLE ball=- rim=267,122,283,139 pose=sh=178 hip=211 torso=33 hand=-
+108.375 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=209 torso=31 hand=-
+108.500 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=207 torso=30 hand=-
+108.625 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=206 torso=29 hand=-
+108.750 IDLE ball=- rim=267,122,283,139 pose=sh=177 hip=205 torso=29 hand=-
+108.875 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=203 torso=28 hand=-
+109.000 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=202 torso=27 hand=-
+109.125 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=202 torso=26 hand=-
+109.250 IDLE ball=- rim=267,122,283,139 pose=sh=176 hip=202 torso=26 hand=-
+109.375 IDLE ball=- rim=267,122,283,139 pose=sh=176 hip=202 torso=26 hand=-
+109.500 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=200 torso=25 hand=-
+109.625 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=200 torso=25 hand=-
+109.750 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=201 torso=25 hand=-
+109.875 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=199 torso=24 hand=-
+110.000 IDLE ball=- rim=267,122,283,139 pose=sh=174 hip=198 torso=24 hand=-
+110.125 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=197 torso=22 hand=-
+110.250 IDLE ball=- rim=267,122,283,139 pose=sh=175 hip=198 torso=23 hand=-
+110.375 IDLE ball=- rim=268,122,283,139 pose=sh=175 hip=197 torso=22 hand=-
+110.500 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=196 torso=21 hand=-
+110.625 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=196 torso=21 hand=-
+110.750 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=195 torso=21 hand=-
+110.875 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=195 torso=21 hand=-
+111.000 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=194 torso=20 hand=-
+111.125 IDLE ball=- rim=268,122,283,139 pose=sh=173 hip=193 torso=19 hand=-
+111.250 IDLE ball=- rim=268,122,283,139 pose=sh=173 hip=191 torso=17 hand=-
+111.375 IDLE ball=- rim=268,122,283,139 pose=sh=173 hip=192 torso=18 hand=-
+111.500 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=192 torso=17 hand=-
+111.625 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=191 torso=17 hand=-
+111.750 IDLE ball=- rim=268,122,283,139 pose=sh=173 hip=191 torso=17 hand=-
+111.875 IDLE ball=- rim=268,122,283,139 pose=sh=173 hip=191 torso=18 hand=-
+112.000 IDLE ball=- rim=268,122,283,139 pose=sh=174 hip=192 torso=17 hand=-
+112.125 IDLE ball=- rim=268,122,283,139 pose=sh=176 hip=193 torso=17 hand=-
+112.250 IDLE ball=- rim=268,122,283,139 pose=sh=175 hip=193 torso=18 hand=-
+112.375 IDLE ball=- rim=268,122,283,139 pose=sh=172 hip=192 torso=19 hand=-
+112.500 IDLE ball=- rim=268,122,283,139 pose=sh=167 hip=186 torso=18 hand=-
+112.625 IDLE ball=- rim=268,122,283,139 pose=sh=164 hip=184 torso=19 hand=-
+112.750 FLIGHT ball=388,112,0.54 rim=268,122,283,139 pose=sh=166 hip=184 torso=18 hand=2.76
+112.875 FLIGHT ball=371,100,0.37 rim=268,122,283,139 pose=sh=169 hip=187 torso=17 hand=4.09
+113.000 FLIGHT ball=- rim=268,122,283,139 pose=sh=173 hip=190 torso=16 hand=-
+113.125 FLIGHT ball=342,89,0.37 rim=268,122,283,139 pose=sh=173 hip=190 torso=16 hand=7.30
+113.250 FLIGHT ball=- rim=268,122,283,139 pose=sh=174 hip=191 torso=16 hand=-
+113.375 FLIGHT ball=307,99,0.21 rim=268,122,283,139 pose=sh=173 hip=190 torso=16 hand=9.10
+113.500 FLIGHT ball=292,113,0.54 rim=268,122,283,139 pose=sh=173 hip=190 torso=16 hand=9.36
+113.625 FLIGHT ball=- rim=268,122,283,139 pose=sh=173 hip=190 torso=17 hand=-
+113.750 FLIGHT ball=280,112,0.58 rim=268,122,283,139 pose=sh=173 hip=190 torso=16 hand=9.36
+113.875 FLIGHT ball=276,111,0.53 rim=268,122,283,139 pose=sh=173 hip=189 torso=16 hand=9.15
+114.000 FLIGHT ball=- rim=268,122,283,139 pose=sh=173 hip=189 torso=16 hand=-
+114.125 FLIGHT ball=269,122,0.46 rim=268,122,283,139 pose=sh=174 hip=189 torso=16 hand=9.68
+114.250 FLIGHT ball=- rim=268,122,283,139 pose=sh=174 hip=190 torso=16 hand=-
+114.375 FLIGHT ball=- rim=268,122,283,139 pose=sh=175 hip=191 torso=15 hand=-
+114.500 JUDGED ball=255,171,0.19 rim=268,122,283,139 pose=sh=177 hip=193 torso=15 hand=11.12
+114.625 JUDGED ball=251,193,0.36 rim=268,122,283,139 pose=sh=178 hip=194 torso=16 hand=10.53
+114.750 JUDGED ball=- rim=268,122,283,139 pose=sh=178 hip=195 torso=16 hand=-
+114.875 JUDGED ball=238,204,0.41 rim=268,122,283,139 pose=sh=177 hip=194 torso=16 hand=9.87
+115.000 JUDGED ball=230,183,0.38 rim=268,122,283,139 pose=sh=177 hip=195 torso=17 hand=10.06
+115.125 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=195 torso=17 hand=-
+115.250 IDLE ball=- rim=268,122,283,139 pose=sh=177 hip=195 torso=17 hand=-
+115.375 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=195 torso=17 hand=-
+115.500 IDLE ball=- rim=268,122,283,139 pose=sh=177 hip=196 torso=18 hand=-
+115.625 IDLE ball=186,172,0.56 rim=268,122,283,139 pose=sh=177 hip=196 torso=19 hand=9.06
+115.750 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=197 torso=19 hand=-
+115.875 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=197 torso=19 hand=-
+116.000 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=197 torso=19 hand=-
+116.125 IDLE ball=193,218,0.16 rim=268,122,283,139 pose=sh=179 hip=199 torso=20 hand=5.71
+116.250 IDLE ball=- rim=268,122,283,139 pose=sh=178 hip=198 torso=21 hand=-
+116.375 IDLE ball=- rim=268,122,283,139 pose=sh=179 hip=200 torso=22 hand=-
+116.500 IDLE ball=109,194,0.20 rim=268,122,283,139 pose=sh=179 hip=201 torso=22 hand=7.10
+116.625 IDLE ball=- rim=268,122,283,139 pose=sh=180 hip=202 torso=23 hand=-
+116.750 IDLE ball=- rim=268,122,283,139 pose=sh=181 hip=203 torso=22 hand=-
+116.875 IDLE ball=69,232,0.36 rim=268,122,283,139 pose=sh=181 hip=201 torso=22 hand=6.27
+117.000 IDLE ball=55,258,0.28 rim=268,122,283,139 pose=sh=183 hip=201 torso=19 hand=7.90
+117.125 IDLE ball=45,238,0.12 rim=268,122,283,139 pose=nobody
+117.250 IDLE ball=- rim=266,123,284,138 pose=nobody
+117.375 IDLE ball=12,220,0.33 rim=266,123,284,138 pose=sh=185 hip=212 torso=28 hand=3.96
+117.500 IDLE ball=- rim=266,123,284,138 pose=sh=184 hip=213 torso=29 hand=-
+117.625 IDLE ball=- rim=266,123,284,138 pose=sh=182 hip=212 torso=31 hand=-
+117.750 IDLE ball=- rim=266,123,284,138 pose=nobody
+117.875 IDLE ball=- rim=267,123,284,138 pose=nobody
+118.000 IDLE ball=- rim=267,122,284,138 pose=nobody
+118.125 IDLE ball=- rim=267,122,284,138 pose=nobody
+118.250 IDLE ball=- rim=267,122,283,138 pose=nobody
+118.375 IDLE ball=- rim=267,122,283,138 pose=nobody
+118.500 IDLE ball=- rim=267,122,283,138 pose=nobody
+118.625 IDLE ball=- rim=268,122,283,138 pose=nobody
+118.750 IDLE ball=- rim=268,122,283,138 pose=nobody
+118.875 IDLE ball=- rim=268,122,283,138 pose=nobody
+119.000 IDLE ball=- rim=268,122,283,138 pose=nobody
+119.125 IDLE ball=- rim=268,122,283,139 pose=nobody
+119.250 IDLE ball=- rim=268,122,283,139 pose=nobody

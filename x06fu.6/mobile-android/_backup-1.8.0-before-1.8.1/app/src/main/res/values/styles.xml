@@ -1,0 +1,10 @@
+<resources>
+    <style name="IslandTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#2871BC</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#3071BF</item>
+        <item name="android:navigationBarColor">#3071BF</item>
+        <item name="android:windowBackground">#3071BF</item>
+    </style>
+</resources>

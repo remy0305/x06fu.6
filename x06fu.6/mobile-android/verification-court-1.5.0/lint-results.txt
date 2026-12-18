@@ -1,0 +1,108 @@
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:9: Warning: Expecting android:screenOrientation="unspecified" or "fullSensor" for this activity so the user can use the application in any orientation and provide a great experience on Chrome OS devices [LockedOrientationActivity]
+        <activity android:name=".TrainingHistoryActivity" android:exported="false" android:screenOrientation="portrait" />
+                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:11: Warning: Expecting android:screenOrientation="unspecified" or "fullSensor" for this activity so the user can use the application in any orientation and provide a great experience on Chrome OS devices [LockedOrientationActivity]
+        <activity android:name=".IslandHomeActivity" android:exported="true" android:screenOrientation="portrait">
+                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "LockedOrientationActivity":
+   The <activity> element should not be locked to any orientation so that
+   users can take advantage of the multi-window environments and larger
+   screens available on Android. To fix the issue, consider declaring the
+   corresponding activity element with `screenOrientation="unspecified"`or
+   fullSensor attribute.
+
+   https://developer.android.com/topic/arc/window-management
+
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:9: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
+        <activity android:name=".TrainingHistoryActivity" android:exported="false" android:screenOrientation="portrait" />
+                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:10: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
+        <activity android:name=".MainActivity" android:exported="false" android:screenOrientation="fullSensor" android:configChanges="orientation|screenSize|keyboardHidden" />
+                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:11: Warning: Should not restrict activity to fixed orientation. This may not be suitable for different form factors, causing the app to be letterboxed. [DiscouragedApi]
+        <activity android:name=".IslandHomeActivity" android:exported="true" android:screenOrientation="portrait">
+                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DiscouragedApi":
+   Discouraged APIs are allowed and are not deprecated, but they may be unfit
+   for common use (e.g. due to slow performance or subtle behavior).
+
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\AndroidManifest.xml:7: Warning: The attribute android:allowBackup is deprecated from Android 12 and higher and may be removed in future versions. Consider adding the attribute android:dataExtractionRules specifying an @xml resource which configures cloud backups and device transfers on Android 12 and higher. [DataExtractionRules]
+    <application android:label="SwishAI 練球小島" android:icon="@drawable/island_icon" android:theme="@style/IslandTheme" android:allowBackup="false" android:supportsRtl="true">
+                                                                                                                                           ~~~~~
+
+   Explanation for issues of type "DataExtractionRules":
+   Before Android 12, the attributes android:allowBackup and
+   android:fullBackupContent were used to configure all forms of backup,
+   including cloud backups, device-to-device transfers and adb backup.
+
+   In Android 12 and higher, these attributes have been deprecated and will
+   only apply to cloud backups. You should instead use the attribute
+   android:dataExtractionRules, specifying an @xml resource that configures
+   which files to back up, for cloud backups and for device-to-device
+   transfers, separately. If your minSdkVersion supports older versions,
+   you'll still want to specify an android:fullBackupContent resource if the
+   default behavior is not right for your app.
+
+   https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   https://goo.gle/DataExtractionRules
+
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\CourtMapView.java:19: Warning: Avoid object allocations during draw/layout operations (preallocate and reuse instead) [DrawAllocation]
+        canvas.drawLine(-.9f,1.2f,.9f,1.2f,paint);canvas.drawCircle(0,1.575f,.225f,paint);canvas.drawLine(-6.6f,0,-6.6f,2.99f,paint);canvas.drawLine(6.6f,0,6.6f,2.99f,paint);canvas.drawArc(new RectF(-6.75f,1.575f-6.75f,6.75f,1.575f+6.75f),12.1f,155.8f,false,paint);
+                                                                                                                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DrawAllocation":
+   You should avoid allocating objects during a drawing or layout operation.
+   These are called frequently, so a smooth UI can be interrupted by garbage
+   collection pauses caused by the object allocations.
+
+   The way this is generally handled is to allocate the needed objects up
+   front and to reuse them for each drawing operation.
+
+   Some methods allocate memory on your behalf (such as Bitmap.create), and
+   these should be handled in the same way.
+
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\CourtMapView.java:9: Warning: Custom view CourtMapView is missing constructor used by tools: (Context) or (Context,AttributeSet) or (Context,AttributeSet,int) [ViewConstructor]
+public final class CourtMapView extends View {
+                   ~~~~~~~~~~~~
+
+   Explanation for issues of type "ViewConstructor":
+   Some layout tools (such as the Android layout editor) need to find a
+   constructor with one of the following signatures:
+   * View(Context context)
+   * View(Context context, AttributeSet attrs)
+   * View(Context context, AttributeSet attrs, int defStyle)
+
+   If your custom view needs to perform initialization which does not apply
+   when used in a layout editor, you can surround the given code with a check
+   to see if View#isInEditMode() is false, since that method will return false
+   at runtime but true within a user interface editor.
+
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\CourtCalibrationDialog.java:19: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        CheckBox standard=new CheckBox(c);standard.setText("確認是 FIBA 矩形禁區：寬 4.90 公尺、深 5.80 公尺");standard.setTextColor(IslandUi.INK);body.addView(standard);
+                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\MainActivity.java:387: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        goalReadout.setText("本輪目標："+trainingProgress.goal().description()+"\n實際訓練 "+TrainingGoal.duration(trainingProgress.elapsed(SystemClock.elapsedRealtime()))+(trainingProgress.reachedMs()>=0?"  ✓ 已達標 · 加練中":""));
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\MainActivity.java:560: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        if(backendSwitch!=null){backendSwitch.setText("引擎："+(selectedBackend.equals("NCNN_FP16_CPU")?"NCNN FP16 CPU（416）":"ONNX CPU（自動尺寸）")+"　點擊切換");backendSwitch.setEnabled(!trainingBusy&&!session.analyzing()&&!session.isLoading()&&Arrays.asList(Build.SUPPORTED_ABIS).contains("arm64-v8a"));}
+                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\app\src\main\java\com\swishai\mobile\MainActivity.java:563: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        if(session.isLoading()){status.setText("正在載入 YOLO 與 MediaPipe，完成後才能開始…");return;}
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+0 errors, 12 warnings

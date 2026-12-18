@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.BallArcTest" tests="28" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:55:22" hostname="DESKTOP-UBE3S3C" time="0.014">
+  <properties/>
+  <testcase name="nearlyStationaryJitterStillRejected" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="insufficientTimeRejected" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="shortNearHoopApproachHasThreeObservedPoints" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="rejectionReasonExplainsMissingHoop" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="jitterRejected" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="heldBallPrefixDoesNotHideFlight" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="shortApproachRejectsStraightPassAndMotionAway" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="cleanFourPointSuffixCanRecoverAfterOutlier" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="approachEndingTooLowOrApexBelowHoopIsNotShot" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="alignedShotCanCountWithoutPoseOrInventedAngle" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="upwardParabolaProvidesEvidenceWithoutPose" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="fourRisingSamplesCanConfirm" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="modestRiseWithWeakerCurvatureAccepted" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="shortApproachRejectsOcclusionAndJitter" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="smallerVisibleRiseCanConfirm" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="insufficientFramesRejected" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="alignedShortFlightDoesNotNeedHorizontalApproach" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="flightFirstSeenAboveHoopStillCounts" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="gapRejected" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="threeRisingRimHeightPointsCanEstablishShortAttempt" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="shortOcclusionWithinContinuousFlightAccepted" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="continuousFlightOnlyCountsOnce" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="missingHoopIsUnconfirmed" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="dribbleBelowHoopRejected" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="fiveIrregularSamplesCanConfirm" classname="com.swishai.mobile.BallArcTest" time="0.001"/>
+  <testcase name="wrongCurvatureRejected" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="alignedStraightPassAndDistantVerticalMotionAreRejected" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <testcase name="straightLineIsNotAParabola" classname="com.swishai.mobile.BallArcTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

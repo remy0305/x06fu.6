@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.CourtCalibrationTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-10-19T14:55:22" hostname="DESKTOP-UBE3S3C" time="0.008">
+  <properties/>
+  <testcase name="collinearCornersRejected" classname="com.swishai.mobile.CourtCalibrationTest" time="0.002"/>
+  <testcase name="mapsPaintCornersAndInteriorToFloor" classname="com.swishai.mobile.CourtCalibrationTest" time="0.003"/>
+  <testcase name="crossedCornersRejected" classname="com.swishai.mobile.CourtCalibrationTest" time="0.001"/>
+  <testcase name="nonFiniteCornerRejected" classname="com.swishai.mobile.CourtCalibrationTest" time="0.0"/>
+  <testcase name="rejectsOutsideImageAndBeyondHalfCourt" classname="com.swishai.mobile.CourtCalibrationTest" time="0.0"/>
+  <testcase name="tinyPaintRejected" classname="com.swishai.mobile.CourtCalibrationTest" time="0.0"/>
+  <testcase name="handlesPerspectiveAndReversedImageWinding" classname="com.swishai.mobile.CourtCalibrationTest" time="0.001"/>
+  <testcase name="missingCornerRejected" classname="com.swishai.mobile.CourtCalibrationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

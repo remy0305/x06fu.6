@@ -1,0 +1,112 @@
+two_score_three_miss.mp4	25s	exit=0
+{"video":"TWO_SC~1.MP4","fps":8.00,"offset":0.063,"frames":134,"posed":131,"shots":5,"made":2,"judge_shots":5,"judge_made":2,"judge_events":[[1.31,"�T�{���i"],[4.81,"�T�{���i"],[8.44,"�T�{���i"],[11.81,"�T�{�i�y"],[1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564226.707135   27592 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564226.747596   27592 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564227.283072   23988 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+two_score_two_miss.mp4	22s	exit=0
+{"video":"TWO_SC~2.MP4","fps":8.00,"offset":0.063,"frames":107,"posed":105,"shots":4,"made":2,"judge_shots":4,"judge_made":2,"judge_events":[[1.31,"�T�{���i"],[4.81,"�T�{���i"],[8.44,"�T�{�i�y"],[11.81,"�T�{�i�y"]]}
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564252.129087   20744 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564252.165213   20744 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564252.678770   29340 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角2_位子2_出手1_1-視角3_位子2_出手6_2-3-5.mp4	166s	exit=0
+{"video":"����2_~4.MP4","fps":8.00,"offset":0.063,"frames":778,"posed":583,"shots":8,"made":5,"judge_shots":8,"judge_made":5,"judge_events":[[6.06,"�T�{�i�y"],[12.94,"�T�{���i"],[21.19,"�T�{�i�y"],[38.31,"�T�{�i�y"],[5
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564275.891899   25188 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564275.931337   24828 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564280.021859   24320 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角2_位子3_出手1_1-視角3_位子2_出手10_3.mp4.mp4	158s	exit=0
+{"video":"��4EA2~1.MP4","fps":8.00,"offset":0.063,"frames":954,"posed":268,"shots":9,"made":1,"judge_shots":9,"judge_made":2,"judge_events":[[4.94,"�T�{�i�y"],[14.44,"�T�{�i�y"],[35.81,"�T�{���i"],[40.69,"�L�k�P�w"],[
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564442.334432   21088 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564442.371252   22856 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564444.000746   24376 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角3_位子1_出手9_2-6-9.mp4	96s	exit=0
+{"video":"����3_~1.MP4","fps":8.00,"offset":0.063,"frames":675,"posed":578,"shots":9,"made":0,"judge_shots":9,"judge_made":3,"judge_events":[[2.56,"�T�{���i"],[11.94,"�T�{�i�y"],[25.31,"�T�{���i"],[36.44,"�T�{���i"],[4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564598.632229    3164 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564598.662522    3164 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564599.224725    8568 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角3_位子2_出手13_5-11-13.mp4	122s	exit=0
+{"video":"����3_~3.MP4","fps":8.00,"offset":0.063,"frames":897,"posed":862,"shots":14,"made":1,"judge_shots":14,"judge_made":6,"judge_events":[[2.81,"�T�{���i"],[10.19,"�T�{�i�y"],[19.19,"�T�{���i"],[24.44,"�T�{���i"],
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564694.924608   23916 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564694.965765   23916 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564695.331954   27784 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角3_位子3_出手6_2-6.mp4	52s	exit=0
+{"video":"����3_~2.MP4","fps":8.00,"offset":0.063,"frames":386,"posed":378,"shots":6,"made":1,"judge_shots":6,"judge_made":0,"judge_events":[[2.81,"�T�{���i"],[8.06,"�T�{���i"],[19.06,"�T�{���i"],[29.81,"�T�{���i"],[33
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564816.911886   27368 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564816.939587   27300 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564817.619024   27300 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角3_位子4_出手7_2-4-6.mp4	125s	exit=0
+{"video":"����3_~4.MP4","fps":8.00,"offset":0.063,"frames":407,"posed":345,"shots":7,"made":0,"judge_shots":7,"judge_made":3,"judge_events":[[1.81,"�T�{���i"],[7.81,"�T�{�i�y"],[16.94,"�T�{���i"],[22.56,"�T�{�i�y"],[31
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564868.777174   22104 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564868.812162   22104 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564869.645882   28020 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角3_位子5_出手8_5-8.mp4	305s	exit=0
+{"video":"��4343~1.MP4","fps":8.00,"offset":0.063,"frames":441,"posed":105,"shots":8,"made":0,"judge_shots":8,"judge_made":2,"judge_events":[[2.44,"�T�{���i"],[6.31,"�T�{���i"],[10.94,"�T�{���i"],[19.81,"�T�{���i"],[2
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796564995.015582   27744 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564995.100227   25484 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796564999.458600   25484 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角5_位子1_出手10_7-8-10.mp4	420s	exit=0
+{"video":"����5_~1.MP4","fps":8.00,"offset":0.063,"frames":1365,"posed":1218,"shots":12,"made":5,"judge_shots":12,"judge_made":2,"judge_events":[[2.81,"�T�{�i�y"],[21.69,"�T�{���i"],[46.06,"�T�{�i�y"],[65.56,"�T�{���i"
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796565299.101494   16728 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565299.164826   10468 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565303.214847   18784 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角5_位子2_出手8_2-5-7-8.mp4	100s	exit=0
+{"video":"����5_~2.MP4","fps":8.00,"offset":0.063,"frames":686,"posed":659,"shots":8,"made":4,"judge_shots":8,"judge_made":4,"judge_events":[[1.69,"�T�{���i"],[9.69,"�T�{�i�y"],[25.31,"�T�{���i"],[39.19,"�T�{���i"],[43
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796565717.282948   15648 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565717.331979   15648 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565717.756872   29288 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角5_位子3_出手9_1-6-9.mp4	176s	exit=0
+{"video":"����5_~3.MP4","fps":8.00,"offset":0.063,"frames":863,"posed":863,"shots":9,"made":4,"judge_shots":9,"judge_made":4,"judge_events":[[4.94,"�T�{�i�y"],[14.31,"�T�{���i"],[26.81,"�T�{���i"],[40.94,"�T�{���i"],[5
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796565816.342279   13144 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565816.376421   13144 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565816.662963   25172 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角5_位子4_出手6_2-4.mp4	186s	exit=0
+{"video":"����5_~4.MP4","fps":8.00,"offset":0.063,"frames":616,"posed":595,"shots":6,"made":4,"judge_shots":6,"judge_made":4,"judge_events":[[10.69,"�T�{���i"],[23.69,"�T�{�i�y"],[34.56,"�T�{�i�y"],[44.06,"�T�{�i�y"],[
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796565995.476263    6448 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565995.521610   27512 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796565996.282135   27740 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+
+視角5_位子5_出手6_1-5-6.mp4	174s	exit=0
+{"video":"��D87D~1.MP4","fps":8.00,"offset":0.063,"frames":753,"posed":684,"shots":7,"made":2,"judge_shots":7,"judge_made":0,"judge_events":[[1.06,"�T�{���i"],[11.06,"�T�{���i"],[35.56,"�T�{���i"],[43.56,"�T�{���i"],[
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796566181.060507   30872 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796566181.103847   30872 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1796566181.651880   29196 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+

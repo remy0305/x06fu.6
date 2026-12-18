@@ -1,0 +1,1 @@
+{"id":"dev","type":"adb","args":["devices","-l"]}

@@ -1,0 +1,41 @@
+﻿{
+    "version":  "1.1.0",
+    "generated_at":  "2026-10-04T15:35:00.1905671+08:00",
+    "apk":  "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\mobile-android\\dist\\SwishAI-Android-debug.apk",
+    "apk_sha256":  "F13573FD5B56495BF1DD4FF355F72DAF961A8F8790E5B87F147033FF0446ED67",
+    "jvm_suites":  [
+                       {
+                           "name":  "com.swishai.mobile.AnalysisEngineTest",
+                           "tests":  21,
+                           "failures":  0,
+                           "errors":  0
+                       },
+                       {
+                           "name":  "com.swishai.mobile.CameraSessionTest",
+                           "tests":  10,
+                           "failures":  0,
+                           "errors":  0
+                       },
+                       {
+                           "name":  "com.swishai.mobile.PoseSelectionTest",
+                           "tests":  12,
+                           "failures":  0,
+                           "errors":  0
+                       },
+                       {
+                           "name":  "com.swishai.mobile.ShotDebugTest",
+                           "tests":  3,
+                           "failures":  0,
+                           "errors":  0
+                       }
+                   ],
+    "jvm_tests":  46,
+    "build_success":  true,
+    "lint_success":  true,
+    "instrumented_tests_compiled":  true,
+    "instrumented_tests_executed":  false,
+    "a54_connected":  false,
+    "a54_runtime_verified":  false,
+    "desktop_and_models_hashes_unchanged":  true,
+    "diagnosis":  "Verified source path: encoder/analysis failure -\u003e stopAnalysis -\u003e unbindAll removed preview. No A54 crash log available; initiating fault unconfirmed."
+}

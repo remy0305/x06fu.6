@@ -1,0 +1,6 @@
+
+Algorithm : SHA256
+Hash      : 123D71058F15E4EF1B1C14BA237D73371FC2CB58D04B7EB10BBBAE7A3552E969
+Path      : C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\dist\SwishAI-Android-Court-1.5.0.apk
+
+

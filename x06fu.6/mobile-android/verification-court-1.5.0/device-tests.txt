@@ -1,0 +1,10 @@
+
+com.swishai.mobile.TrainingStoreTest:........
+com.swishai.mobile.TrainingVideoTest:.
+com.swishai.mobile.TrainingFlowTest:....
+
+Time: 41.861
+
+OK (13 tests)
+
+

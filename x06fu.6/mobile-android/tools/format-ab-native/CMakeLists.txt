@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(format_ab LANGUAGES CXX)
+add_library(format_ab SHARED benchmark.cpp)
+target_link_options(format_ab PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,-z,common-page-size=16384")
+set_target_properties(format_ab PROPERTIES CXX_STANDARD 17)
+target_include_directories(format_ab PRIVATE "${NCNN_ROOT}/include/ncnn")
+target_link_libraries(format_ab PRIVATE "${NCNN_ROOT}/lib/libncnn.so" android log)
