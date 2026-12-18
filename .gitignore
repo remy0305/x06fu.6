@@ -1,0 +1,110 @@
+# Build caches (Gradle / C++ / Python)
+.swish-gradle/
+.swish-cxx/
+.swish-library-cxx-before-short-path/
+__pycache__/
+*.pyc
+
+# Secrets / deps / build (added)
+expo-token.txt
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+.gradle/
+.gradle-cache/
+.cxx/
+.tools/
+build/
+.expo/
+node_modules/
+.venv/
+.venv*/
+.python311/
+.wheels/
+*.exe
+.DS_Store
+Thumbs.db
+
+
+# Videos / media
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.m4v
+*.webm
+
+# Logs (contain local paths)
+*.log
+launcher-logs/
+restore-run/
+
+# Machine-local config
+local.properties
+
+# Datasets & third-party code without license (link in README instead)
+Basketball detection.v1i.yolov11/
+Basketball-Shot-Detection-main/
+basketball-shot-analysis-main/
+
+# Local work folders
+.audit/
+.audit-deps/
+.audit-tools/
+_frames/
+tmp*/
+uploads/
+processed/
+
+# Originals before path scrub (never upload)
+.private-backup/
+
+# Camera frames / screenshots showing people or location
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.heic
+**/verification*/**/*.png
+**/diagnostics/**/*.png
+output/competition-report/qa/*.png
+x06fu.6/mobile-android/tools/**/*.png
+x06fu.6-github/mobile-android/tools/**/*.png
+
+# Presentation / poster work (may show people, names, school)
+.shot-*/
+.tpe-research/
+output/*.png
+
+# Competition documents / databases (school, names, players)
+output/rar*-verification/
+*.docx
+*.doc
+*.pdf
+*.rar
+*.zip
+*.7z
+*.pptx
+*.xlsx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+%SystemDrive%/
+
+# App builds (publish via GitHub Releases instead)
+*.apk
+*.aab
+dist/
+
+# Player names / camera frames found in staged files
+x06fu.6/mobile-android/verification-1.5.1/
+*.tar
+*.npy
+_to_delete/
+output/報告文字暫存.txt

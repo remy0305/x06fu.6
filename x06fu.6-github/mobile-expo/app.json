@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "SwishAI 練球小島 Expo",
+    "slug": "swishai-island",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.swishai.island.expo",
+      "infoPlist": {
+        "NSCameraUsageDescription": "用於在手機上分析投籃與保存訓練影片。",
+        "NSLocalNetworkUsageDescription": "連線到同一個 Wi-Fi 上的 SwishAI 電腦，分析投籃影片。",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true },
+        "UIFileSharingEnabled": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.swishai.island.expo",
+      "allowBackup": false,
+      "permissions": [
+        "CAMERA"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-dev-client",
+      "expo-sqlite",
+      [
+        "expo-video",
+        {
+          "supportsBackgroundPlayback": false,
+          "supportsPictureInPicture": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "extraProguardRules": "-keep class com.swishai.mobile.** { *; }"
+          }
+        }
+      ],
+      "./plugins/withSwishAndroid.cjs",
+      "expo-router"
+    ],
+    "scheme": "swishai-island",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

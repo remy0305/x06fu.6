@@ -1,0 +1,24 @@
+# 秘密
+expo-token.txt
+*.keystore
+local.properties
+# 建置與環境
+build/
+.gradle/
+.tools/
+.cxx/
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.apk
+*.aab
+*.log
+# 大型資料（影片、測試資料）
+*.mp4
+*.mov
+*.npy
+*.jsonl
+BE/uploads/
+BE/processed/

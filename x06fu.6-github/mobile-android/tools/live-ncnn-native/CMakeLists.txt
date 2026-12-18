@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(swish_ncnn LANGUAGES CXX)
+add_library(swish_ncnn SHARED runtime.cpp)
+target_link_options(swish_ncnn PRIVATE "-Wl,-z,max-page-size=16384" "-Wl,-z,common-page-size=16384")
+set_target_properties(swish_ncnn PROPERTIES CXX_STANDARD 17)
+target_include_directories(swish_ncnn PRIVATE "${NCNN_ROOT}/include/ncnn")
+target_link_libraries(swish_ncnn PRIVATE "${NCNN_ROOT}/lib/libncnn.so" android log)
