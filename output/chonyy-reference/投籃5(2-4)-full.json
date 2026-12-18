@@ -1,0 +1,34 @@
+{
+  "video": "C:\\Users\\mimi\\Desktop\\x06fu.6\\進球\\投籃5(2-4).mp4",
+  "method": "Original TensorFlow graph and original counting logic; OpenPose unavailable, original pose-error fallback used; trajectory plotting disabled",
+  "source_frames_read": 1385,
+  "processed_frames": 346,
+  "sample_every_n_frames": 4,
+  "limit_frames": 0,
+  "attempts": 4,
+  "made": 3,
+  "miss": 1,
+  "events": [
+    {
+      "source_seconds": 2.2333333333333334,
+      "attempts": 1,
+      "made": 0
+    },
+    {
+      "source_seconds": 17.166666666666668,
+      "attempts": 2,
+      "made": 1
+    },
+    {
+      "source_seconds": 24.9,
+      "attempts": 3,
+      "made": 2
+    },
+    {
+      "source_seconds": 43.43333333333333,
+      "attempts": 4,
+      "made": 3
+    }
+  ],
+  "elapsed_seconds": 313.73
+}

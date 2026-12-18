@@ -1,0 +1,10 @@
+{
+  "pages": 9,
+  "figures": 4,
+  "chapters": 7,
+  "font_size_text_runs": 12,
+  "all_pages_visually_reviewed": true,
+  "original_doc_sha256": "a1b6548247eea2e0b8c91b223adbe1d73c2697c8c581326df25cb694d8d83127",
+  "final_sha256": "cf08d2ac02a5951e6e5e0edc4df6357c45dc0e847d93f6f7cfa44de34601b137",
+  "renderer": "Word PDF export + bundled Poppler; packaged renderer unavailable because LibreOffice is not bundled on this Windows host"
+}

@@ -1,0 +1,43 @@
+{
+  "pages": 9,
+  "page_numbers": "1-9",
+  "footer_alignment": "center",
+  "body_pixel_comparison": [
+    {
+      "page": 1,
+      "body_unchanged": true
+    },
+    {
+      "page": 2,
+      "body_unchanged": true
+    },
+    {
+      "page": 3,
+      "body_unchanged": true
+    },
+    {
+      "page": 4,
+      "body_unchanged": true
+    },
+    {
+      "page": 5,
+      "body_unchanged": true
+    },
+    {
+      "page": 6,
+      "body_unchanged": true
+    },
+    {
+      "page": 7,
+      "body_unchanged": true
+    },
+    {
+      "page": 8,
+      "body_unchanged": true
+    },
+    {
+      "page": 9,
+      "body_unchanged": true
+    }
+  ]
+}

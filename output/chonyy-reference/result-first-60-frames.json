@@ -1,0 +1,13 @@
+{
+  "video": "C:\\Users\\<user>\\Desktop\\x06fu.6\\進球\\視角2_位子5_出手4_1-4.mp4",
+  "method": "Original TensorFlow graph and original counting logic; OpenPose unavailable, original pose-error fallback used; trajectory plotting disabled",
+  "source_frames_read": 61,
+  "processed_frames": 15,
+  "sample_every_n_frames": 4,
+  "limit_frames": 60,
+  "attempts": 0,
+  "made": 0,
+  "miss": 0,
+  "events": [],
+  "elapsed_seconds": 12.61
+}
