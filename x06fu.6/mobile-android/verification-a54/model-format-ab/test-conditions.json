@@ -1,0 +1,12 @@
+{
+  "video": "C:\\Users\\<user>\\Desktop\\textshot\\two_score_three_miss.mp4",
+  "video_sha256": "e40b670aebfea687837bdf4fbfa681fe269a658149ee1d2e77f7bc03380caab4",
+  "source_fps": 30.0,
+  "frames": 503,
+  "known_shots": 5,
+  "known_made": 2,
+  "image_encoding": "JPEG95, max side 640, same decoded bitmaps for all runtimes",
+  "input_size": 416,
+  "pose_enabled": false,
+  "angles_enabled": false
+}

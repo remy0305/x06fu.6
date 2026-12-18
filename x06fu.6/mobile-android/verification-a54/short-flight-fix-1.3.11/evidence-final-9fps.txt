@@ -1,0 +1,418 @@
+verification-a54\short-flight-fix-1.3.11\live-rate-00-9fps-ncnn-replay.jsonl
+0.0 0:0:IDLE::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.3894043, x1=80.480774, y1=282.5, x2=101.53847, y2=303.65387] ball=null above=null
+0.166666667 0:0:IDLE::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.62646484, x1=89.28125, y1=234.625, x2=112.46875, y2=257.375] ball=null above=null
+0.266666667 0:0:IDLE::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.64746094, x1=97.95673, y1=223.5577, x2=116.85097, y2=249.51924] ball=null above=null
+0.333333333 0:0:IDLE::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.31640625, x1=102.16347, y1=219.61539, x2=120.528854, y2=240.76924] ball=null above=null
+1.0 0:0:IDLE::球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.5625, x1=146.53847, y1=105.38462, x2=164.61539, y2=123.84616] ball=null above=null
+1.266666667 1:0:IDLE::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.6147461, x1=235.57693, y1=41.778847, x2=251.34616, y2=60.144234] ball=null above=null
+1.5 1:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.57421875, x1=302.59616, y1=29.807693, x2=315.8654, y2=48.653847] ball=Point[t=1.5, x=309.23077, y=39.23077] above=Point[t=1.5, x=309.23077, y=39.23077]
+2.666666667 1:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=398.98798, y=87.90955] above=Point[t=2.6, x=398.98798, y=87.90955]
+2.833333333 1:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.77978516, x1=383.81723, y1=119.146034, x2=397.48386, y2=133.46574] ball=Point[t=2.833333333, x=390.65054, y=126.30589] above=null
+3.166666667 1:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+3.333333333 1:0:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.15563965, x1=371.34616, y1=276.9231, x2=382.5, y2=291.53848] ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+3.5 1:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+3.666666667 1:0:MISS:Ball did not cross entry inside scoring zone:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+3.833333333 1:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+4.333333333 1:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.48583984, x1=124.75962, y1=158.9423, x2=140.625, y2=180.28847] ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+4.5 1:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.625, x1=169.47116, y1=106.63462, x2=184.375, y2=125.67308] ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+4.6 1:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.62841797, x1=203.94232, y1=82.692314, x2=217.59616, y2=101.15385] ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+4.666666667 2:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.6074219, x1=226.15385, y1=69.71154, x2=240.76924, y2=88.75] ball=Point[t=3.0, x=384.23077, y=170.19232] above=null
+4.933333333 2:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.31469727, x1=305.0, y1=55.48077, x2=320.76926, y2=72.21154] ball=Point[t=4.933333333, x=312.88464, y=63.846153] above=Point[t=4.933333333, x=312.88464, y=63.846153]
+5.333333333 2:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=5.266666667, x=398.88824, y=102.55199] above=Point[t=5.266666667, x=398.88824, y=102.55199]
+5.5 2:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.75390625, x1=424.36133, y1=104.46469, x2=439.4067, y2=120.0906] ball=Point[t=5.5, x=431.88403, y=112.27765] above=Point[t=5.5, x=431.88403, y=112.27765]
+5.666666667 2:0:ABOVE_HOOP::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=5.6, x=424.91827, y=108.85998] above=Point[t=5.6, x=424.91827, y=108.85998]
+5.833333333 2:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7890625, x1=402.14078, y1=101.65941, x2=417.57318, y2=117.86584] ball=Point[t=5.833333333, x=409.857, y=109.76262] above=Point[t=5.833333333, x=409.857, y=109.76262]
+6.333333333 2:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.44750977, x1=381.34616, y1=121.05769, x2=391.73077, y2=137.40385] ball=Point[t=6.333333333, x=386.53845, y=129.23077] above=null
+6.6 2:0:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.77441406, x1=368.21756, y1=181.99129, x2=384.08533, y2=198.72987] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+6.666666667 2:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+7.0 2:0:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.43017578, x1=352.59616, y1=246.63463, x2=365.09616, y2=265.6731] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+7.166666667 2:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+7.333333333 2:0:MISS:Ball did not cross entry inside scoring zone:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+7.5 2:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+8.0 2:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.27246094, x1=120.14423, y1=148.26924, x2=136.39424, y2=172.88463] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+8.166666667 2:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.65625, x1=176.875, y1=92.40385, x2=191.20193, y2=112.980774] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+8.266666667 2:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.5913086, x1=209.71155, y1=70.0, x2=224.13463, y2=89.230774] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+8.333333333 3:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.6044922, x1=230.28847, y1=59.519234, x2=244.32693, y2=78.17308] ball=Point[t=6.6, x=376.15143, y=190.36058] above=null
+8.6 3:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.36889648, x1=307.1154, y1=45.0, x2=321.34616, y2=62.500004] ball=Point[t=8.6, x=314.23077, y=53.75] above=Point[t=8.6, x=314.23077, y=53.75]
+9.0 3:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=9.0, x=406.15387, y=98.46154] above=Point[t=9.0, x=406.15387, y=98.46154]
+9.166666667 3:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7397461, x1=396.72897, y1=100.18149, x2=412.01624, y2=114.59796] ball=Point[t=9.166666667, x=404.37262, y=107.389725] above=Point[t=9.166666667, x=404.37262, y=107.389725]
+9.6 3:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.40893555, x1=306.73077, y1=121.05769, x2=318.26926, y2=135.09616] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+9.666666667 3:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+9.833333333 3:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5097656, x1=258.46155, y1=175.86539, x2=271.9231, y2=189.51924] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+9.933333333 3:0:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.42626953, x1=239.51924, y1=204.51924, x2=251.25002, y2=220.86539] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+10.5 3:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+10.666666667 3:0:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.20446777, x1=125.817314, y1=198.94232, x2=139.1827, y2=217.21155] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.0 3:0:MISS:Ball did not cross entry inside scoring zone:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.166666667 3:0:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.333333333 3:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.4050293, x1=117.45193, y1=160.0, x2=132.54808, y2=181.92308] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.5 3:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.67871094, x1=162.88463, y1=105.28847, x2=178.65385, y2=124.71154] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.6 3:0:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.6323242, x1=195.33655, y1=80.38462, x2=211.20193, y2=98.84616] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+11.666666667 4:0:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.63427734, x1=217.21155, y1=66.44231, x2=231.25002, y2=85.86539] ball=Point[t=9.6, x=312.5, y=128.07693] above=null
+12.166666667 4:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5449219, x1=350.0, y1=61.92308, x2=363.84616, y2=78.84615] ball=Point[t=12.166666667, x=356.9231, y=70.38461] above=Point[t=12.166666667, x=356.9231, y=70.38461]
+12.5 4:0:ENTERING_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.32373047, x1=415.7578, y1=119.98558, x2=434.72174, y2=136.04688] ball=Point[t=12.5, x=425.23978, y=128.01624] above=Point[t=12.333333333, x=394.61542, y=98.84616]
+12.666666667 4:0:ENTERING_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=12.6, x=421.11298, y=131.32362] above=Point[t=12.333333333, x=394.61542, y=98.84616]
+12.833333333 4:0:INSIDE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.76171875, x1=403.45523, y1=136.33894, x2=419.03275, y2=151.72296] ball=Point[t=12.833333333, x=411.244, y=144.03094] above=Point[t=12.333333333, x=394.61542, y=98.84616]
+12.933333333 4:1:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.79248047, x1=400.7703, y1=146.88522, x2=416.29944, y2=163.04327] ball=Point[t=12.933333333, x=408.53485, y=154.96425] above=null
+13.166666667 4:1:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.74853516, x1=395.0051, y1=196.45674, x2=410.8729, y2=213.09856] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+13.5 4:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+13.6 4:1:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.6821289, x1=383.65384, y1=235.84616, x2=400.03845, y2=254.3077] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+13.833333333 4:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.0 4:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.166666667 4:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.333333333 4:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.5 4:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.666666667 4:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.35351562, x1=124.51923, y1=160.96155, x2=139.32693, y2=180.96155] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.833333333 4:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.60498047, x1=167.78847, y1=108.84616, x2=180.28847, y2=127.30769] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+14.933333333 4:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.6855469, x1=200.67308, y1=82.40385, x2=216.25002, y2=102.980774] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+15.0 5:1:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.6020508, x1=222.40385, y1=69.80769, x2=237.59616, y2=89.42308] ball=Point[t=13.166666667, x=402.939, y=204.77765] above=null
+15.266666667 5:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5839844, x1=299.6154, y1=51.201923, x2=314.6154, y2=70.33654] ball=Point[t=15.266666667, x=307.1154, y=60.769234] above=Point[t=15.266666667, x=307.1154, y=60.769234]
+15.833333333 5:1:ENTERING_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.72314453, x1=412.4776, y1=126.428635, x2=428.7808, y2=143.0221] ball=Point[t=15.833333333, x=420.6292, y=134.72537] above=Point[t=15.666666667, x=405.76923, y=109.03847]
+15.933333333 5:1:INSIDE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7475586, x1=407.95435, y1=131.50887, x2=422.85455, y2=146.84451] ball=Point[t=15.933333333, x=415.40445, y=139.1767] above=Point[t=15.666666667, x=405.76923, y=109.03847]
+16.166666667 5:2:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.76464844, x1=395.87592, y1=156.23798, x2=412.80798, y2=172.29929] ball=Point[t=16.166666667, x=404.34195, y=164.26863] above=null
+16.266666667 5:2:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.75439453, x1=391.4411, y1=176.68631, x2=408.3732, y2=194.48918] ball=Point[t=16.266666667, x=399.90717, y=185.58774] above=null
+16.6 5:2:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=16.333333333, x=398.46155, y=205.0] above=null
+SHOT 1 at=1.266666667 source=BALL_ARC outcome=確認未進
+SHOT 2 at=4.666666667 source=BALL_ARC outcome=確認未進
+SHOT 3 at=8.333333333 source=BALL_ARC outcome=確認未進
+SHOT 4 at=11.666666667 source=BALL_ARC outcome=確認進球
+SHOT 5 at=15.0 source=BALL_ARC outcome=確認進球
+TOTAL 5/2
+
+verification-a54\short-flight-fix-1.3.11\live-rate-06-9fps-ncnn-replay.jsonl
+0.0 0:0:IDLE::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.41967773, x1=393.46155, y1=260.57693, x2=405.76926, y2=284.03848] ball=null above=null
+0.166666667 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=null above=null
+0.333333333 0:0:IDLE::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.47973633, x1=384.6154, y1=264.23077, x2=398.07693, y2=285.0] ball=null above=null
+0.5 0:0:IDLE::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.50927734, x1=370.76926, y1=224.23077, x2=386.15387, y2=245.76924] ball=null above=null
+0.6 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=null above=null
+0.933333333 0:0:IDLE::球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.4794922, x1=347.5, y1=140.0, x2=360.19232, y2=158.46155] ball=null above=null
+1.266666667 0:0:IDLE::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.6933594, x1=262.35938, y1=91.65625, x2=274.76562, y2=106.59375] ball=null above=null
+1.6 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=null above=null
+1.666666667 1:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5625, x1=182.54808, y1=118.36539, x2=195.52885, y2=131.63461] ball=Point[t=1.666666667, x=189.03847, y=125.0] above=Point[t=1.666666667, x=189.03847, y=125.0]
+1.833333333 1:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.666666667, x=189.03847, y=125.0] above=Point[t=1.666666667, x=189.03847, y=125.0]
+2.166666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.56689453, x1=199.0625, y1=152.375, x2=210.4375, y2=164.625] ball=Point[t=2.166666667, x=204.75, y=158.5] above=null
+2.266666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.166666667, x=204.75, y=158.5] above=null
+2.333333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=2.166666667, x=204.75, y=158.5] above=null
+2.5 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.4506836, x1=245.125, y1=204.625, x2=252.875, y2=216.875] ball=Point[t=2.5, x=249.0, y=210.75] above=null
+2.6 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.45141602, x1=259.70312, y1=227.75, x2=266.92188, y2=239.75] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+2.933333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.46240234, x1=293.5577, y1=274.23077, x2=302.59616, y2=288.84616] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+3.266666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+3.333333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.27319336, x1=319.8077, y1=215.67308, x2=328.65387, y2=231.25002] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+3.5 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+11.666666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.33740234, x1=466.15387, y1=291.34616, x2=480.76926, y2=316.34616] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+11.833333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.16442871, x1=469.03848, y1=292.3077, x2=483.26926, y2=316.9231] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+11.933333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.16101074, x1=447.1154, y1=248.94232, x2=457.50003, y2=267.21155] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+12.0 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.0 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.34326172, x1=427.50003, y1=300.3846, x2=440.19232, y2=315.76926] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.166666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.29418945, x1=424.23077, y1=297.69232, x2=434.23077, y2=311.53848] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.266666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.28759766, x1=422.50003, y1=274.6154, x2=434.4231, y2=291.53848] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.333333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.6 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.119262695, x1=419.4231, y1=252.21155, x2=431.34616, y2=270.09616] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.666666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.29711914, x1=419.6154, y1=252.59616, x2=432.69232, y2=271.25] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+13.933333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+14.0 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.1998291, x1=411.73077, y1=262.69232, x2=423.65387, y2=281.15387] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+14.166666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.39990234, x1=408.75, y1=264.0, x2=415.75, y2=282.0] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+14.266666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.27124023, x1=406.9231, y1=261.53848, x2=419.23077, y2=281.53848] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+14.333333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.3125, x1=405.96155, y1=261.15387, x2=418.65387, y2=282.69232] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+14.933333333 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.26953125, x1=369.4231, y1=236.0577, x2=386.34616, y2=257.01923] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+15.0 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+15.266666667 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.2154541, x1=383.9375, y1=201.5, x2=395.5625, y2=218.25] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+15.5 1:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.41381836, x1=344.0, y1=143.875, x2=358.5, y2=162.375] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+15.666666667 2:0:UNKNOWN:Ball reappeared outside scoring zone after occlusion:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5786133, x1=298.94232, y1=110.480774, x2=313.3654, y2=127.21154] ball=Point[t=2.6, x=263.3125, y=233.75] above=null
+15.833333333 2:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.43530273, x1=260.6731, y1=96.34616, x2=272.40387, y2=112.11539] ball=Point[t=15.833333333, x=266.53848, y=104.230774] above=Point[t=15.833333333, x=266.53848, y=104.230774]
+15.933333333 2:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=15.833333333, x=266.53848, y=104.230774] above=Point[t=15.833333333, x=266.53848, y=104.230774]
+16.0 2:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.1138916, x1=224.61539, y1=96.82693, x2=236.53847, y2=113.17308] ball=Point[t=16.0, x=230.57693, y=105.0] above=Point[t=16.0, x=230.57693, y=105.0]
+16.333333333 2:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=16.266666667, x=178.20795, y=138.46936] above=Point[t=16.166666667, x=197.04628, y=122.79327]
+16.5 2:0:ENTERING_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.46289062, x1=144.26938, y1=140.32483, x2=160.66933, y2=151.16136] ball=Point[t=16.5, x=152.46936, y=145.7431] above=Point[t=16.166666667, x=197.04628, y=122.79327]
+16.833333333 2:0:MISS:Ball left scoring zone before crossing exit line:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7138672, x1=169.51352, y1=140.25226, x2=182.57542, y2=154.62035] ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+16.933333333 2:0:MISS:Ball left scoring zone before crossing exit line:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+17.166666667 2:0:MISS:Ball left scoring zone before crossing exit line:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.1149292, x1=182.875, y1=161.375, x2=193.875, y2=173.375] ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+17.266666667 2:0:MISS:Ball left scoring zone before crossing exit line:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+17.333333333 2:0:MISS:Ball left scoring zone before crossing exit line:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+17.833333333 2:0:MISS:Ball left scoring zone before crossing exit line:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.66503906, x1=209.76923, y1=269.46155, x2=221.0, y2=285.15384] ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+17.933333333 2:0:MISS:Ball left scoring zone before crossing exit line:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.5473633, x1=213.0, y1=247.38461, x2=225.61539, y2=262.0] ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+18.0 2:0:MISS:Ball left scoring zone before crossing exit line:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.38842773, x1=216.0577, y1=235.96155, x2=227.78847, y2=250.96155] ball=Point[t=16.833333333, x=176.04446, y=147.43631] above=null
+18.166666667 2:0:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.37109375, x1=219.84616, y1=216.46153, x2=234.46153, y2=231.38461] ball=Point[t=18.166666667, x=227.15384, y=223.92307] above=null
+18.6 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+18.666666667 2:0:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.16345215, x1=241.73077, y1=252.88463, x2=253.26924, y2=268.65387] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+18.833333333 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+19.0 2:0:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.47705078, x1=255.38463, y1=286.9231, x2=265.0, y2=302.3077] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+19.166666667 2:0:BALL_DETECTED::球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.6298828, x1=259.53845, y1=261.23077, x2=273.53845, y2=275.84616] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+19.266666667 2:0:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.109191895, x1=263.5577, y1=252.11539, x2=273.3654, y2=269.4231] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+19.5 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+20.833333333 2:0:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.3190918, x1=288.76923, y1=251.23077, x2=292.9231, y2=266.9231] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+20.933333333 2:0:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.4946289, x1=292.98077, y1=246.53847, x2=303.94232, y2=261.9231] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+21.0 2:0:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.20385742, x1=295.8654, y1=246.44232, x2=307.21155, y2=261.25] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+21.166666667 2:0:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.3540039, x1=304.71155, y1=255.96155, x2=316.82693, y2=270.19232] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+21.5 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+21.6 2:0:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.48950195, x1=344.51926, y1=279.4231, x2=357.78848, y2=294.4231] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+21.933333333 2:0:BALL_DETECTED::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.21960449, x1=370.4375, y1=256.25, x2=382.5625, y2=275.75] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+22.333333333 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+22.5 2:0:BALL_DETECTED::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.2861328, x1=379.875, y1=262.5, x2=390.125, y2=279.5] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+22.666666667 2:0:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+23.666666667 2:0:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.43286133, x1=339.03848, y1=140.28847, x2=352.5, y2=158.17308] ball=Point[t=18.5, x=240.23077, y=232.23077] above=null
+23.833333333 2:0:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.57421875, x1=297.5, y1=106.53847, x2=309.4231, y2=123.07693] ball=Point[t=23.833333333, x=303.46155, y=114.80769] above=Point[t=23.833333333, x=303.46155, y=114.80769]
+23.933333333 2:0:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.10308838, x1=271.0577, y1=97.59616, x2=285.8654, y2=113.17308] ball=Point[t=23.833333333, x=303.46155, y=114.80769] above=Point[t=23.833333333, x=303.46155, y=114.80769]
+24.0 3:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.2475586, x1=256.9231, y1=94.42308, x2=271.15387, y2=108.26923] ball=Point[t=23.833333333, x=303.46155, y=114.80769] above=Point[t=23.833333333, x=303.46155, y=114.80769]
+24.6 3:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.5, x=167.11478, y=147.46815] above=Point[t=24.5, x=167.11478, y=147.46815]
+25.166666667 3:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.5175781, x1=156.3077, y1=181.96153, x2=172.0, y2=194.5] ball=Point[t=25.166666667, x=164.15384, y=188.23077] above=null
+25.266666667 3:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.6855469, x1=155.67233, y1=198.4946, x2=169.6534, y2=211.84676] ball=Point[t=25.266666667, x=162.66287, y=205.17068] above=null
+25.333333333 3:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.56152344, x1=158.26924, y1=211.34616, x2=166.73077, y2=225.57693] ball=Point[t=25.333333333, x=162.5, y=218.46155] above=null
+25.5 3:1:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.23278809, x1=153.57692, y1=253.6923, x2=165.65384, y2=266.9231] ball=Point[t=25.333333333, x=162.5, y=218.46155] above=null
+25.666666667 3:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=25.333333333, x=162.5, y=218.46155] above=null
+25.833333333 3:1:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.48168945, x1=147.15384, y1=267.3846, x2=161.0, y2=279.53845] ball=Point[t=25.333333333, x=162.5, y=218.46155] above=null
+26.0 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.43164062, x1=147.0673, y1=239.32693, x2=158.3173, y2=253.75002] ball=Point[t=26.0, x=152.11539, y=243.46155] above=null
+26.166666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.0, x=152.11539, y=243.46155] above=null
+26.266666667 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.24353027, x1=143.76923, y1=226.38461, x2=156.84616, y2=240.6923] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+26.333333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+26.5 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.40527344, x1=141.34616, y1=244.46153, x2=152.8077, y2=255.6923] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+26.6 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+26.933333333 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.45751953, x1=134.8077, y1=281.46155, x2=146.26923, y2=294.3846] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+27.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+27.5 3:1:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.43359375, x1=128.65384, y1=271.53845, x2=141.5, y2=282.15384] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+27.6 3:1:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.55615234, x1=128.11539, y1=283.69232, x2=139.26923, y2=294.6154] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+28.166666667 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.42407227, x1=120.92308, y1=274.6154, x2=133.84616, y2=284.0] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+28.5 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+28.6 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.60253906, x1=119.03846, y1=285.23077, x2=128.03845, y2=294.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+28.833333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+29.166666667 3:1:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.39453125, x1=112.30769, y1=289.76923, x2=123.53846, y2=293.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+29.333333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+30.933333333 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.19470215, x1=136.23077, y1=285.30768, x2=142.53845, y2=294.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+31.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+31.166666667 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.30688477, x1=116.57692, y1=288.76923, x2=121.88461, y2=295.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+31.266666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+32.6 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.3251953, x1=98.019226, y1=269.15384, x2=104.28846, y2=279.15384] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+32.666666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+32.833333333 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.51660156, x1=107.86539, y1=261.84616, x2=115.05769, y2=272.0] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+32.933333333 3:1:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.6855469, x1=111.32692, y1=258.6154, x2=119.28846, y2=270.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.166666667 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.52978516, x1=115.80769, y1=253.92308, x2=125.88461, y2=266.69232] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.333333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.5 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.2541504, x1=134.8077, y1=254.38461, x2=141.96155, y2=266.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.666666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+33.933333333 3:1:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.333333333 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.3815918, x1=168.3173, y1=275.0, x2=179.375, y2=291.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.5 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.6 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.29638672, x1=148.0, y1=262.0769, x2=155.84616, y2=273.30768] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.666666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.833333333 3:1:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.09625244, x1=186.6923, y1=251.07692, x2=196.6923, y2=261.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+34.933333333 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.2944336, x1=189.96153, y1=247.3077, x2=200.65384, y2=258.53845] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.266666667 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.11090088, x1=176.57692, y1=260.3846, x2=185.11539, y2=281.15384] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.333333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.5 3:1:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.48486328, x1=197.61539, y1=263.9231, x2=207.76923, y2=277.6154] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.666666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+35.933333333 3:1:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.0 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.166666667 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.24145508, x1=212.76923, y1=257.23077, x2=219.07692, y2=268.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.266666667 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.57128906, x1=215.84616, y1=282.84616, x2=224.0, y2=295.6154] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.333333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.5 3:1:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.22595215, x1=216.15384, y1=258.0, x2=226.15384, y2=275.23077] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.6 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.3293457, x1=221.23077, y1=255.3077, x2=230.92308, y2=270.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+36.666666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+37.166666667 3:1:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.42041016, x1=251.84616, y1=261.23077, x2=258.9231, y2=273.23077] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+37.266666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+38.333333333 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.17114258, x1=293.46155, y1=236.92308, x2=308.07693, y2=257.69232] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+38.5 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.2919922, x1=338.1731, y1=255.76924, x2=351.82693, y2=271.9231] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+38.6 3:1:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+38.666666667 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.58496094, x1=347.69232, y1=255.00002, x2=358.46155, y2=270.3846] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+38.833333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+39.666666667 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.38549805, x1=400.76926, y1=256.73077, x2=413.07693, y2=272.5] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+39.833333333 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+40.333333333 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.4284668, x1=361.82693, y1=241.15385, x2=375.09616, y2=259.23077] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+40.5 3:1:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.58496094, x1=372.01926, y1=247.59616, x2=384.90387, y2=267.78848] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+40.6 3:1:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.4086914, x1=377.3077, y1=255.38463, x2=389.23077, y2=273.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+40.666666667 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.46801758, x1=379.8077, y1=256.15387, x2=391.34616, y2=273.84616] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+41.166666667 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+41.266666667 3:1:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.37329102, x1=372.78848, y1=267.69232, x2=384.13464, y2=287.69232] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+41.333333333 3:1:BALL_DETECTED::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.3408203, x1=364.4231, y1=260.57693, x2=377.5, y2=280.96155] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+41.5 3:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+42.0 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.5234375, x1=298.07693, y1=117.78847, x2=310.76926, y2=132.98077] ball=Point[t=26.266666667, x=150.3077, y=233.53845] above=null
+42.166666667 3:1:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.6513672, x1=260.3846, y1=101.34616, x2=272.3077, y2=118.65385] ball=Point[t=42.166666667, x=266.34616, y=110.0] above=Point[t=42.166666667, x=266.34616, y=110.0]
+42.266666667 3:1:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.5708008, x1=238.46155, y1=99.13462, x2=251.53847, y2=117.01923] ball=Point[t=42.266666667, x=245.0, y=108.07693] above=Point[t=42.266666667, x=245.0, y=108.07693]
+42.333333333 4:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.44213867, x1=224.61539, y1=100.09616, x2=238.46155, y2=117.59616] ball=Point[t=42.333333333, x=231.53847, y=108.84616] above=Point[t=42.333333333, x=231.53847, y=108.84616]
+42.666666667 4:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=42.6, x=182.27344, y=138.5679] above=Point[t=42.6, x=182.27344, y=138.5679]
+42.833333333 4:1:INSIDE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.57910156, x1=155.10773, y1=169.52298, x2=168.60501, y2=183.0203] ball=Point[t=42.833333333, x=161.85637, y=176.27164] above=Point[t=42.6, x=182.27344, y=138.5679]
+42.933333333 4:2:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.61376953, x1=157.04282, y1=182.2799, x2=172.28171, y2=196.45448] ball=Point[t=42.933333333, x=164.66226, y=189.36719] above=null
+43.0 4:2:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=42.933333333, x=164.66226, y=189.36719] above=null
+43.166666667 4:2:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5463867, x1=163.88821, y1=230.23018, x2=176.46634, y2=244.9369] ball=Point[t=43.166666667, x=170.17728, y=237.58354] above=null
+43.266666667 4:2:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.12768555, x1=166.3077, y1=260.23077, x2=179.6923, y2=275.46155] ball=Point[t=43.166666667, x=170.17728, y=237.58354] above=null
+43.333333333 4:2:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=43.166666667, x=170.17728, y=237.58354] above=null
+43.5 4:2:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.5859375, x1=173.53847, y1=282.0769, x2=186.46153, y2=296.53845] ball=Point[t=43.166666667, x=170.17728, y=237.58354] above=null
+43.833333333 4:2:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.61376953, x1=191.11539, y1=227.15384, x2=204.57692, y2=239.15384] ball=Point[t=43.833333333, x=197.84616, y=233.15384] above=null
+44.0 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=43.933333333, x=202.3077, y=227.38461] above=null
+44.166666667 4:2:BALL_DETECTED::球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.33813477, x1=206.15384, y1=227.76923, x2=221.23077, y2=239.92308] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+44.266666667 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+44.833333333 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.44140625, x1=238.07692, y1=263.76923, x2=252.84616, y2=280.69232] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+44.933333333 4:2:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.43579102, x1=243.76923, y1=255.84616, x2=258.53845, y2=272.15384] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.0 4:2:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.39111328, x1=251.05771, y1=251.73077, x2=261.25, y2=268.26923] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.166666667 4:2:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.266666667 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.5073242, x1=259.53845, y1=265.9231, x2=271.3846, y2=281.0] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.333333333 4:2:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.49145508, x1=264.4231, y1=275.19232, x2=274.8077, y2=290.96155] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.5 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+45.933333333 4:2:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.18688965, x1=291.30768, y1=277.0, x2=295.0, y2=289.9231] ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+46.0 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=44.166666667, x=213.6923, y=233.84616] above=null
+SHOT 1 at=1.666666667 source=BALL_ARC outcome=無法判定
+SHOT 2 at=15.666666667 source=BALL_ARC outcome=確認未進
+SHOT 3 at=24.0 source=BALL_ARC outcome=確認進球
+SHOT 4 at=42.333333333 source=BALL_ARC outcome=確認進球
+TOTAL 4/2
+
+verification-a54\short-flight-fix-1.3.11\live-rate-05-9fps-ncnn-replay.jsonl
+0.0 0:0:IDLE::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.24707031, x1=452.1154, y1=151.63463, x2=464.8077, y2=172.98077] ball=null above=null
+0.166666667 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=null above=null
+0.266666667 0:0:IDLE::未偵測到可靠籃框 tracked=Detection[cls=0, confidence=0.6591797, x1=408.5625, y1=78.875, x2=427.4375, y2=100.25] ball=null above=null
+0.5 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=null above=null
+0.6 1:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.30200195, x1=320.0, y1=14.663462, x2=334.6154, y2=32.259617] ball=Point[t=0.6, x=327.30768, y=23.46154] above=Point[t=0.6, x=327.30768, y=23.46154]
+1.0 1:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=0.933333333, x=254.01202, y=43.104267] above=Point[t=0.933333333, x=254.01202, y=43.104267]
+1.833333333 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.70214844, x1=189.88461, y1=132.53847, x2=205.34616, y2=148.07692] ball=Point[t=1.833333333, x=197.61539, y=140.3077] above=null
+1.933333333 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.5830078, x1=186.46469, y1=153.89633, x2=201.31656, y2=169.08684] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+2.0 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+3.6 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.2241211, x1=146.75, y1=231.0, x2=161.25, y2=247.76923] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+3.666666667 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+5.166666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.24804688, x1=162.40384, y1=221.61539, x2=175.75, y2=238.6923] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+5.266666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.41479492, x1=165.1923, y1=222.53847, x2=179.42308, y2=240.23077] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+5.333333333 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+5.666666667 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+5.833333333 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.0 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.17895508, x1=571.53845, y1=116.25001, x2=583.07697, y2=131.4423] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.166666667 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.266666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.19799805, x1=571.53845, y1=116.53847, x2=582.30774, y2=131.15385] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.333333333 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.6 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.833333333 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+6.933333333 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.6723633, x1=306.23077, y1=215.15384, x2=324.3846, y2=237.76923] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+7.0 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+7.166666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.42114258, x1=338.3654, y1=275.0, x2=353.94232, y2=298.84616] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+7.266666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.4020996, x1=347.8846, y1=273.65387, x2=362.5, y2=294.03848] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+7.333333333 1:1:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.49560547, x1=352.3077, y1=256.73077, x2=366.53848, y2=275.57693] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+7.6 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+10.0 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.5644531, x1=393.07693, y1=56.538464, x2=406.9231, y2=73.46154] ball=Point[t=1.933333333, x=193.89062, y=161.49158] above=null
+10.166666667 1:1:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.48486328, x1=347.21155, y1=32.307693, x2=362.01926, y2=51.73077] ball=Point[t=10.166666667, x=354.61542, y=42.019234] above=Point[t=10.166666667, x=354.61542, y=42.019234]
+10.266666667 1:1:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.4169922, x1=322.5, y1=28.750002, x2=335.57693, y2=46.44231] ball=Point[t=10.266666667, x=329.03845, y=37.596157] above=Point[t=10.266666667, x=329.03845, y=37.596157]
+10.333333333 2:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.15454102, x1=308.07693, y1=30.721155, x2=321.53848, y2=46.58654] ball=Point[t=10.333333333, x=314.8077, y=38.653847] above=Point[t=10.333333333, x=314.8077, y=38.653847]
+10.666666667 2:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=10.6, x=255.52885, y=67.84345] above=Point[t=10.6, x=255.52885, y=67.84345]
+10.933333333 2:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.10961914, x1=240.82797, y1=71.54613, x2=259.6468, y2=88.42984] ball=Point[t=10.933333333, x=250.23738, y=79.98798] above=Point[t=10.933333333, x=250.23738, y=79.98798]
+11.266666667 2:1:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7836914, x1=280.927, y1=97.12365, x2=299.02014, y2=116.13597] ball=Point[t=11.266666667, x=289.97357, y=106.62981] above=null
+11.5 2:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+11.666666667 2:1:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.1038208, x1=337.40387, y1=206.25, x2=356.44232, y2=223.75002] ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+11.833333333 2:1:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.17480469, x1=365.09616, y1=169.61539, x2=376.44232, y2=187.69232] ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+11.933333333 2:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+12.0 2:1:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.1071167, x1=367.88464, y1=170.28847, x2=377.88464, y2=187.40385] ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+12.166666667 2:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=11.333333333, x=298.07693, y=121.34615] above=null
+13.0 2:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.6147461, x1=341.25, y1=97.78847, x2=354.13464, y2=116.05769] ball=Point[t=13.0, x=347.69232, y=106.92308] above=null
+13.166666667 2:1:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.55810547, x1=301.15387, y1=69.61539, x2=313.46155, y2=86.53847] ball=Point[t=13.166666667, x=307.3077, y=78.07693] above=Point[t=13.166666667, x=307.3077, y=78.07693]
+13.266666667 2:1:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.7109375, x1=277.72235, y1=61.46995, x2=294.77765, y2=79.248795] ball=Point[t=13.266666667, x=286.25, y=70.359375] above=Point[t=13.266666667, x=286.25, y=70.359375]
+13.333333333 3:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.12731934, x1=267.59616, y1=60.19231, x2=278.5577, y2=75.192314] ball=Point[t=13.333333333, x=273.07693, y=67.692314] above=Point[t=13.333333333, x=273.07693, y=67.692314]
+13.666666667 3:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=13.6, x=221.04808, y=87.63222] above=Point[t=13.6, x=221.04808, y=87.63222]
+13.833333333 3:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.14990234, x1=209.78381, y1=63.396336, x2=224.82918, y2=78.344955] ball=Point[t=13.833333333, x=217.30649, y=70.87064] above=Point[t=13.833333333, x=217.30649, y=70.87064]
+14.0 3:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=14.0, x=221.53847, y=59.42308] above=Point[t=14.0, x=221.53847, y=59.42308]
+14.166666667 3:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.57128906, x1=223.6923, y1=59.209286, x2=235.88342, y2=74.64168] ball=Point[t=14.166666667, x=229.78787, y=66.92548] above=Point[t=14.166666667, x=229.78787, y=66.92548]
+14.5 3:1:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.55322266, x1=242.83383, y1=103.26758, x2=258.02435, y2=119.08699] ball=Point[t=14.5, x=250.4291, y=111.177284] above=null
+14.833333333 3:1:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.09661865, x1=278.4267, y1=174.55348, x2=293.13342, y2=189.06671] ball=Point[t=14.833333333, x=285.78006, y=181.81009] above=null
+14.933333333 3:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=14.833333333, x=285.78006, y=181.81009] above=null
+17.5 3:1:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.7138672, x1=314.3846, y1=111.19231, x2=328.23077, y2=125.11539] ball=Point[t=17.5, x=321.30768, y=118.15385] above=null
+17.6 3:1:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.6069336, x1=299.51926, y1=94.03847, x2=311.25, y2=109.42308] ball=Point[t=17.6, x=305.38464, y=101.730774] above=Point[t=17.6, x=305.38464, y=101.730774]
+17.666666667 3:1:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.42993164, x1=288.65387, y1=86.53847, x2=300.19232, y2=102.30769] ball=Point[t=17.666666667, x=294.4231, y=94.42308] above=Point[t=17.666666667, x=294.4231, y=94.42308]
+17.833333333 4:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.70410156, x1=260.15897, y1=77.833755, x2=274.3819, y2=92.758194] ball=Point[t=17.833333333, x=267.27045, y=85.295975] above=Point[t=17.833333333, x=267.27045, y=85.295975]
+18.0 4:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=17.933333333, x=247.49759, y=87.79447] above=Point[t=17.933333333, x=247.49759, y=87.79447]
+18.266666667 4:1:INSIDE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.75341797, x1=208.88235, y1=116.5631, x2=224.31476, y2=131.46335] ball=Point[t=18.266666667, x=216.59856, y=124.01323] above=Point[t=17.933333333, x=247.49759, y=87.79447]
+18.333333333 4:2:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.5307617, x1=213.07693, y1=126.63462, x2=226.53847, y2=141.82693] ball=Point[t=18.333333333, x=219.80771, y=134.23077] above=null
+18.6 4:2:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=18.5, x=223.9991, y=176.77824] above=null
+19.0 4:2:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=18.5, x=223.9991, y=176.77824] above=null
+19.166666667 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.46972656, x1=243.53847, y1=182.53847, x2=258.6154, y2=196.53847] ball=Point[t=19.166666667, x=251.07693, y=189.53847] above=null
+19.266666667 4:2:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.66259766, x1=248.03847, y1=174.53847, x2=263.65384, y2=188.53847] ball=Point[t=19.266666667, x=255.84616, y=181.53847] above=null
+19.333333333 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.266666667, x=255.84616, y=181.53847] above=null
+19.5 4:2:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.25073242, x1=260.9231, y1=177.38461, x2=274.9231, y2=189.6923] ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+19.6 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+20.0 4:2:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.3864746, x1=287.1154, y1=251.73077, x2=297.5, y2=266.73077] ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+20.266666667 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+20.5 4:2:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.083740234, x1=305.76923, y1=207.38461, x2=318.53845, y2=216.61539] ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+20.6 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+21.333333333 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.23168945, x1=361.25, y1=174.61539, x2=371.0577, y2=192.3077] ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+21.5 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+21.666666667 4:2:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.18103027, x1=369.03848, y1=172.21155, x2=377.5, y2=187.01924] ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+21.833333333 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=19.5, x=267.9231, y=183.53845] above=null
+22.5 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.3461914, x1=338.9231, y1=115.11539, x2=344.9231, y2=130.11539] ball=Point[t=22.5, x=341.9231, y=122.61539] above=null
+22.6 4:2:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.5385742, x1=319.32693, y1=95.67308, x2=332.98077, y2=109.71154] ball=Point[t=22.6, x=326.15387, y=102.69231] above=null
+22.666666667 4:2:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.6245117, x1=306.6346, y1=85.76923, x2=317.98077, y2=102.30769] ball=Point[t=22.666666667, x=312.30768, y=94.03847] above=Point[t=22.666666667, x=312.30768, y=94.03847]
+22.833333333 5:2:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.79248047, x1=271.59616, y1=75.85457, x2=285.5577, y2=91.376205] ball=Point[t=22.833333333, x=278.57693, y=83.61539] above=Point[t=22.833333333, x=278.57693, y=83.61539]
+23.166666667 5:2:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=23.0, x=241.34616, y=89.230774] above=Point[t=23.0, x=241.34616, y=89.230774]
+23.333333333 5:2:ABOVE_HOOP::球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=23.0, x=241.34616, y=89.230774] above=Point[t=23.0, x=241.34616, y=89.230774]
+23.5 5:3:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.61621094, x1=210.61539, y1=128.61539, x2=227.23077, y2=144.15384] ball=Point[t=23.5, x=218.92308, y=136.38461] above=null
+23.666666667 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=23.6, x=221.38611, y=156.0084] above=null
+24.0 5:3:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.21765137, x1=228.65385, y1=263.26923, x2=240.96155, y2=279.8077] ball=Point[t=23.6, x=221.38611, y=156.0084] above=null
+24.166666667 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=23.6, x=221.38611, y=156.0084] above=null
+24.5 5:3:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.20129395, x1=251.3077, y1=177.3077, x2=267.0, y2=192.53847] ball=Point[t=24.5, x=259.15384, y=184.92308] above=null
+24.6 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+24.933333333 5:3:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.40478516, x1=274.6154, y1=230.3077, x2=291.0769, y2=242.0] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.0 5:3:BALL_DETECTED::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.28393555, x1=281.15387, y1=247.40385, x2=291.53848, y2=261.0577] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.166666667 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.266666667 5:3:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.33813477, x1=291.3846, y1=234.6923, x2=307.53845, y2=251.46153] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.333333333 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.5 5:3:BALL_DETECTED::球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.34326172, x1=302.6154, y1=215.61539, x2=317.84616, y2=229.3077] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.833333333 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+25.933333333 5:3:BALL_DETECTED::球路最高點不足或預估距離過遠 tracked=Detection[cls=0, confidence=0.36914062, x1=340.0, y1=238.46155, x2=353.84616, y2=256.53848] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+26.166666667 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+26.666666667 5:3:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.27197266, x1=358.46155, y1=162.21155, x2=370.38464, y2=179.32693] ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+26.833333333 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=24.6, x=264.23077, y=186.0] above=null
+27.166666667 5:3:ABOVE_HOOP::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.7192383, x1=311.0769, y1=85.03846, x2=326.76923, y2=102.65385] ball=Point[t=27.166666667, x=318.92307, y=93.84615] above=Point[t=27.166666667, x=318.92307, y=93.84615]
+27.266666667 5:3:ABOVE_HOOP::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.76953125, x1=292.22717, y1=73.83369, x2=308.21274, y2=91.218] ball=Point[t=27.266666667, x=300.21997, y=82.52585] above=Point[t=27.266666667, x=300.21997, y=82.52585]
+27.333333333 5:3:ABOVE_HOOP::球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.42919922, x1=282.69232, y1=69.90385, x2=296.15387, y2=85.480774] ball=Point[t=27.333333333, x=289.4231, y=77.69231] above=Point[t=27.333333333, x=289.4231, y=77.69231]
+27.5 6:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.73339844, x1=251.73242, y1=72.30484, x2=267.6486, y2=87.54372] ball=Point[t=27.5, x=259.6905, y=79.92428] above=Point[t=27.5, x=259.6905, y=79.92428]
+27.666666667 6:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=27.666666667, x=232.30771, y=105.57693] above=Point[t=27.6, x=243.04568, y=88.56792]
+28.166666667 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.42138672, x1=241.0, y1=110.61539, x2=255.61539, y2=125.38461] ball=Point[t=28.166666667, x=248.3077, y=118.0] above=null
+28.333333333 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=28.266666667, x=251.75241, y=137.39905] above=null
+28.5 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.15478516, x1=253.5589, y1=195.1298, x2=264.58893, y2=199.0] ball=Point[t=28.266666667, x=251.75241, y=137.39905] above=null
+28.6 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=28.266666667, x=251.75241, y=137.39905] above=null
+28.666666667 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.19458008, x1=259.6154, y1=256.15387, x2=269.6154, y2=271.53848] ball=Point[t=28.266666667, x=251.75241, y=137.39905] above=null
+28.833333333 6:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=28.266666667, x=251.75241, y=137.39905] above=null
+29.166666667 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=29.166666667, x=266.0, y=182.76923] above=null
+32.5 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.5019531, x1=324.84616, y1=217.53847, x2=336.23077, y2=231.07692] ball=Point[t=29.266666667, x=266.46155, y=179.6923] above=null
+32.6 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=29.266666667, x=266.46155, y=179.6923] above=null
+33.5 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.15515137, x1=305.0, y1=175.6923, x2=318.53845, y2=189.53847] ball=Point[t=33.5, x=311.76923, y=182.61539] above=null
+33.6 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=33.5, x=311.76923, y=182.61539] above=null
+34.166666667 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.6557617, x1=279.84616, y1=132.84616, x2=294.15384, y2=147.15384] ball=Point[t=34.166666667, x=287.0, y=140.0] above=null
+34.266666667 6:3:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.78808594, x1=266.7506, y1=111.67609, x2=281.45132, y2=126.47416] ball=Point[t=34.266666667, x=274.10095, y=119.07512] above=null
+34.333333333 7:3:BALL_DETECTED::已確認近框短球路；出手角度無法確認 tracked=Detection[cls=0, confidence=0.39453125, x1=258.46155, y1=100.09616, x2=270.76923, y2=116.05769] ball=Point[t=34.333333333, x=264.6154, y=108.07693] above=null
+34.5 7:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=34.5, x=239.94952, y=88.69892] above=Point[t=34.5, x=239.94952, y=88.69892]
+35.166666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.6298828, x1=152.57692, y1=149.3077, x2=170.1923, y2=167.0] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+35.266666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+36.933333333 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.2998047, x1=148.3077, y1=229.84616, x2=160.15384, y2=252.92308] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+37.0 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+37.266666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.7084961, x1=140.0, y1=227.3077, x2=161.6923, y2=252.07692] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+37.333333333 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+37.666666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.23510742, x1=147.64424, y1=286.53848, x2=166.20193, y2=310.3846] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+37.833333333 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+38.0 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球尚未有足夠上升軌跡 tracked=Detection[cls=0, confidence=0.34521484, x1=148.84616, y1=285.0, x2=174.61539, y2=313.46155] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+38.166666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+38.5 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.3076172, x1=171.3077, y1=241.46153, x2=195.3077, y2=255.76923] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+38.6 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡中斷超過 0.45 秒 tracked=Detection[cls=0, confidence=0.5390625, x1=171.76923, y1=238.23077, x2=194.07692, y2=255.3077] ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+38.666666667 7:3:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=35.166666667, x=161.38461, y=158.15384] above=null
+39.5 7:3:BALL_DETECTED::球軌跡不足：1 / 4 點 tracked=Detection[cls=0, confidence=0.22363281, x1=238.65384, y1=152.5, x2=261.65384, y2=166.26923] ball=Point[t=39.5, x=250.15384, y=159.38461] above=null
+39.6 7:3:BALL_DETECTED::球軌跡不足：2 / 4 點 tracked=Detection[cls=0, confidence=0.64501953, x1=237.68225, y1=144.82738, x2=264.91873, y2=170.22552] ball=Point[t=39.6, x=251.30049, y=157.52646] above=null
+39.666666667 7:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=39.6, x=251.30049, y=157.52646] above=null
+39.833333333 7:3:BALL_DETECTED::球軌跡不足：3 / 4 點 tracked=Detection[cls=0, confidence=0.77734375, x1=233.88461, y1=95.60336, x2=255.7512, y2=118.14724] ball=Point[t=39.833333333, x=244.8179, y=106.875305] above=null
+39.933333333 7:3:ABOVE_HOOP::球路曲率或上升速度不符拋物線 tracked=Detection[cls=0, confidence=0.51904297, x1=227.04688, y1=66.47333, x2=250.07452, y2=87.831955] ball=Point[t=39.933333333, x=238.5607, y=77.15264] above=Point[t=39.933333333, x=238.5607, y=77.15264]
+40.0 7:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=39.933333333, x=238.5607, y=77.15264] above=Point[t=39.933333333, x=238.5607, y=77.15264]
+40.166666667 8:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.7607422, x1=220.33774, y1=37.908504, x2=239.20493, y2=56.94501] ball=Point[t=40.166666667, x=229.77133, y=47.426758] above=Point[t=40.166666667, x=229.77133, y=47.426758]
+40.333333333 8:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=40.266666667, x=225.22325, y=49.032303] above=Point[t=40.266666667, x=225.22325, y=49.032303]
+40.5 8:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.66064453, x1=211.40324, y1=61.47356, x2=227.65805, y2=78.79267] ball=Point[t=40.5, x=219.53064, y=70.13312] above=Point[t=40.5, x=219.53064, y=70.13312]
+40.666666667 8:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=40.6, x=217.3053, y=88.79266] above=Point[t=40.6, x=217.3053, y=88.79266]
+40.833333333 8:3:UNKNOWN:Ball identity uncertain: size changed during crossing:已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.1038208, x1=237.28516, y1=181.90506, x2=265.05377, y2=191.0] ball=Point[t=40.6, x=217.3053, y=88.79266] above=null
+40.933333333 8:3:UNKNOWN:Ball identity uncertain: size changed during crossing:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=40.933333333, x=184.84616, y=78.69231] above=null
+41.0 8:3:UNKNOWN:Ball identity uncertain: size changed during crossing:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=40.933333333, x=184.84616, y=78.69231] above=null
+41.166666667 8:3:UNKNOWN:Ball identity uncertain: size changed during crossing:球位置跳動／多球歧義，無法連續追蹤 tracked=null ball=Point[t=41.166666667, x=156.26923, y=95.230774] above=null
+41.266666667 8:3:UNKNOWN:Ball identity uncertain: size changed during crossing:未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=41.266666667, x=141.6923, y=112.46153] above=null
+41.333333333 8:3:BALL_DETECTED::已確認本次拋物線出手，持續追蹤 tracked=Detection[cls=0, confidence=0.15539551, x1=125.14423, y1=125.28847, x2=139.08655, y2=143.9423] ball=Point[t=41.333333333, x=132.11539, y=134.61539] above=null
+41.5 8:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡 tracked=null ball=Point[t=41.5, x=108.4236, y=188.8858] above=null
+SHOT 1 at=0.6 source=BALL_ARC outcome=確認進球
+SHOT 2 at=10.333333333 source=BALL_ARC outcome=確認未進
+SHOT 3 at=13.333333333 source=BALL_ARC outcome=確認未進
+SHOT 4 at=17.833333333 source=BALL_ARC outcome=確認進球
+SHOT 5 at=22.833333333 source=BALL_ARC outcome=確認進球
+SHOT 6 at=27.5 source=BALL_ARC outcome=無法判定
+SHOT 7 at=34.333333333 source=SHORT_HOOP_APPROACH outcome=無法判定
+SHOT 8 at=40.166666667 source=BALL_ARC outcome=無法判定
+TOTAL 8/3
+

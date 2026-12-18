@@ -1,0 +1,10 @@
+{
+  "format": "tflite",
+  "source_weight_sha256": "4c8154213d668011960e65b17a409d1f456821399826967b016c8f3e45c80453",
+  "input_size": 416,
+  "weights_retrained": false,
+  "exported": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\mobile-android\\verification-a54\\model-format-ab\\models\\basketball-fp32.tflite",
+  "files": {
+    "models\\basketball-fp32.tflite": "9259db7f2aed3fe8de1acf4cabbacfa86404546e6fcf14f8918b0b7f69afec3b"
+  }
+}

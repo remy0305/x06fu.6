@@ -1,0 +1,102 @@
+[
+  {
+    "index": 0,
+    "name": "two_score_three_miss.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\two_score_three_miss.mp4",
+    "fps": 30.0,
+    "frames": 503.0,
+    "width": 960.0,
+    "height": 540.0,
+    "seconds": 16.766666666666666
+  },
+  {
+    "index": 1,
+    "name": "two_score_two_miss.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\two_score_two_miss.mp4",
+    "fps": 30.0,
+    "frames": 403.0,
+    "width": 960.0,
+    "height": 540.0,
+    "seconds": 13.433333333333334
+  },
+  {
+    "index": 2,
+    "name": "投籃1.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃1.mp4",
+    "fps": 30.0,
+    "frames": 2567.0,
+    "width": 1920.0,
+    "height": 1080.0,
+    "seconds": 85.56666666666666
+  },
+  {
+    "index": 3,
+    "name": "投籃2.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃2.mp4",
+    "fps": 30.0,
+    "frames": 866.0,
+    "width": 1920.0,
+    "height": 1080.0,
+    "seconds": 28.866666666666667
+  },
+  {
+    "index": 4,
+    "name": "投籃3.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃3.mp4",
+    "fps": 30.0,
+    "frames": 1692.0,
+    "width": 1920.0,
+    "height": 1080.0,
+    "seconds": 56.4
+  },
+  {
+    "index": 5,
+    "name": "投籃4(3-8).mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃4(3-8).mp4",
+    "fps": 30.0,
+    "frames": 1260.0,
+    "width": 1920.0,
+    "height": 1080.0,
+    "seconds": 42.0
+  },
+  {
+    "index": 6,
+    "name": "投籃5(2-4).mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃5(2-4).mp4",
+    "fps": 30.0,
+    "frames": 1385.0,
+    "width": 1920.0,
+    "height": 1080.0,
+    "seconds": 46.166666666666664
+  },
+  {
+    "index": 7,
+    "name": "投籃6(5-11).mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃6(5-11).mp4",
+    "fps": 30.0,
+    "frames": 4565.0,
+    "width": 2560.0,
+    "height": 1440.0,
+    "seconds": 152.16666666666666
+  },
+  {
+    "index": 8,
+    "name": "投籃7(2-14).mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃7(2-14).mp4",
+    "fps": 30.0,
+    "frames": 2589.0,
+    "width": 2560.0,
+    "height": 1440.0,
+    "seconds": 86.3
+  },
+  {
+    "index": 9,
+    "name": "投籃8只重一個.mp4",
+    "path": "C:\\Users\\<user>\\Desktop\\textshot\\投籃8只重一個.mp4",
+    "fps": 30.0,
+    "frames": 2040.0,
+    "width": 2560.0,
+    "height": 1440.0,
+    "seconds": 68.0
+  }
+]

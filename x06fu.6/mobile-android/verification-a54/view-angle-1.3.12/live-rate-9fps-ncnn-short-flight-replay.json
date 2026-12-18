@@ -1,0 +1,143 @@
+[
+  {
+    "clip": "live-rate-00",
+    "shots": 5,
+    "made": 2,
+    "expected_shots": 5,
+    "expected_made": 2,
+    "matches_truth": true,
+    "processed": 151,
+    "focus": 63,
+    "attempts": [
+      {
+        "id": 1,
+        "time": 1.266666667,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 2,
+        "time": 4.666666667,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 3,
+        "time": 8.333333333,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 4,
+        "time": 11.666666667,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      },
+      {
+        "id": 5,
+        "time": 15,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      }
+    ],
+    "replay_throughput_fps": 11.635374265344955
+  },
+  {
+    "clip": "live-rate-06",
+    "shots": 4,
+    "made": 2,
+    "expected_shots": 4,
+    "expected_made": 2,
+    "matches_truth": true,
+    "processed": 415,
+    "focus": 215,
+    "attempts": [
+      {
+        "id": 1,
+        "time": 1.666666667,
+        "source": "BALL_ARC",
+        "outcome": "無法判定"
+      },
+      {
+        "id": 2,
+        "time": 15.666666667,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 3,
+        "time": 24,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      },
+      {
+        "id": 4,
+        "time": 42.333333333,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      }
+    ],
+    "replay_throughput_fps": 11.481049558454202
+  },
+  {
+    "clip": "live-rate-05",
+    "shots": 8,
+    "made": 3,
+    "expected_shots": 8,
+    "expected_made": 3,
+    "matches_truth": true,
+    "processed": 378,
+    "focus": 220,
+    "attempts": [
+      {
+        "id": 1,
+        "time": 0.6,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      },
+      {
+        "id": 2,
+        "time": 10.333333333,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 3,
+        "time": 13.333333333,
+        "source": "BALL_ARC",
+        "outcome": "確認未進"
+      },
+      {
+        "id": 4,
+        "time": 17.833333333,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      },
+      {
+        "id": 5,
+        "time": 22.833333333,
+        "source": "BALL_ARC",
+        "outcome": "確認進球"
+      },
+      {
+        "id": 6,
+        "time": 27.5,
+        "source": "BALL_ARC",
+        "outcome": "無法判定"
+      },
+      {
+        "id": 7,
+        "time": 34.333333333,
+        "source": "SHORT_HOOP_APPROACH",
+        "outcome": "無法判定"
+      },
+      {
+        "id": 8,
+        "time": 40.166666667,
+        "source": "BALL_ARC",
+        "outcome": "無法判定"
+      }
+    ],
+    "replay_throughput_fps": 10.582747459536833
+  }
+]

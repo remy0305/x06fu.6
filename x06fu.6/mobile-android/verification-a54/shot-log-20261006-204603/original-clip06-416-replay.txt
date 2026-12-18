@@ -1,0 +1,6 @@
+0.0 0:0:IDLE:
+26.0 0:0:BALL_DETECTED:
+43.1 1:0:BALL_DETECTED:
+GROUP reference-06/1/1 shots=1 made=0
+TOTAL shots=1 made=0
+

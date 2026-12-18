@@ -1,0 +1,813 @@
+[
+  {
+    "name": "fps30-phase0/1/1",
+    "shots": 8,
+    "made": 3,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.43333333333333335,
+        "shots": 1,
+        "made": 0,
+        "state": "IDLE",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.7666666666666666,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.0,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.1,
+        "shots": 3,
+        "made": 1,
+        "state": "MISS",
+        "reason": "Ball did not cross entry inside scoring zone",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 18.333333333333332,
+        "shots": 4,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球尚未有足夠上升軌跡"
+      },
+      {
+        "t": 22.633333333333333,
+        "shots": 5,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 23.466666666666665,
+        "shots": 5,
+        "made": 3,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.133333333333333,
+        "shots": 6,
+        "made": 3,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 34.36666666666667,
+        "shots": 7,
+        "made": 3,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 39.93333333333333,
+        "shots": 8,
+        "made": 3,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps12-phase0/1/1",
+    "shots": 7,
+    "made": 3,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.5,
+        "shots": 1,
+        "made": 0,
+        "state": "IDLE",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.7666666666666666,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.1,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.166666666666666,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 18.333333333333332,
+        "shots": 4,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球尚未有足夠上升軌跡"
+      },
+      {
+        "t": 22.766666666666666,
+        "shots": 5,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 23.5,
+        "shots": 5,
+        "made": 3,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.333333333333332,
+        "shots": 6,
+        "made": 3,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 40.166666666666664,
+        "shots": 7,
+        "made": 3,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps12-phase0.25/1/1",
+    "shots": 7,
+    "made": 2,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.4666666666666667,
+        "shots": 1,
+        "made": 0,
+        "state": "IDLE",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.033333333333333,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.2,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 17.7,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.7,
+        "shots": 5,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 23.466666666666665,
+        "shots": 5,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.3,
+        "shots": 6,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 40.13333333333333,
+        "shots": 7,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps12-phase0.5/1/1",
+    "shots": 7,
+    "made": 2,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.4666666666666667,
+        "shots": 1,
+        "made": 0,
+        "state": "IDLE",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.066666666666666,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.133333333333333,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 17.733333333333334,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 18.4,
+        "shots": 4,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.733333333333334,
+        "shots": 5,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.3,
+        "shots": 6,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 40.233333333333334,
+        "shots": 7,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps12-phase0.75/1/1",
+    "shots": 7,
+    "made": 2,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.6666666666666666,
+        "shots": 1,
+        "made": 0,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8333333333333333,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.066666666666666,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.166666666666666,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 17.733333333333334,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.733333333333334,
+        "shots": 5,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 23.5,
+        "shots": 5,
+        "made": 2,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.333333333333332,
+        "shots": 6,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 40.233333333333334,
+        "shots": 7,
+        "made": 2,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps7-phase0/1/1",
+    "shots": 6,
+    "made": 1,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.7333333333333333,
+        "shots": 1,
+        "made": 0,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8666666666666667,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.3,
+        "shots": 2,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.3,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 17.866666666666667,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 23.0,
+        "shots": 5,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.6,
+        "shots": 6,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps7-phase0.25/1/1",
+    "shots": 6,
+    "made": 1,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.7666666666666667,
+        "shots": 1,
+        "made": 0,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.7666666666666666,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.2,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.333333333333334,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 17.9,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.9,
+        "shots": 5,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.466666666666665,
+        "shots": 6,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps7-phase0.5/1/1",
+    "shots": 4,
+    "made": 1,
+    "shot_windows": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.8,
+        "shots": 1,
+        "made": 0,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.233333333333333,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.933333333333334,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.366666666666667,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  },
+  {
+    "name": "fps7-phase0.75/1/1",
+    "shots": 5,
+    "made": 1,
+    "shot_windows": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "made_windows": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "t": 0.7,
+        "shots": 1,
+        "made": 0,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 1.8333333333333333,
+        "shots": 1,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "球軌跡不足：1 / 4 點"
+      },
+      {
+        "t": 10.266666666666667,
+        "shots": 2,
+        "made": 1,
+        "state": "MADE",
+        "reason": "Above > Entry > Center > Exit (downward)",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 13.4,
+        "shots": 3,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 22.966666666666665,
+        "shots": 4,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      },
+      {
+        "t": 27.566666666666666,
+        "shots": 5,
+        "made": 1,
+        "state": "ABOVE_HOOP",
+        "reason": "",
+        "arc_reason": "已確認本次拋物線出手，持續追蹤"
+      }
+    ]
+  }
+]

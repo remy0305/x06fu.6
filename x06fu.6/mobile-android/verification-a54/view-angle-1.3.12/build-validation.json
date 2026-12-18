@@ -1,0 +1,147 @@
+{
+  "jvm": {
+    "tests": 151,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "apk_sha256": "6839b821a92ef71284627d9377042e20b285c603bd8fb973550662aa323f74d0",
+  "asset_native_entries": [
+    {
+      "name": "lib/arm64-v8a/libc++_shared.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libmediapipe_tasks_vision_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libncnn.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libonnxruntime.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libonnxruntime4j_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libsurface_util_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/x86_64/libimage_processing_util_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/x86_64/libonnxruntime.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/x86_64/libonnxruntime4j_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "lib/x86_64/libsurface_util_jni.so",
+      "unchanged": true
+    },
+    {
+      "name": "assets/basketball.onnx",
+      "unchanged": true
+    },
+    {
+      "name": "assets/model-config.json",
+      "unchanged": true
+    },
+    {
+      "name": "assets/ncnn/model.ncnn.bin",
+      "unchanged": true
+    },
+    {
+      "name": "assets/ncnn/model.ncnn.param",
+      "unchanged": true
+    },
+    {
+      "name": "assets/pose_landmarker_lite.task",
+      "unchanged": true
+    },
+    {
+      "name": "lib/arm64-v8a/libswish_ncnn.so",
+      "unchanged": true
+    }
+  ],
+  "added_asset_native_entries": [],
+  "shot_debug_unchanged": true,
+  "model_sha256": "4c8154213d668011960e65b17a409d1f456821399826967b016c8f3e45c80453",
+  "device_models": {
+    "passed": 10,
+    "seconds": 400.184
+  },
+  "device_camera": {
+    "passed": 8,
+    "seconds": 72.797
+  },
+  "camera_repeat": {
+    "passed": 1,
+    "seconds": 28.854
+  },
+  "camera_metrics": [
+    {
+      "mode": "actual_camera_fps",
+      "trial": 0,
+      "wall_ms": 1791448039969,
+      "backend": "NCNN_FP16_CPU",
+      "input_size": 416,
+      "skeleton": false,
+      "angles": false,
+      "captured": 592,
+      "completed": 153,
+      "drawn": 153,
+      "camera_callback_fps": 29.59925876528675,
+      "analysis_fps": 7.647902909846798,
+      "overlay_draw_fps": 7.645603220331135,
+      "processing_ms": 128.35702979084968,
+      "callback_to_completion_ms": 153.0432956928105,
+      "callback_to_draw_ms": 165.04417955555556,
+      "statistics": "投籃 0　進球 0　命中率 0.0%",
+      "shots": 0,
+      "made": 0,
+      "expected_shots": null,
+      "expected_made": null,
+      "status": "等待投籃　球追蹤 6.8 FPS／147 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡",
+      "kept_running": true
+    },
+    {
+      "mode": "actual_camera_fps",
+      "trial": 0,
+      "wall_ms": 1791448247506,
+      "backend": "NCNN_FP16_CPU",
+      "input_size": 416,
+      "skeleton": false,
+      "angles": false,
+      "captured": 592,
+      "completed": 191,
+      "drawn": 191,
+      "camera_callback_fps": 29.599257681629123,
+      "analysis_fps": 9.607991278737721,
+      "overlay_draw_fps": 9.613430276039903,
+      "processing_ms": 102.48526854450262,
+      "callback_to_completion_ms": 127.70924755497381,
+      "callback_to_draw_ms": 139.75158120942413,
+      "statistics": "投籃 0　進球 0　命中率 0.0%",
+      "shots": 0,
+      "made": 0,
+      "expected_shots": null,
+      "expected_made": null,
+      "status": "等待投籃　球追蹤 10.0 FPS／101 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡",
+      "kept_running": true
+    }
+  ],
+  "cold_start_ready": true
+}

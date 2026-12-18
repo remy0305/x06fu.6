@@ -1,0 +1,503 @@
+[
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 624800,
+        "address": 641184,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 1210520,
+        "address": 1243288,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 1250352,
+        "address": 1299504,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libc++_shared.so",
+    "zip_offset": 5488640,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 26048,
+        "address": 42432,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 26984,
+        "address": 59752,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "zip_offset": 6750208,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 13877248,
+        "address": 13877248,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 14211408,
+        "address": 14227792,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libmediapipe_tasks_vision_jni.so",
+    "zip_offset": 6782976,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 9822672,
+        "address": 9839056,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 9956096,
+        "address": 9988864,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libncnn.so",
+    "zip_offset": 21184512,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 18898176,
+        "address": 18914560,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 19337872,
+        "address": 19370640,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libonnxruntime.so",
+    "zip_offset": 31162368,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 73088,
+        "address": 89472,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libonnxruntime4j_jni.so",
+    "zip_offset": 50511872,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2448,
+        "address": 18832,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libsurface_util_jni.so",
+    "zip_offset": 50593792,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 30112,
+        "address": 46496,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 31096,
+        "address": 63864,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/arm64-v8a/libswish_ncnn.so",
+    "zip_offset": 50610176,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 45392,
+        "address": 61776,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 46080,
+        "address": 78848,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/x86_64/libimage_processing_util_jni.so",
+    "zip_offset": 50659328,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 22739792,
+        "address": 22756176,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 23171696,
+        "address": 23204464,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/x86_64/libonnxruntime.so",
+    "zip_offset": 50708480,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 70848,
+        "address": 87232,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/x86_64/libonnxruntime4j_jni.so",
+    "zip_offset": 73891840,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2544,
+        "address": 18928,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-NCNN-1.3.12.apk",
+    "name": "lib/x86_64/libsurface_util_jni.so",
+    "zip_offset": 73973760,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 9822672,
+        "address": 9839056,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 9956096,
+        "address": 9988864,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/arm64-v8a/libncnn.so",
+    "zip_offset": 39108608,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 624800,
+        "address": 641184,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 1210520,
+        "address": 1243288,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 1250352,
+        "address": 1299504,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/arm64-v8a/libc++_shared.so",
+    "zip_offset": 37273600,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 31024,
+        "address": 47408,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 32048,
+        "address": 64816,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/arm64-v8a/libformat_ab.so",
+    "zip_offset": 16384,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2441216,
+        "address": 2441216,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2498648,
+        "address": 2515032,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/arm64-v8a/libtensorflowlite_gpu_jni.so",
+    "zip_offset": 49086464,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 4259840,
+        "address": 4259840,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 4297096,
+        "address": 4313480,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/arm64-v8a/libtensorflowlite_jni.so",
+    "zip_offset": 51593216,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2588672,
+        "address": 2588672,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 2642224,
+        "address": 2658608,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/x86_64/libtensorflowlite_gpu_jni.so",
+    "zip_offset": 55918592,
+    "zip_16k": true
+  },
+  {
+    "loads": [
+      {
+        "offset": 0,
+        "address": 0,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 5996544,
+        "address": 5996544,
+        "alignment": 16384,
+        "compatible": true
+      },
+      {
+        "offset": 6030160,
+        "address": 6046544,
+        "alignment": 16384,
+        "compatible": true
+      }
+    ],
+    "elf_16k": true,
+    "source": "dist/SwishAI-Android-test.apk",
+    "name": "lib/x86_64/libtensorflowlite_jni.so",
+    "zip_offset": 125894656,
+    "zip_16k": true
+  }
+]

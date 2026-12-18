@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.BallAssociationTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.015">
+  <properties/>
+  <testcase name="weakTrackingCannotContinueIndefinitely" classname="com.swishai.mobile.BallAssociationTest" time="0.002"/>
+  <testcase name="strongFirstBallCanAcceptOneWeakerRisingPointNearRim" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <testcase name="reorderedFrameCannotExtendTrajectory" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <testcase name="distantWeakObservationCannotContinue" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <testcase name="weakObservationCanContinueSupportedMotion" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <testcase name="weakSecondPointCannotBeStaleDownwardOrDifferentSizedBlob" classname="com.swishai.mobile.BallAssociationTest" time="0.001"/>
+  <testcase name="predictionAvoidsBallAtOldPosition" classname="com.swishai.mobile.BallAssociationTest" time="0.001"/>
+  <testcase name="ambiguityDoesNotChooseArbitraryBall" classname="com.swishai.mobile.BallAssociationTest" time="0.005"/>
+  <testcase name="weakBallCannotStartTrajectory" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <testcase name="weakSecondPointNeedsRimAndStrongFirstEvidence" classname="com.swishai.mobile.BallAssociationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

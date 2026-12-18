@@ -1,0 +1,84 @@
+0.0 0:0:IDLE:
+3.1666666666666665 1:0:ABOVE_HOOP:
+4.0 1:0:MISS:Ball did not cross entry inside scoring zone
+4.5 1:0:BALL_DETECTED:
+10.166666666666666 2:0:BALL_DETECTED:
+10.333333333333334 2:0:ABOVE_HOOP:
+12.333333333333334 2:0:UNKNOWN:Ball tracking lost before exit
+16.0 2:0:ABOVE_HOOP:
+16.333333333333332 3:0:ABOVE_HOOP:
+16.833333333333332 3:0:MISS:Ball left scoring zone before crossing exit line
+17.666666666666668 3:0:BALL_DETECTED:
+24.0 3:0:ABOVE_HOOP:
+25.166666666666668 3:0:MISS:Ball left scoring zone before crossing exit line
+25.666666666666668 3:0:ABOVE_HOOP:
+26.0 3:0:MISS:Ball did not cross entry inside scoring zone
+26.5 3:0:BALL_DETECTED:
+32.0 3:0:ABOVE_HOOP:
+33.166666666666664 3:0:MISS:Ball did not cross entry inside scoring zone
+33.666666666666664 3:0:BALL_DETECTED:
+36.666666666666664 3:0:ABOVE_HOOP:
+37.0 4:0:ABOVE_HOOP:
+37.666666666666664 4:0:MISS:Ball did not cross entry inside scoring zone
+38.166666666666664 4:0:BALL_DETECTED:
+38.333333333333336 4:0:ABOVE_HOOP:
+38.833333333333336 4:0:MISS:Ball did not cross entry inside scoring zone
+39.166666666666664 5:0:MISS:Ball did not cross entry inside scoring zone
+39.333333333333336 5:0:BALL_DETECTED:
+42.166666666666664 5:0:ABOVE_HOOP:
+42.833333333333336 6:0:ABOVE_HOOP:
+43.0 6:0:MISS:Ball did not cross entry inside scoring zone
+43.5 6:0:BALL_DETECTED:
+44.0 6:0:ABOVE_HOOP:
+44.166666666666664 6:0:MISS:Ball did not cross entry inside scoring zone
+44.666666666666664 6:0:BALL_DETECTED:
+47.833333333333336 6:0:ABOVE_HOOP:
+48.166666666666664 6:0:MISS:Ball did not cross entry inside scoring zone
+48.666666666666664 6:0:BALL_DETECTED:
+50.166666666666664 6:0:ABOVE_HOOP:
+51.333333333333336 6:0:UNKNOWN:Ball tracking lost before exit
+54.333333333333336 7:0:UNKNOWN:Ball tracking lost before exit
+54.666666666666664 7:0:ABOVE_HOOP:
+55.333333333333336 7:0:MISS:Ball did not cross entry inside scoring zone
+60.666666666666664 7:0:ABOVE_HOOP:
+60.833333333333336 8:0:ABOVE_HOOP:
+62.666666666666664 8:0:UNKNOWN:Ball tracking lost before exit
+63.166666666666664 8:0:BALL_DETECTED:
+63.333333333333336 8:0:ABOVE_HOOP:
+65.33333333333333 8:0:UNKNOWN:Ball tracking lost before exit
+71.83333333333333 8:0:BALL_DETECTED:
+72.83333333333333 8:0:ABOVE_HOOP:
+73.5 8:0:MISS:Ball did not cross entry inside scoring zone
+74.0 8:0:ABOVE_HOOP:
+74.16666666666667 9:0:ABOVE_HOOP:
+75.33333333333333 9:0:MISS:Ball did not cross entry inside scoring zone
+81.0 10:0:ABOVE_HOOP:
+81.83333333333333 10:0:MISS:Ball did not cross entry inside scoring zone
+82.5 10:0:BALL_DETECTED:
+93.5 10:0:ABOVE_HOOP:
+93.66666666666667 11:0:ABOVE_HOOP:
+94.5 11:0:MISS:Ball did not cross entry inside scoring zone
+115.5 12:0:MISS:Ball did not cross entry inside scoring zone
+115.83333333333333 12:0:ABOVE_HOOP:
+117.83333333333333 12:0:UNKNOWN:Ball tracking lost before exit
+120.5 13:0:UNKNOWN:Ball tracking lost before exit
+120.66666666666667 13:0:ABOVE_HOOP:
+121.16666666666667 13:0:MISS:Ball did not cross entry inside scoring zone
+124.66666666666667 14:0:MISS:Ball did not cross entry inside scoring zone
+125.0 14:0:ABOVE_HOOP:
+125.66666666666667 14:1:MADE:Above > Entry > Center > Exit (downward)
+130.33333333333334 15:1:MADE:Above > Entry > Center > Exit (downward)
+134.5 16:1:ABOVE_HOOP:
+136.33333333333334 16:1:UNKNOWN:Ball tracking lost before exit
+139.5 16:1:ABOVE_HOOP:
+139.83333333333334 16:1:MISS:Ball did not cross entry inside scoring zone
+142.33333333333334 16:1:ABOVE_HOOP:
+142.83333333333334 16:1:MISS:Ball did not cross entry inside scoring zone
+146.16666666666666 16:1:ABOVE_HOOP:
+146.33333333333334 17:1:ABOVE_HOOP:
+146.83333333333334 17:1:MISS:Ball did not cross entry inside scoring zone
+150.66666666666666 17:1:ABOVE_HOOP:
+151.0 17:1:MISS:Ball did not cross entry inside scoring zone
+GROUP reference-07/1/1 shots=17 made=1
+TOTAL shots=17 made=1
+

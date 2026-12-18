@@ -1,0 +1,72 @@
+[
+  {
+    "file": "視角2_位子1_出手15_3-6-15.mp4",
+    "expected_shots_from_filename": 15,
+    "expected_made_from_filename": 3,
+    "desktop_shots": 0,
+    "desktop_made": 0,
+    "shot_difference": -15,
+    "made_difference": -3,
+    "sampled_frames": 1741
+  },
+  {
+    "file": "視角2_位子2_出手1_1-視角3_位子2_出手6_2-3-5.mp4",
+    "expected_shots_from_filename": 7,
+    "expected_made_from_filename": 4,
+    "desktop_shots": 0,
+    "desktop_made": 0,
+    "shot_difference": -7,
+    "made_difference": -4,
+    "sampled_frames": 1167
+  },
+  {
+    "file": "視角2_位子2_出手9_3-4.mp4",
+    "expected_shots_from_filename": 9,
+    "expected_made_from_filename": 2,
+    "desktop_shots": 0,
+    "desktop_made": 0,
+    "shot_difference": -9,
+    "made_difference": -2,
+    "sampled_frames": 834
+  },
+  {
+    "file": "視角2_位子3_出手1_1-視角3_位子2_出手10_3.mp4.mp4",
+    "expected_shots_from_filename": 11,
+    "expected_made_from_filename": 2,
+    "desktop_shots": 0,
+    "desktop_made": 0,
+    "shot_difference": -11,
+    "made_difference": -2,
+    "sampled_frames": 1431
+  },
+  {
+    "file": "視角3_位子3_出手6_2-6.mp4",
+    "expected_shots_from_filename": 6,
+    "expected_made_from_filename": 2,
+    "desktop_shots": 15,
+    "desktop_made": 1,
+    "shot_difference": 9,
+    "made_difference": -1,
+    "sampled_frames": 1826
+  },
+  {
+    "file": "視角3_位子4_出手7_2-4-6.mp4",
+    "expected_shots_from_filename": 7,
+    "expected_made_from_filename": 3,
+    "desktop_shots": 6,
+    "desktop_made": 0,
+    "shot_difference": -1,
+    "made_difference": -3,
+    "sampled_frames": 1036
+  },
+  {
+    "file": "視角3_位子5_出手8_5-8.mp4",
+    "expected_shots_from_filename": 8,
+    "expected_made_from_filename": 2,
+    "desktop_shots": 4,
+    "desktop_made": 0,
+    "shot_difference": -4,
+    "made_difference": -2,
+    "sampled_frames": 816
+  }
+]

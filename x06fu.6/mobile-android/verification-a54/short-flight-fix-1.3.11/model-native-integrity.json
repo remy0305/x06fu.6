@@ -1,0 +1,87 @@
+[
+  {
+    "file": "lib/arm64-v8a/libc++_shared.so",
+    "unchanged": true,
+    "sha256": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+  },
+  {
+    "file": "lib/arm64-v8a/libimage_processing_util_jni.so",
+    "unchanged": true,
+    "sha256": "3e0071afcdc7e321f839e196d266014182f18d0988e4455acc9857a085b2184e"
+  },
+  {
+    "file": "lib/arm64-v8a/libmediapipe_tasks_vision_jni.so",
+    "unchanged": true,
+    "sha256": "a213bc88d2c9009d01000e85c53540d835374550a5ec0039d0c2d452d74d7a9d"
+  },
+  {
+    "file": "lib/arm64-v8a/libncnn.so",
+    "unchanged": true,
+    "sha256": "17f3c033ef4837262919e179f26c4ef439dbb4a452d595a12086cbdf953310fb"
+  },
+  {
+    "file": "lib/arm64-v8a/libonnxruntime.so",
+    "unchanged": true,
+    "sha256": "b67e18edab9f63f8672c2d4843266e226558099f1aaefe66bd033fdbe365987b"
+  },
+  {
+    "file": "lib/arm64-v8a/libonnxruntime4j_jni.so",
+    "unchanged": true,
+    "sha256": "ebe51b6a8781949e6b36973b6c2c630e090b5fdda9626bb7998aae4597fd467d"
+  },
+  {
+    "file": "lib/arm64-v8a/libsurface_util_jni.so",
+    "unchanged": true,
+    "sha256": "ee3f0d56f81cc0a301db32dc4fd51274c3216733b4c40172768e38bc5049a265"
+  },
+  {
+    "file": "lib/arm64-v8a/libswish_ncnn.so",
+    "unchanged": true,
+    "sha256": "eabccc909ef56a5a2a2de96f3c39052827f64a9142a33981f4d154a46d5b0d05"
+  },
+  {
+    "file": "lib/x86_64/libimage_processing_util_jni.so",
+    "unchanged": true,
+    "sha256": "676e3e280c10dcb9b71ef5bb727552610dc73c7ec85af54c7c898f82785c33d7"
+  },
+  {
+    "file": "lib/x86_64/libonnxruntime.so",
+    "unchanged": true,
+    "sha256": "c85127fcb089c13937ac25fe2c66713379f9bece7667a4847c316ac2acceae28"
+  },
+  {
+    "file": "lib/x86_64/libonnxruntime4j_jni.so",
+    "unchanged": true,
+    "sha256": "8519639c0de2701e9b5b02be2e568e43793c12f0a4c452de26d10752ef849233"
+  },
+  {
+    "file": "lib/x86_64/libsurface_util_jni.so",
+    "unchanged": true,
+    "sha256": "cd425e10a365fb3695e53f1e46227d44d89f14854da4f1258ef079c80c752339"
+  },
+  {
+    "file": "assets/basketball.onnx",
+    "unchanged": true,
+    "sha256": "ac3f2034153889d2eea3015de3574d5d87ed3b4c0c07fb560d15595e85d8b0ab"
+  },
+  {
+    "file": "assets/model-config.json",
+    "unchanged": true,
+    "sha256": "acfe7d1cc64eb106d1852623a0880cbf6fc1b20c2a98e07b49d3b1b65ca7ec05"
+  },
+  {
+    "file": "assets/ncnn/model.ncnn.bin",
+    "unchanged": true,
+    "sha256": "aeca4f60c82a848fbd1526b28267149c380e3de85c8c61bab5d993548559ab8a"
+  },
+  {
+    "file": "assets/ncnn/model.ncnn.param",
+    "unchanged": true,
+    "sha256": "d9254e4e1d746f4df3dcea7d366865a97ab42d24f19f534ec282aae24397d420"
+  },
+  {
+    "file": "assets/pose_landmarker_lite.task",
+    "unchanged": true,
+    "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+  }
+]

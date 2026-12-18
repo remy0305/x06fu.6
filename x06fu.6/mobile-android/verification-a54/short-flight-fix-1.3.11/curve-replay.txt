@@ -1,0 +1,114 @@
+0.0 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡
+0.3 0:0:IDLE::未偵測到可靠籃框
+0.43333333333333335 0:0:IDLE::球軌跡不足：2 / 4 點
+0.6 0:0:ABOVE_HOOP::球軌跡不足：3 / 4 點
+0.7333333333333333 1:0:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+1.1666666666666667 1:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+1.8666666666666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+2.0 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+3.6 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+3.7333333333333334 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+5.3 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+5.433333333333334 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+5.6 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤
+5.733333333333333 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+6.0 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+6.166666666666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點
+6.3 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤
+6.6 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+6.733333333333333 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤
+6.866666666666666 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+7.0 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點
+7.166666666666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點
+7.3 1:1:MADE:Above > Entry > Center > Exit (downward):球位置跳動／多球歧義，無法連續追蹤
+7.6 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+9.866666666666667 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+10.0 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點
+10.166666666666666 1:1:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點
+10.3 2:1:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤
+10.433333333333334 2:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+10.733333333333333 2:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+11.0 2:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+11.3 2:1:MISS:Ball did not cross entry inside scoring zone:已確認本次拋物線出手，持續追蹤
+11.6 2:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+13.0 2:1:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點
+13.166666666666666 2:1:ABOVE_HOOP::球軌跡不足：2 / 4 點
+13.3 3:1:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+13.733333333333333 3:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+14.0 3:1:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+14.166666666666666 3:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+14.3 3:1:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+14.6 3:1:MISS:Ball did not cross entry inside scoring zone:已確認近框短球路；出手角度無法確認
+14.866666666666667 3:1:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡
+15.0 3:1:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+17.433333333333334 3:1:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點
+17.6 3:1:ABOVE_HOOP::球軌跡不足：2 / 4 點
+17.733333333333334 4:1:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+18.0 4:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+18.3 4:2:MADE:Observed above and below: ordered crossings supported by recent parabola:已確認近框短球路；出手角度無法確認
+18.433333333333334 4:2:MADE:Observed above and below: ordered crossings supported by recent parabola:未偵測到球；請讓球與籃框清楚入鏡
+18.866666666666667 4:2:MADE:Observed above and below: ordered crossings supported by recent parabola:球位置跳動／多球歧義，無法連續追蹤
+19.0 4:2:MADE:Observed above and below: ordered crossings supported by recent parabola:未偵測到球；請讓球與籃框清楚入鏡
+19.166666666666668 4:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+22.6 4:2:BALL_DETECTED::球軌跡不足：1 / 4 點
+22.733333333333334 4:2:ABOVE_HOOP::球軌跡不足：2 / 4 點
+22.866666666666667 5:2:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+23.166666666666668 5:2:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+23.3 5:2:INSIDE_HOOP::已確認近框短球路；出手角度無法確認
+23.6 5:2:INSIDE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+23.733333333333334 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+23.866666666666667 5:3:MADE:Above > Entry > Center > Exit (downward):已確認近框短球路；出手角度無法確認
+24.0 5:3:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡
+24.166666666666668 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+25.0 5:3:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+25.166666666666668 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+25.433333333333334 5:3:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：2 / 4 點
+25.6 5:3:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點
+25.733333333333334 5:3:MADE:Above > Entry > Center > Exit (downward):球尚未有足夠上升軌跡
+25.866666666666667 5:3:MADE:Above > Entry > Center > Exit (downward):球路最高點不足或預估距離過遠
+26.166666666666668 5:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+27.166666666666668 5:3:ABOVE_HOOP::球軌跡不足：1 / 4 點
+27.3 5:3:ABOVE_HOOP::球軌跡不足：2 / 4 點
+27.433333333333334 6:3:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+27.866666666666667 6:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+28.166666666666668 6:3:MISS:Ball did not cross entry inside scoring zone:已確認近框短球路；出手角度無法確認
+28.433333333333334 6:3:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡
+28.6 6:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+28.733333333333334 6:3:MISS:Ball did not cross entry inside scoring zone:球尚未有足夠上升軌跡
+28.866666666666667 6:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+29.3 6:3:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+29.6 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+31.433333333333334 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點
+31.6 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+32.0 6:3:BALL_DETECTED::球軌跡不足：2 / 4 點
+32.166666666666664 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+32.43333333333333 6:3:BALL_DETECTED::球軌跡不足：3 / 4 點
+32.6 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+34.166666666666664 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點
+34.3 6:3:BALL_DETECTED::球軌跡不足：2 / 4 點
+34.43333333333333 7:3:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+34.6 7:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+35.0 7:3:MISS:Ball did not cross entry inside scoring zone:已確認近框短球路；出手角度無法確認
+35.166666666666664 7:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+37.0 7:3:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點
+37.166666666666664 7:3:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：2 / 4 點
+37.3 7:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+38.166666666666664 7:3:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：1 / 4 點
+38.3 7:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+38.733333333333334 7:3:MISS:Ball did not cross entry inside scoring zone:球軌跡不足：2 / 4 點
+38.86666666666667 7:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+39.6 7:3:BALL_DETECTED::球軌跡不足：1 / 4 點
+39.733333333333334 7:3:BALL_DETECTED::球軌跡不足：2 / 4 點
+39.86666666666667 7:3:ABOVE_HOOP::球軌跡不足：3 / 4 點
+40.0 7:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+40.166666666666664 8:3:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+40.3 8:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+40.43333333333333 8:3:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+40.6 8:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+41.0 8:3:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+41.166666666666664 8:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+41.43333333333333 8:3:MISS:Ball did not cross entry inside scoring zone:已確認近框短球路；出手角度無法確認
+41.6 8:3:MISS:Ball did not cross entry inside scoring zone:未偵測到球；請讓球與籃框清楚入鏡
+GROUP 投籃4(3-8)/1/1 shots=8 made=3
+TOTAL shots=8 made=3
+

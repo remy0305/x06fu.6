@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.ShotDebugTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.03">
+  <properties/>
+  <testcase name="twoPointsWithLongGapAreNotEnough" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="singleUpwardOutlierDoesNotCancelMake" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="bounceNeedsTwoConsistentUpwardPoints" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="geometryDoesNotChaseBallDuringCrossing" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="weakLargeBlobCannotCompleteCrossing" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="orderedCrossingsAndCooldown" classname="com.swishai.mobile.ShotDebugTest" time="0.005"/>
+  <testcase name="suddenBallSizeChangeCannotProveCrossing" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="sampledSegmentCanCrossAllLinesInOrder" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="widenedZoneStillRejectsSideDeparture" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="missedShotDoesNotRestrictNextAboveObservation" classname="com.swishai.mobile.ShotDebugTest" time="0.002"/>
+  <testcase name="longOcclusionEndingBesideHoopCannotDrawFalseCrossing" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="confirmedCenterCanRecoverExitBeyondOldSearchBoundary" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="twoWeakPointsCannotConfirmMake" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="farBelowObservationWithoutCenterCannotScore" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="twoStrongRecentObservationsCanProveOrderedCrossing" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="weakSideObservationAfterMissingFramesCannotProveMake" classname="com.swishai.mobile.ShotDebugTest" time="0.003"/>
+  <testcase name="overlapWithoutAboveCannotScore" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="sideDepartureExplainsMiss" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="parabolaCannotBridgeLongOcclusion" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="departureAfterConfirmedExitDoesNotBecomeMiss" classname="com.swishai.mobile.ShotDebugTest" time="0.005"/>
+  <testcase name="longOcclusionCannotBridgeToMade" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="parabolaCannotConfirmWithoutObservedBelowOrWithSideDeparture" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <testcase name="observedParabolaBridgesSparseEntryWithoutInventedBall" classname="com.swishai.mobile.ShotDebugTest" time="0.006"/>
+  <testcase name="lateExitRecoveryIsUnconfirmed" classname="com.swishai.mobile.ShotDebugTest" time="0.001"/>
+  <testcase name="trackingLossDoesNotKeepNextShotInEntryOnlyRegion" classname="com.swishai.mobile.ShotDebugTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

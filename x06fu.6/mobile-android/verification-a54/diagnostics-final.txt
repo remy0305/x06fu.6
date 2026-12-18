@@ -1,0 +1,304 @@
+﻿2026-10-04 16:01:55.185 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:01:55.277 [main] Model loading
+2026-10-04 16:01:55.295 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:01:55.492 [main] Request camera permission
+2026-10-04 16:01:56.505 [main] Models ready
+2026-10-04 16:01:56.984 [main] Camera permission result=true
+2026-10-04 16:01:56.998 [main] Camera provider requested; generation=1
+2026-10-04 16:01:57.033 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:01:57.166 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:02:13.807 [main] Initialize/resume continuous analysis token=4
+2026-10-04 16:02:32.291 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:44.680 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:46.350 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:46.934 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:48.534 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:50.099 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:10.889 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:11.041 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:11.190 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:16.284 [main] Stop inference; preview remains bound
+2026-10-04 16:03:20.302 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:05:19.636 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:05:19.752 [main] Camera provider requested; generation=3
+2026-10-04 16:05:19.807 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:05:22.079 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:48.228 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:18:48.331 [main] Model loading
+2026-10-04 16:18:48.350 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:48.517 [main] Camera provider requested; generation=1
+2026-10-04 16:18:48.914 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:49.678 [main] Models ready
+2026-10-04 16:18:50.537 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:18:50.629 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:18:50.654 [main] Camera provider requested; generation=3
+2026-10-04 16:18:50.673 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:18:51.886 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:18:51.965 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:18:51.984 [main] Camera provider requested; generation=5
+2026-10-04 16:18:52.005 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:53.236 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:18:54.330 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:54.335 [main] Activity destroyed
+2026-10-04 16:18:54.448 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:18:54.473 [main] Model loading
+2026-10-04 16:18:54.487 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:54.565 [main] Camera provider requested; generation=1
+2026-10-04 16:18:54.628 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:55.645 [main] Models ready
+2026-10-04 16:18:55.938 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:18:55.940 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.942 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:18:55.943 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.945 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:18:55.947 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.948 [main] Initialize/resume continuous analysis token=9
+2026-10-04 16:18:55.950 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.952 [main] Initialize/resume continuous analysis token=11
+2026-10-04 16:18:55.955 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.957 [main] Initialize/resume continuous analysis token=13
+2026-10-04 16:18:55.959 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.960 [main] Initialize/resume continuous analysis token=15
+2026-10-04 16:18:55.963 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.966 [main] Initialize/resume continuous analysis token=17
+2026-10-04 16:18:55.968 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.970 [main] Initialize/resume continuous analysis token=19
+2026-10-04 16:18:55.972 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.973 [main] Initialize/resume continuous analysis token=21
+2026-10-04 16:18:55.975 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.977 [main] Skeleton=false Pose needed=true
+2026-10-04 16:18:55.979 [main] Angles=false Pose needed=false
+2026-10-04 16:18:55.980 [main] Skeleton=true Pose needed=true
+2026-10-04 16:18:55.981 [main] Angles=true Pose needed=true
+2026-10-04 16:18:55.982 [main] Reset statistics generation=23
+2026-10-04 16:18:55.984 [main] Initialize/resume continuous analysis token=24
+2026-10-04 16:18:56.989 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:57.067 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:57.101 [main] Camera provider requested; generation=3
+2026-10-04 16:18:57.137 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:58.463 [main] Initialize/resume continuous analysis token=26
+2026-10-04 16:18:59.728 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:59.732 [main] Activity destroyed
+2026-10-04 16:21:30.437 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:21:30.551 [main] Model loading
+2026-10-04 16:21:30.575 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:30.734 [main] Camera provider requested; generation=1
+2026-10-04 16:21:31.026 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:31.660 [main] Models ready
+2026-10-04 16:21:32.255 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:21:32.347 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:21:32.406 [main] Camera provider requested; generation=3
+2026-10-04 16:21:32.434 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:21:33.717 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:21:33.972 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:21:34.019 [main] Camera provider requested; generation=5
+2026-10-04 16:21:34.058 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:35.198 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:21:36.154 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:36.183 [main] Activity destroyed
+2026-10-04 16:21:36.369 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:21:36.396 [main] Model loading
+2026-10-04 16:21:36.399 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:36.578 [main] Camera provider requested; generation=1
+2026-10-04 16:21:36.661 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:37.494 [main] Models ready
+2026-10-04 16:21:37.899 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:21:37.901 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.903 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:21:37.905 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.906 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:21:37.907 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.908 [main] Initialize/resume continuous analysis token=9
+2026-10-04 16:21:37.909 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.910 [main] Initialize/resume continuous analysis token=11
+2026-10-04 16:21:37.911 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.912 [main] Initialize/resume continuous analysis token=13
+2026-10-04 16:21:37.913 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.915 [main] Initialize/resume continuous analysis token=15
+2026-10-04 16:21:37.916 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.917 [main] Initialize/resume continuous analysis token=17
+2026-10-04 16:21:37.918 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.920 [main] Initialize/resume continuous analysis token=19
+2026-10-04 16:21:37.921 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.922 [main] Initialize/resume continuous analysis token=21
+2026-10-04 16:21:37.923 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.925 [main] Skeleton=false Pose needed=true
+2026-10-04 16:21:37.926 [main] Angles=false Pose needed=false
+2026-10-04 16:21:37.927 [main] Skeleton=true Pose needed=true
+2026-10-04 16:21:37.928 [main] Angles=true Pose needed=true
+2026-10-04 16:21:37.928 [main] Reset statistics generation=23
+2026-10-04 16:21:37.930 [main] Initialize/resume continuous analysis token=24
+2026-10-04 16:21:39.030 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:39.097 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:39.124 [main] Camera provider requested; generation=3
+2026-10-04 16:21:39.150 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:40.189 [main] Initialize/resume continuous analysis token=26
+2026-10-04 16:21:40.372 [main] Stop inference; preview remains bound
+2026-10-04 16:21:41.498 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:41.509 [main] Activity destroyed
+2026-10-04 16:22:28.991 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:22:29.103 [main] Model loading
+2026-10-04 16:22:29.125 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:22:29.276 [main] Request camera permission
+2026-10-04 16:22:30.275 [main] Models ready
+2026-10-04 16:22:41.666 [main] Camera permission result=true
+2026-10-04 16:22:41.679 [main] Camera provider requested; generation=1
+2026-10-04 16:22:41.745 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:22:41.937 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:23:36.348 [main] Initialize/resume continuous analysis token=4
+2026-10-04 16:25:00.447 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:25:00.475 [main] Camera provider requested; generation=3
+2026-10-04 16:25:00.509 [main] Preview and analyzer bound; rotation=3 viewport=1337x996
+2026-10-04 16:25:01.371 [main] Initialize/resume continuous analysis token=6
+2026-10-04 16:25:16.424 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:25:16.575 [main] Model loading
+2026-10-04 16:25:16.595 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:16.760 [main] Request camera permission
+2026-10-04 16:25:17.075 [main] Camera permission result=false
+2026-10-04 16:25:17.089 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:17.546 [main] Models ready
+2026-10-04 16:25:22.442 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:25:22.533 [main] Model loading
+2026-10-04 16:25:22.555 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:22.693 [main] Camera provider requested; generation=1
+2026-10-04 16:25:22.980 [main] Preview and analyzer bound; rotation=3 viewport=1337x996
+2026-10-04 16:25:23.501 [main] Models ready
+2026-10-04 16:25:52.699 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:25:52.733 [main] Camera provider requested; generation=3
+2026-10-04 16:25:52.777 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:26:01.924 [main] Initialize/resume continuous analysis token=5

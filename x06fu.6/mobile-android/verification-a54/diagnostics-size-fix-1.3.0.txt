@@ -1,0 +1,718 @@
+﻿2026-10-04 16:01:55.185 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:01:55.277 [main] Model loading
+2026-10-04 16:01:55.295 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:01:55.492 [main] Request camera permission
+2026-10-04 16:01:56.505 [main] Models ready
+2026-10-04 16:01:56.984 [main] Camera permission result=true
+2026-10-04 16:01:56.998 [main] Camera provider requested; generation=1
+2026-10-04 16:01:57.033 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:01:57.166 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:02:13.807 [main] Initialize/resume continuous analysis token=4
+2026-10-04 16:02:32.291 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:44.680 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:46.350 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:46.934 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:48.534 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:02:50.099 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:10.889 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:11.041 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:11.190 [pool-4-thread-1] Frame analysis failure token=4
+java.lang.IllegalArgumentException: cannot use a recycled source in createBitmap
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:1003)
+	at android.graphics.Bitmap.createBitmap(Bitmap.java:956)
+	at com.swishai.mobile.Detector.detect(Detector.java:81)
+	at com.swishai.mobile.MainActivity.analyzeFrame(MainActivity.java:227)
+	at com.swishai.mobile.MainActivity.lambda$bindCamera$16(MainActivity.java:156)
+	at com.swishai.mobile.MainActivity.$r8$lambda$BX6G-f7t5bLR9m0RVVFCUpvc77k(MainActivity.java:0)
+	at com.swishai.mobile.MainActivity$$ExternalSyntheticLambda8.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysis.lambda$setAnalyzer$3(ImageAnalysis.java:573)
+	at androidx.camera.core.ImageAnalysis$$ExternalSyntheticLambda4.analyze(D8$$SyntheticClass:0)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer.lambda$analyzeImage$0$androidx-camera-core-ImageAnalysisAbstractAnalyzer(ImageAnalysisAbstractAnalyzer.java:284)
+	at androidx.camera.core.ImageAnalysisAbstractAnalyzer$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:1571)
+2026-10-04 16:03:16.284 [main] Stop inference; preview remains bound
+2026-10-04 16:03:20.302 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:05:19.636 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:05:19.752 [main] Camera provider requested; generation=3
+2026-10-04 16:05:19.807 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:05:22.079 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:48.228 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:18:48.331 [main] Model loading
+2026-10-04 16:18:48.350 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:48.517 [main] Camera provider requested; generation=1
+2026-10-04 16:18:48.914 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:49.678 [main] Models ready
+2026-10-04 16:18:50.537 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:18:50.629 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:18:50.654 [main] Camera provider requested; generation=3
+2026-10-04 16:18:50.673 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:18:51.886 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:18:51.965 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:18:51.984 [main] Camera provider requested; generation=5
+2026-10-04 16:18:52.005 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:53.236 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:18:54.330 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:54.335 [main] Activity destroyed
+2026-10-04 16:18:54.448 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:18:54.473 [main] Model loading
+2026-10-04 16:18:54.487 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:54.565 [main] Camera provider requested; generation=1
+2026-10-04 16:18:54.628 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:55.645 [main] Models ready
+2026-10-04 16:18:55.938 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:18:55.940 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.942 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:18:55.943 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.945 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:18:55.947 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.948 [main] Initialize/resume continuous analysis token=9
+2026-10-04 16:18:55.950 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.952 [main] Initialize/resume continuous analysis token=11
+2026-10-04 16:18:55.955 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.957 [main] Initialize/resume continuous analysis token=13
+2026-10-04 16:18:55.959 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.960 [main] Initialize/resume continuous analysis token=15
+2026-10-04 16:18:55.963 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.966 [main] Initialize/resume continuous analysis token=17
+2026-10-04 16:18:55.968 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.970 [main] Initialize/resume continuous analysis token=19
+2026-10-04 16:18:55.972 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.973 [main] Initialize/resume continuous analysis token=21
+2026-10-04 16:18:55.975 [main] Stop inference; preview remains bound
+2026-10-04 16:18:55.977 [main] Skeleton=false Pose needed=true
+2026-10-04 16:18:55.979 [main] Angles=false Pose needed=false
+2026-10-04 16:18:55.980 [main] Skeleton=true Pose needed=true
+2026-10-04 16:18:55.981 [main] Angles=true Pose needed=true
+2026-10-04 16:18:55.982 [main] Reset statistics generation=23
+2026-10-04 16:18:55.984 [main] Initialize/resume continuous analysis token=24
+2026-10-04 16:18:56.989 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:57.067 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:18:57.101 [main] Camera provider requested; generation=3
+2026-10-04 16:18:57.137 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:18:58.463 [main] Initialize/resume continuous analysis token=26
+2026-10-04 16:18:59.728 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:18:59.732 [main] Activity destroyed
+2026-10-04 16:21:30.437 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:21:30.551 [main] Model loading
+2026-10-04 16:21:30.575 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:30.734 [main] Camera provider requested; generation=1
+2026-10-04 16:21:31.026 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:31.660 [main] Models ready
+2026-10-04 16:21:32.255 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:21:32.347 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:21:32.406 [main] Camera provider requested; generation=3
+2026-10-04 16:21:32.434 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:21:33.717 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:21:33.972 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:21:34.019 [main] Camera provider requested; generation=5
+2026-10-04 16:21:34.058 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:35.198 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:21:36.154 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:36.183 [main] Activity destroyed
+2026-10-04 16:21:36.369 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:21:36.396 [main] Model loading
+2026-10-04 16:21:36.399 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:36.578 [main] Camera provider requested; generation=1
+2026-10-04 16:21:36.661 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:37.494 [main] Models ready
+2026-10-04 16:21:37.899 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:21:37.901 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.903 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:21:37.905 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.906 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:21:37.907 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.908 [main] Initialize/resume continuous analysis token=9
+2026-10-04 16:21:37.909 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.910 [main] Initialize/resume continuous analysis token=11
+2026-10-04 16:21:37.911 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.912 [main] Initialize/resume continuous analysis token=13
+2026-10-04 16:21:37.913 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.915 [main] Initialize/resume continuous analysis token=15
+2026-10-04 16:21:37.916 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.917 [main] Initialize/resume continuous analysis token=17
+2026-10-04 16:21:37.918 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.920 [main] Initialize/resume continuous analysis token=19
+2026-10-04 16:21:37.921 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.922 [main] Initialize/resume continuous analysis token=21
+2026-10-04 16:21:37.923 [main] Stop inference; preview remains bound
+2026-10-04 16:21:37.925 [main] Skeleton=false Pose needed=true
+2026-10-04 16:21:37.926 [main] Angles=false Pose needed=false
+2026-10-04 16:21:37.927 [main] Skeleton=true Pose needed=true
+2026-10-04 16:21:37.928 [main] Angles=true Pose needed=true
+2026-10-04 16:21:37.928 [main] Reset statistics generation=23
+2026-10-04 16:21:37.930 [main] Initialize/resume continuous analysis token=24
+2026-10-04 16:21:39.030 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:39.097 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:21:39.124 [main] Camera provider requested; generation=3
+2026-10-04 16:21:39.150 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:21:40.189 [main] Initialize/resume continuous analysis token=26
+2026-10-04 16:21:40.372 [main] Stop inference; preview remains bound
+2026-10-04 16:21:41.498 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:21:41.509 [main] Activity destroyed
+2026-10-04 16:22:28.991 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:22:29.103 [main] Model loading
+2026-10-04 16:22:29.125 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:22:29.276 [main] Request camera permission
+2026-10-04 16:22:30.275 [main] Models ready
+2026-10-04 16:22:41.666 [main] Camera permission result=true
+2026-10-04 16:22:41.679 [main] Camera provider requested; generation=1
+2026-10-04 16:22:41.745 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:22:41.937 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:23:36.348 [main] Initialize/resume continuous analysis token=4
+2026-10-04 16:25:00.447 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:25:00.475 [main] Camera provider requested; generation=3
+2026-10-04 16:25:00.509 [main] Preview and analyzer bound; rotation=3 viewport=1337x996
+2026-10-04 16:25:01.371 [main] Initialize/resume continuous analysis token=6
+2026-10-04 16:25:16.424 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:25:16.575 [main] Model loading
+2026-10-04 16:25:16.595 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:16.760 [main] Request camera permission
+2026-10-04 16:25:17.075 [main] Camera permission result=false
+2026-10-04 16:25:17.089 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:17.546 [main] Models ready
+2026-10-04 16:25:22.442 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:25:22.533 [main] Model loading
+2026-10-04 16:25:22.555 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:25:22.693 [main] Camera provider requested; generation=1
+2026-10-04 16:25:22.980 [main] Preview and analyzer bound; rotation=3 viewport=1337x996
+2026-10-04 16:25:23.501 [main] Models ready
+2026-10-04 16:25:52.699 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:25:52.733 [main] Camera provider requested; generation=3
+2026-10-04 16:25:52.777 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:26:01.924 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:31:46.970 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:31:47.003 [main] Camera provider requested; generation=5
+2026-10-04 16:31:47.043 [main] Preview and analyzer bound; rotation=3 viewport=1337x996
+2026-10-04 16:31:47.825 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:32:51.354 [main] Stop inference; preview remains bound
+2026-10-04 16:32:53.935 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:32:53.960 [main] Camera provider requested; generation=7
+2026-10-04 16:32:54.032 [main] Preview and analyzer bound; rotation=2 viewport=1080x1372
+2026-10-04 16:33:48.053 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:33:48.080 [main] Camera provider requested; generation=9
+2026-10-04 16:33:48.111 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:33:49.378 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:33:49.401 [main] Camera provider requested; generation=11
+2026-10-04 16:33:49.438 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:33:51.805 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:33:53.458 [main] Activity destroyed
+2026-10-04 16:46:15.044 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:46:15.165 [main] Model loading
+2026-10-04 16:46:15.188 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:46:15.363 [main] Camera provider requested; generation=1
+2026-10-04 16:46:15.604 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:46:16.935 [main] Models ready
+2026-10-04 16:46:17.070 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:46:17.198 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:46:17.225 [main] Camera provider requested; generation=3
+2026-10-04 16:46:17.248 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 16:46:18.688 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:46:18.768 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 16:46:18.800 [main] Camera provider requested; generation=5
+2026-10-04 16:46:18.842 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:46:20.121 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:46:20.415 [pool-4-thread-1] Tracking fps=0.0 ball=1 hoop=0 points=1 shots=0 reason=未偵測到可靠籃框
+2026-10-04 16:46:21.340 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:46:21.348 [main] Activity destroyed
+2026-10-04 16:46:21.495 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:46:21.514 [main] Model loading
+2026-10-04 16:46:21.522 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:46:21.599 [main] Camera provider requested; generation=1
+2026-10-04 16:46:21.676 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:46:22.703 [main] Models ready
+2026-10-04 16:46:23.245 [main] Initialize/resume continuous analysis token=3
+2026-10-04 16:46:23.247 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.249 [main] Initialize/resume continuous analysis token=5
+2026-10-04 16:46:23.250 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.252 [main] Initialize/resume continuous analysis token=7
+2026-10-04 16:46:23.253 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.255 [main] Initialize/resume continuous analysis token=9
+2026-10-04 16:46:23.256 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.257 [main] Initialize/resume continuous analysis token=11
+2026-10-04 16:46:23.258 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.260 [main] Initialize/resume continuous analysis token=13
+2026-10-04 16:46:23.262 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.263 [main] Initialize/resume continuous analysis token=15
+2026-10-04 16:46:23.265 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.267 [main] Initialize/resume continuous analysis token=17
+2026-10-04 16:46:23.268 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.270 [main] Initialize/resume continuous analysis token=19
+2026-10-04 16:46:23.271 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.273 [main] Initialize/resume continuous analysis token=21
+2026-10-04 16:46:23.274 [main] Stop inference; preview remains bound
+2026-10-04 16:46:23.277 [main] Skeleton=false Pose needed=true
+2026-10-04 16:46:23.278 [main] Angles=false Pose needed=false
+2026-10-04 16:46:23.279 [main] Skeleton=true Pose needed=true
+2026-10-04 16:46:23.280 [main] Angles=true Pose needed=true
+2026-10-04 16:46:23.281 [main] Reset statistics generation=23
+2026-10-04 16:46:23.283 [main] Initialize/resume continuous analysis token=24
+2026-10-04 16:46:23.466 [pool-10-thread-1] Tracking fps=0.0 ball=1 hoop=0 points=1 shots=0 reason=未偵測到可靠籃框
+2026-10-04 16:46:24.283 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:46:24.407 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:46:24.467 [main] Camera provider requested; generation=3
+2026-10-04 16:46:24.521 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:46:25.719 [main] Initialize/resume continuous analysis token=26
+2026-10-04 16:46:25.755 [main] Stop inference; preview remains bound
+2026-10-04 16:46:26.174 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 16:46:26.180 [main] Activity destroyed
+2026-10-04 16:46:38.255 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 16:46:38.376 [main] Model loading
+2026-10-04 16:46:38.399 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 16:46:38.562 [main] Camera provider requested; generation=1
+2026-10-04 16:46:38.910 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 16:46:39.438 [main] Models ready
+2026-10-04 17:01:08.920 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:01:09.025 [main] Model loading
+2026-10-04 17:01:09.045 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:01:09.207 [main] Camera provider requested; generation=1
+2026-10-04 17:01:09.498 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:01:10.522 [main] Models ready
+2026-10-04 17:01:10.761 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:01:10.852 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:01:10.872 [main] Camera provider requested; generation=3
+2026-10-04 17:01:10.907 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 17:01:12.193 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:01:12.438 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:01:12.507 [main] Camera provider requested; generation=5
+2026-10-04 17:01:12.529 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:01:13.675 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:01:13.906 [pool-4-thread-1] Tracking fps=0.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:14.711 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:01:14.758 [main] Activity destroyed
+2026-10-04 17:01:14.930 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:01:14.948 [main] Model loading
+2026-10-04 17:01:14.951 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:01:15.035 [main] Camera provider requested; generation=1
+2026-10-04 17:01:15.068 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:01:15.998 [main] Models ready
+2026-10-04 17:01:16.269 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:01:16.271 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.275 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:01:16.276 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.277 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:01:16.278 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.280 [main] Initialize/resume continuous analysis token=9
+2026-10-04 17:01:16.281 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.282 [main] Initialize/resume continuous analysis token=11
+2026-10-04 17:01:16.283 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.284 [main] Initialize/resume continuous analysis token=13
+2026-10-04 17:01:16.285 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.287 [main] Initialize/resume continuous analysis token=15
+2026-10-04 17:01:16.288 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.289 [main] Initialize/resume continuous analysis token=17
+2026-10-04 17:01:16.290 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.291 [main] Initialize/resume continuous analysis token=19
+2026-10-04 17:01:16.292 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.293 [main] Initialize/resume continuous analysis token=21
+2026-10-04 17:01:16.294 [main] Stop inference; preview remains bound
+2026-10-04 17:01:16.296 [main] Skeleton=false Pose needed=true
+2026-10-04 17:01:16.297 [main] Angles=false Pose needed=false
+2026-10-04 17:01:16.298 [main] Skeleton=true Pose needed=true
+2026-10-04 17:01:16.299 [main] Angles=true Pose needed=true
+2026-10-04 17:01:16.300 [main] Reset statistics generation=23
+2026-10-04 17:01:16.301 [main] Initialize/resume continuous analysis token=24
+2026-10-04 17:01:16.803 [pool-10-thread-1] Tracking fps=0.0 ball=1 hoop=0 points=1 shots=0 reason=未偵測到可靠籃框
+2026-10-04 17:01:17.257 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:01:17.362 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:01:17.403 [main] Camera provider requested; generation=3
+2026-10-04 17:01:17.476 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:01:18.667 [main] Initialize/resume continuous analysis token=26
+2026-10-04 17:01:18.708 [main] Stop inference; preview remains bound
+2026-10-04 17:01:19.073 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:01:19.079 [main] Activity destroyed
+2026-10-04 17:01:19.189 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:01:19.215 [main] Model loading
+2026-10-04 17:01:19.230 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:01:19.378 [main] Camera provider requested; generation=1
+2026-10-04 17:01:19.399 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:01:20.092 [main] Models ready
+2026-10-04 17:01:20.503 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:01:20.619 [pool-12-thread-1] Tracking fps=0.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:22.639 [pool-12-thread-1] Tracking fps=9.9 ball=0 hoop=0 points=5 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:24.731 [pool-12-thread-1] Tracking fps=9.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:26.718 [pool-12-thread-1] Tracking fps=8.6 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:28.553 [main] Skeleton=false Pose needed=true
+2026-10-04 17:01:28.555 [main] Angles=false Pose needed=false
+2026-10-04 17:01:28.753 [pool-12-thread-1] Tracking fps=8.8 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:30.784 [pool-12-thread-1] Tracking fps=8.9 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:32.776 [pool-12-thread-1] Tracking fps=9.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:34.746 [pool-12-thread-1] Tracking fps=9.1 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:36.813 [pool-12-thread-1] Tracking fps=9.2 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:01:37.038 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:01:37.057 [main] Activity destroyed
+2026-10-04 17:01:59.289 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:01:59.379 [main] Model loading
+2026-10-04 17:01:59.400 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:01:59.523 [main] Camera provider requested; generation=1
+2026-10-04 17:01:59.736 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:02:00.325 [main] Models ready
+2026-10-04 17:09:48.525 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:09:48.640 [main] Model loading
+2026-10-04 17:09:48.662 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:09:48.805 [main] Camera provider requested; generation=1
+2026-10-04 17:09:49.074 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:09:49.618 [main] Models ready
+2026-10-04 17:09:50.317 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:09:50.396 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:09:50.446 [main] Camera provider requested; generation=3
+2026-10-04 17:09:50.477 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 17:09:51.569 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:09:51.793 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:09:51.825 [main] Camera provider requested; generation=5
+2026-10-04 17:09:51.851 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:09:53.045 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:09:53.343 [pool-4-thread-1] Tracking fps=0.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:09:54.117 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:09:54.133 [main] Activity destroyed
+2026-10-04 17:09:54.360 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:09:54.383 [main] Model loading
+2026-10-04 17:09:54.391 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:09:54.491 [main] Camera provider requested; generation=1
+2026-10-04 17:09:54.522 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:09:55.330 [main] Models ready
+2026-10-04 17:09:55.685 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:09:55.686 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.689 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:09:55.690 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.691 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:09:55.692 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.694 [main] Initialize/resume continuous analysis token=9
+2026-10-04 17:09:55.695 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.696 [main] Initialize/resume continuous analysis token=11
+2026-10-04 17:09:55.698 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.699 [main] Initialize/resume continuous analysis token=13
+2026-10-04 17:09:55.700 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.702 [main] Initialize/resume continuous analysis token=15
+2026-10-04 17:09:55.704 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.705 [main] Initialize/resume continuous analysis token=17
+2026-10-04 17:09:55.706 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.708 [main] Initialize/resume continuous analysis token=19
+2026-10-04 17:09:55.712 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.715 [main] Initialize/resume continuous analysis token=21
+2026-10-04 17:09:55.716 [main] Stop inference; preview remains bound
+2026-10-04 17:09:55.718 [main] Skeleton=false Pose needed=true
+2026-10-04 17:09:55.720 [main] Angles=false Pose needed=false
+2026-10-04 17:09:55.721 [main] Skeleton=true Pose needed=true
+2026-10-04 17:09:55.721 [main] Angles=true Pose needed=true
+2026-10-04 17:09:55.722 [main] Reset statistics generation=23
+2026-10-04 17:09:55.724 [main] Initialize/resume continuous analysis token=24
+2026-10-04 17:09:56.304 [pool-11-thread-1] Tracking fps=0.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:09:56.612 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:09:56.727 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:09:56.777 [main] Camera provider requested; generation=3
+2026-10-04 17:09:56.814 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:09:58.036 [main] Initialize/resume continuous analysis token=26
+2026-10-04 17:09:58.053 [main] Stop inference; preview remains bound
+2026-10-04 17:09:58.591 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:09:58.603 [main] Activity destroyed
+2026-10-04 17:09:58.722 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:09:58.740 [main] Model loading
+2026-10-04 17:09:58.748 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:09:58.921 [main] Camera provider requested; generation=1
+2026-10-04 17:09:58.949 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:09:59.669 [main] Models ready
+2026-10-04 17:10:00.069 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:10:00.215 [pool-14-thread-1] Tracking fps=0.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:02.217 [pool-14-thread-1] Tracking fps=10.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:04.259 [pool-14-thread-1] Tracking fps=9.8 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:06.285 [pool-14-thread-1] Tracking fps=9.9 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:08.096 [main] Skeleton=false Pose needed=true
+2026-10-04 17:10:08.099 [main] Angles=false Pose needed=false
+2026-10-04 17:10:08.279 [pool-14-thread-1] Tracking fps=10.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:10.348 [pool-14-thread-1] Tracking fps=9.7 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:12.320 [pool-14-thread-1] Tracking fps=10.1 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:14.344 [pool-14-thread-1] Tracking fps=10.0 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:16.388 [pool-14-thread-1] Tracking fps=9.8 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:10:16.623 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:10:16.627 [main] Activity destroyed
+2026-10-04 17:10:39.037 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:10:39.137 [main] Model loading
+2026-10-04 17:10:39.156 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:10:39.280 [main] Camera provider requested; generation=1
+2026-10-04 17:10:39.629 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:10:40.094 [main] Models ready
+2026-10-04 17:35:20.390 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:35:20.493 [main] Model loading
+2026-10-04 17:35:20.529 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:35:20.695 [main] Camera provider requested; generation=1
+2026-10-04 17:35:21.079 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:35:22.147 [main] Models ready
+2026-10-04 17:35:22.262 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:35:22.394 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:35:22.423 [main] Camera provider requested; generation=3
+2026-10-04 17:35:22.477 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 17:35:23.320 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:35:23.405 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:35:23.440 [main] Camera provider requested; generation=5
+2026-10-04 17:35:23.504 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:35:24.285 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:35:24.585 [pool-4-thread-1] Tracking fps=0.0 camera=14.0 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:25.731 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:35:25.738 [main] Activity destroyed
+2026-10-04 17:35:26.057 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:35:26.084 [main] Model loading
+2026-10-04 17:35:26.104 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:35:26.250 [main] Camera provider requested; generation=1
+2026-10-04 17:35:26.282 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:35:27.251 [main] Models ready
+2026-10-04 17:35:27.427 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:35:27.429 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.432 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:35:27.434 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.436 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:35:27.438 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.440 [main] Initialize/resume continuous analysis token=9
+2026-10-04 17:35:27.442 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.443 [main] Initialize/resume continuous analysis token=11
+2026-10-04 17:35:27.445 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.446 [main] Initialize/resume continuous analysis token=13
+2026-10-04 17:35:27.448 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.450 [main] Initialize/resume continuous analysis token=15
+2026-10-04 17:35:27.451 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.453 [main] Initialize/resume continuous analysis token=17
+2026-10-04 17:35:27.455 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.457 [main] Initialize/resume continuous analysis token=19
+2026-10-04 17:35:27.458 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.460 [main] Initialize/resume continuous analysis token=21
+2026-10-04 17:35:27.461 [main] Stop inference; preview remains bound
+2026-10-04 17:35:27.463 [main] Skeleton=false Pose needed=true
+2026-10-04 17:35:27.464 [main] Angles=false Pose needed=false
+2026-10-04 17:35:27.465 [main] Skeleton=true Pose needed=true
+2026-10-04 17:35:27.466 [main] Angles=true Pose needed=true
+2026-10-04 17:35:27.467 [main] Reset statistics generation=23
+2026-10-04 17:35:27.469 [main] Initialize/resume continuous analysis token=24
+2026-10-04 17:35:28.038 [pool-10-thread-1] Tracking fps=0.0 camera=20.4 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:28.477 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:35:28.539 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:35:28.584 [main] Camera provider requested; generation=3
+2026-10-04 17:35:28.623 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:35:29.572 [main] Initialize/resume continuous analysis token=26
+2026-10-04 17:35:29.673 [main] Stop inference; preview remains bound
+2026-10-04 17:35:30.129 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:35:30.135 [main] Activity destroyed
+2026-10-04 17:35:30.297 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:35:30.317 [main] Model loading
+2026-10-04 17:35:30.322 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:35:30.400 [main] Camera provider requested; generation=1
+2026-10-04 17:35:30.430 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:35:31.317 [main] Models ready
+2026-10-04 17:35:31.402 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:35:31.546 [pool-14-thread-1] Tracking fps=0.0 camera=29.6 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:33.692 [pool-14-thread-1] Tracking fps=10.4 camera=25.5 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:35.748 [pool-14-thread-1] Tracking fps=9.6 camera=24.0 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:37.798 [pool-14-thread-1] Tracking fps=9.8 camera=26.5 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:39.456 [main] Skeleton=false Pose needed=true
+2026-10-04 17:35:39.458 [main] Angles=false Pose needed=false
+2026-10-04 17:35:39.904 [pool-14-thread-1] Tracking fps=9.5 camera=23.1 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:41.968 [pool-14-thread-1] Tracking fps=9.8 camera=25.1 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:44.001 [pool-14-thread-1] Tracking fps=9.8 camera=26.0 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:46.059 [pool-14-thread-1] Tracking fps=10.2 camera=24.3 image=1088x1088 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:35:48.198 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:35:48.213 [main] Activity destroyed
+2026-10-04 17:36:11.231 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:36:11.321 [main] Model loading
+2026-10-04 17:36:11.338 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:36:11.466 [main] Camera provider requested; generation=1
+2026-10-04 17:36:11.740 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:36:12.284 [main] Models ready
+2026-10-04 17:44:24.972 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:44:25.066 [main] Model loading
+2026-10-04 17:44:25.083 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:44:25.207 [main] Camera provider requested; generation=1
+2026-10-04 17:44:25.482 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:44:25.991 [main] Models ready
+2026-10-04 17:44:26.366 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:44:26.461 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:44:26.488 [main] Camera provider requested; generation=3
+2026-10-04 17:44:26.526 [main] Preview and analyzer bound; rotation=1 viewport=1337x996
+2026-10-04 17:44:27.389 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:44:27.533 [pool-4-thread-1] Tracking fps=0.0 camera=29.6 image=640x480 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:27.703 [main] Configuration changed; rebind to current crop and rotation
+2026-10-04 17:44:27.744 [main] Camera provider requested; generation=5
+2026-10-04 17:44:27.780 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:44:28.615 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:44:29.609 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:44:29.618 [main] Activity destroyed
+2026-10-04 17:44:29.819 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:44:29.843 [main] Model loading
+2026-10-04 17:44:29.848 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:44:29.943 [main] Camera provider requested; generation=1
+2026-10-04 17:44:29.979 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:44:30.898 [main] Models ready
+2026-10-04 17:44:31.084 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:44:31.086 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.087 [main] Initialize/resume continuous analysis token=5
+2026-10-04 17:44:31.089 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.090 [main] Initialize/resume continuous analysis token=7
+2026-10-04 17:44:31.091 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.092 [main] Initialize/resume continuous analysis token=9
+2026-10-04 17:44:31.093 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.095 [main] Initialize/resume continuous analysis token=11
+2026-10-04 17:44:31.096 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.097 [main] Initialize/resume continuous analysis token=13
+2026-10-04 17:44:31.099 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.100 [main] Initialize/resume continuous analysis token=15
+2026-10-04 17:44:31.101 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.102 [main] Initialize/resume continuous analysis token=17
+2026-10-04 17:44:31.103 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.105 [main] Initialize/resume continuous analysis token=19
+2026-10-04 17:44:31.106 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.107 [main] Initialize/resume continuous analysis token=21
+2026-10-04 17:44:31.108 [main] Stop inference; preview remains bound
+2026-10-04 17:44:31.110 [main] Skeleton=false Pose needed=true
+2026-10-04 17:44:31.112 [main] Angles=false Pose needed=false
+2026-10-04 17:44:31.113 [main] Skeleton=true Pose needed=true
+2026-10-04 17:44:31.114 [main] Angles=true Pose needed=true
+2026-10-04 17:44:31.115 [main] Reset statistics generation=23
+2026-10-04 17:44:31.117 [main] Initialize/resume continuous analysis token=24
+2026-10-04 17:44:31.638 [pool-10-thread-1] Tracking fps=0.0 camera=26.4 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:32.132 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:44:32.192 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:44:32.233 [main] Camera provider requested; generation=3
+2026-10-04 17:44:32.266 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:44:33.383 [main] Initialize/resume continuous analysis token=26
+2026-10-04 17:44:33.495 [main] Stop inference; preview remains bound
+2026-10-04 17:44:33.946 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:44:33.953 [main] Activity destroyed
+2026-10-04 17:44:34.055 [main] Activity create; device=samsung SM-A5460 Android=36
+2026-10-04 17:44:34.078 [main] Model loading
+2026-10-04 17:44:34.093 [main] Foreground; restoring preview without resetting statistics
+2026-10-04 17:44:34.163 [main] Camera provider requested; generation=1
+2026-10-04 17:44:34.207 [main] Preview and analyzer bound; rotation=0 viewport=1080x1452
+2026-10-04 17:44:35.097 [main] Models ready
+2026-10-04 17:44:35.232 [main] Initialize/resume continuous analysis token=3
+2026-10-04 17:44:35.431 [pool-14-thread-1] Tracking fps=0.0 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:37.457 [pool-14-thread-1] Tracking fps=13.1 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:39.561 [pool-14-thread-1] Tracking fps=9.9 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:41.644 [pool-14-thread-1] Tracking fps=9.6 camera=29.4 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:43.332 [main] Skeleton=false Pose needed=true
+2026-10-04 17:44:43.335 [main] Angles=false Pose needed=false
+2026-10-04 17:44:43.731 [pool-14-thread-1] Tracking fps=9.6 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:45.768 [pool-14-thread-1] Tracking fps=9.9 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:47.856 [pool-14-thread-1] Tracking fps=10.1 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:49.957 [pool-14-thread-1] Tracking fps=9.8 camera=29.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:52.139 [pool-14-thread-1] Tracking fps=8.1 camera=26.6 image=480x640 ball=0 hoop=0 points=0 shots=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+2026-10-04 17:44:52.156 [main] Background; inference suspended, continuous analysis request retained
+2026-10-04 17:44:52.160 [main] Activity destroyed

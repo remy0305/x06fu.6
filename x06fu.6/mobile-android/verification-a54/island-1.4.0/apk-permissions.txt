@@ -1,0 +1,5 @@
+package: com.swishai.mobile
+uses-permission: name='android.permission.CAMERA'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+permission: com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

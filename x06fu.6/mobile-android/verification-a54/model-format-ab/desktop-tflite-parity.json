@@ -1,0 +1,87 @@
+{
+  "input_shape": [
+    1,
+    416,
+    416,
+    3
+  ],
+  "output_shape": [
+    1,
+    9,
+    3549
+  ],
+  "coordinate_scale": 1,
+  "frames": [
+    {
+      "frame": 0,
+      "class_max_abs_error": 1.1324882507324219e-06,
+      "box_max_abs_error_pixels": 0.0091552734375
+    },
+    {
+      "frame": 40,
+      "class_max_abs_error": 8.046627044677734e-07,
+      "box_max_abs_error_pixels": 0.0038299560546875
+    },
+    {
+      "frame": 80,
+      "class_max_abs_error": 1.7434358596801758e-06,
+      "box_max_abs_error_pixels": 0.0063323974609375
+    },
+    {
+      "frame": 120,
+      "class_max_abs_error": 1.385807991027832e-06,
+      "box_max_abs_error_pixels": 0.0046844482421875
+    },
+    {
+      "frame": 160,
+      "class_max_abs_error": 1.6093254089355469e-06,
+      "box_max_abs_error_pixels": 0.007171630859375
+    },
+    {
+      "frame": 200,
+      "class_max_abs_error": 1.2069940567016602e-06,
+      "box_max_abs_error_pixels": 0.0044403076171875
+    },
+    {
+      "frame": 240,
+      "class_max_abs_error": 2.16066837310791e-06,
+      "box_max_abs_error_pixels": 0.0059356689453125
+    },
+    {
+      "frame": 280,
+      "class_max_abs_error": 2.175569534301758e-06,
+      "box_max_abs_error_pixels": 0.003662109375
+    },
+    {
+      "frame": 320,
+      "class_max_abs_error": 2.3245811462402344e-06,
+      "box_max_abs_error_pixels": 0.005859375
+    },
+    {
+      "frame": 360,
+      "class_max_abs_error": 4.753470420837402e-06,
+      "box_max_abs_error_pixels": 0.0052490234375
+    },
+    {
+      "frame": 400,
+      "class_max_abs_error": 1.7285346984863281e-06,
+      "box_max_abs_error_pixels": 0.00384521484375
+    },
+    {
+      "frame": 440,
+      "class_max_abs_error": 2.0563602447509766e-06,
+      "box_max_abs_error_pixels": 0.006805419921875
+    },
+    {
+      "frame": 480,
+      "class_max_abs_error": 9.387731552124023e-07,
+      "box_max_abs_error_pixels": 0.00311279296875
+    },
+    {
+      "frame": 502,
+      "class_max_abs_error": 1.6689300537109375e-06,
+      "box_max_abs_error_pixels": 0.00356292724609375
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,27 @@
+--- 1.3.11/HoopFocus.java
++++ 1.3.12/HoopFocus.java
+@@ -15,7 +15,23 @@
+             int span=(int)Math.ceil(.65*h);int top=frame%3==1?0:h-span;return new Region(0,top,w,top+span);
+         }
+         Region approaching=choose(hoop,trail,t,w,h,frame);
+-        if(approaching!=null)return approaching;
++        if(approaching!=null){
++            Point ball=trail.get(trail.size()-1);
++            boolean early=trail.size()==1;
++            Point before=early?null:trail.get(trail.size()-2);
++            boolean rising=before!=null&&ball.t()>before.t()&&ball.t()-before.t()<=.45&&ball.y()<before.y();
++            if((early||rising)&&Math.abs(ball.x()-hoop.x())<=1.5*hoop.width()){
++                // A tight crop cut off the top of a real weak ball at y=89 in the phone log.
++                // Leave room for a near-vertical ascent before a second point establishes velocity.
++                double top=Math.min(approaching.top(),hoop.y1()-2.5*hoop.height());
++                if(rising){double vy=(ball.y()-before.y())/(ball.t()-before.t());
++                    top=Math.min(top,ball.y()+Math.max(-3*hoop.height(),vy*.25)-Math.max(24,.7*hoop.height()));}
++                int expandedTop=Math.max(0,(int)Math.floor(top));
++                if(approaching.width()*(approaching.bottom()-expandedTop)>.65*w*h)return null;
++                return new Region(approaching.left(),expandedTop,approaching.right(),approaching.bottom());
++            }
++            return approaching;
++        }
+         if(frame%3==0||hoop==null||hoop.width()<10||hoop.height()<10)return null;
+         if(!trail.isEmpty()){
+             Point ball=trail.get(trail.size()-1);

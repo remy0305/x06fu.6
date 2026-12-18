@@ -1,0 +1,159 @@
+--------- beginning of crash
+10-07 05:28:25.001  9927 11030 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 11030 (pool-14-thread-), pid 9927 (.swishai.mobile)
+10-07 05:28:26.143 11040 11040 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+10-07 05:28:26.143 11040 11040 F DEBUG   : Build fingerprint: 'samsung/a54xzh/a54x:16/BP4A.251205.006/A5460ZHSMFZH5:user/release-keys'
+10-07 05:28:26.143 11040 11040 F DEBUG   : Kernel Release: '5.15.189-android13-3-33470412'
+10-07 05:28:26.143 11040 11040 F DEBUG   : Revision: '8'
+10-07 05:28:26.143 11040 11040 F DEBUG   : ABI: 'arm64'
+10-07 05:28:26.143 11040 11040 F DEBUG   : Processor: '5'
+10-07 05:28:26.143 11040 11040 F DEBUG   : Timestamp: 2026-10-07 05:28:25.549307766+0800
+10-07 05:28:26.143 11040 11040 F DEBUG   : Process uptime: 11s
+10-07 05:28:26.143 11040 11040 F DEBUG   : Executable: /system/bin/app_process64
+10-07 05:28:26.143 11040 11040 F DEBUG   : Cmdline: com.swishai.mobile
+10-07 05:28:26.143 11040 11040 F DEBUG   : pid: 9927, tid: 11030, name: pool-14-thread-  >>> com.swishai.mobile <<<
+10-07 05:28:26.143 11040 11040 F DEBUG   : uid: 10159
+10-07 05:28:26.143 11040 11040 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+10-07 05:28:26.143 11040 11040 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+10-07 05:28:26.143 11040 11040 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x0  0000000000000000  x1  0000000000002b16  x2  0000000000000006  x3  00000071047d8620
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x4  0000000000008080  x5  0000000000008080  x6  0000000000008080  x7  7f7f7f7f7f7f7f7f
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x8  00000000000000f0  x9  345e38239403febe  x10 000000ff00000020  x11 000000000020000e
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x12 000000000000003d  x13 b400007151b57709  x14 0000000000000000  x15 0000000000000037
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x16 00000073d5b3d120  x17 00000073d5b253c0  x18 000000710363c000  x19 00000000000026c7
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x20 0000000000002b16  x21 00000000ffffffff  x22 0000006fdefafd68  x23 0000000000000015
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x24 0000000000000015  x25 0000000000000000  x26 0000006fde70f048  x27 0000006fdef98e88
+10-07 05:28:26.143 11040 11040 F DEBUG   :     x28 0000006fde6c2bd1  x29 00000071047d86a0
+10-07 05:28:26.143 11040 11040 F DEBUG   :     lr  00000073d5ac65a4  sp  00000071047d8620  pc  00000073d5ac65c8  pst 0000000000001000
+10-07 05:28:26.143 11040 11040 F DEBUG   :     esr 0000000092000006
+10-07 05:28:26.144 11040 11040 F DEBUG   : 51 total frames
+10-07 05:28:26.144 11040 11040 F DEBUG   : backtrace:
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #00 pc 00000000000725c8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+156) (BuildId: 0257aa74157970557f23d711617c919e)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #01 pc 00000000008df3bc  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_abort_process+52) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #02 pc 00000000008dd6fc  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_fatal+128) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #03 pc 00000000008db554  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_debug_assert+140) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #04 pc 000000000092f140  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #05 pc 000000000092c954  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #06 pc 0000000000929660  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_affinity_initialize+60) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #07 pc 00000000008e6e64  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #08 pc 00000000008df860  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_parallel_initialize+276) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #09 pc 00000000008e10f4  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmp_fork_call+160) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #10 pc 00000000008d2394  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (__kmpc_fork_call+240) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #11 pc 00000000005c7e6c  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #12 pc 00000000002feca4  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (ncnn::cast_float32_to_float16(ncnn::Mat const&, ncnn::Mat&, ncnn::Option const&)+164) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #13 pc 00000000003ccd0c  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #14 pc 00000000003476c0  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #15 pc 0000000000329a8c  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (ncnn::Net::load_model(ncnn::DataReader const&)+664) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #16 pc 000000000032a930  /data/app/~~DjDTL1kuDi3LJr1yNY3PKg==/com.swishai.mobile.test-PdXltyJebJgzSr5hsvXvEA==/base.apk!libncnn.so (offset 0x254c000) (ncnn::Net::load_model(AAssetManager*, char const*)+84) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #17 pc 0000000000002ccc  /data/app/~~SsYrZ8fuqM459R8LWwyO9g==/com.swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk!libswish_ncnn.so (offset 0x3040000) (Java_com_swishai_mobile_NcnnRuntime_create+124) (BuildId: 674183e1e84910dd05e8fa3bc0b31fbac2df9625)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #18 pc 0000000000288270  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #19 pc 0000000000270fc0  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #20 pc 00000000006a47c0  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2484) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #21 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #22 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #23 pc 000000000001177c  [anon:dalvik-classes3.dex extract....swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk] (com.swishai.mobile.NcnnRuntime.<init>+0)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #24 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #25 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #26 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #27 pc 000000000000b858  [anon:dalvik-classes3.dex extract....swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk] (com.swishai.mobile.Detector.<init>+0)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #28 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #29 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #30 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #31 pc 000000000000f8dc  [anon:dalvik-classes3.dex extract....swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk] (com.swishai.mobile.MainActivity.lambda$loadModels$14+0)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #32 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #33 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #34 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #35 pc 000000000000def0  [anon:dalvik-classes3.dex extract....swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk] (com.swishai.mobile.MainActivity.$r8$lambda$0vS7LBFd5Ks4TEx6wr2rx_ZG0n4+0)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #36 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #37 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #38 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #39 pc 000000000000cfe0  [anon:dalvik-classes3.dex extract....swishai.mobile-ZfEsLawN2E1TuERulahb2w==/base.apk] (com.swishai.mobile.MainActivity$$ExternalSyntheticLambda0.run+0)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #40 pc 00000000004b1584  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1216) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #41 pc 00000000002883a8  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #42 pc 00000000022024d0  /memfd:jit-cache (deleted) (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+448)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #43 pc 0000000002202254  /memfd:jit-cache (deleted) (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+132)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #44 pc 00000000020049ec  /memfd:jit-cache (deleted) (offset 0x2000000) (java.lang.Thread.run+140)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #45 pc 0000000000270cf4  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #46 pc 000000000023ba68  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+224) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #47 pc 000000000055c204  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1400) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #48 pc 000000000055bc78  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+12) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #49 pc 0000000000082cdc  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+232) (BuildId: 0257aa74157970557f23d711617c919e)
+10-07 05:28:26.144 11040 11040 F DEBUG   :       #50 pc 00000000000757e0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 0257aa74157970557f23d711617c919e)
+10-07 05:33:16.222 13055 13883 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 13883 (pool-14-thread-), pid 13055 (.swishai.mobile)
+10-07 05:33:17.331 13890 13890 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+10-07 05:33:17.331 13890 13890 F DEBUG   : Build fingerprint: 'samsung/a54xzh/a54x:16/BP4A.251205.006/A5460ZHSMFZH5:user/release-keys'
+10-07 05:33:17.331 13890 13890 F DEBUG   : Kernel Release: '5.15.189-android13-3-33470412'
+10-07 05:33:17.331 13890 13890 F DEBUG   : Revision: '8'
+10-07 05:33:17.331 13890 13890 F DEBUG   : ABI: 'arm64'
+10-07 05:33:17.331 13890 13890 F DEBUG   : Processor: '5'
+10-07 05:33:17.331 13890 13890 F DEBUG   : Timestamp: 2026-10-07 05:33:16.579100904+0800
+10-07 05:33:17.331 13890 13890 F DEBUG   : Process uptime: 12s
+10-07 05:33:17.331 13890 13890 F DEBUG   : Executable: /system/bin/app_process64
+10-07 05:33:17.331 13890 13890 F DEBUG   : Cmdline: com.swishai.mobile
+10-07 05:33:17.331 13890 13890 F DEBUG   : pid: 13055, tid: 13883, name: pool-14-thread-  >>> com.swishai.mobile <<<
+10-07 05:33:17.331 13890 13890 F DEBUG   : uid: 10159
+10-07 05:33:17.331 13890 13890 F DEBUG   : tagged_addr_ctrl: 0000000000000001 (PR_TAGGED_ADDR_ENABLE)
+10-07 05:33:17.331 13890 13890 F DEBUG   : esr: 0000000092000006 (Data Abort Exception 0x24)
+10-07 05:33:17.331 13890 13890 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x0  0000000000000000  x1  000000000000363b  x2  0000000000000006  x3  0000007105103620
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x4  0000000000008000  x5  0000000000008000  x6  0000000000008000  x7  7f7f7f7f7f7f7f7f
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x8  00000000000000f0  x9  894d36f67e35fd07  x10 000000ff00000020  x11 000000000020000e
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x12 000000000000003d  x13 b400007151b9cf5a  x14 0000000000000000  x15 0000000000000035
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x16 00000073d5b3d120  x17 00000073d5b253c0  x18 00000071018f8000  x19 00000000000032ff
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x20 000000000000363b  x21 00000000ffffffff  x22 0000006fdd5acd68  x23 0000000000000015
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x24 0000000000000015  x25 0000000000000000  x26 0000006fdcd0c048  x27 0000006fdd595e88
+10-07 05:33:17.331 13890 13890 F DEBUG   :     x28 0000006fdccbfbd1  x29 00000071051036a0
+10-07 05:33:17.331 13890 13890 F DEBUG   :     lr  00000073d5ac65a4  sp  0000007105103620  pc  00000073d5ac65c8  pst 0000000000001000
+10-07 05:33:17.331 13890 13890 F DEBUG   :     esr 0000000092000006
+10-07 05:33:17.331 13890 13890 F DEBUG   : 51 total frames
+10-07 05:33:17.331 13890 13890 F DEBUG   : backtrace:
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #00 pc 00000000000725c8  /apex/com.android.runtime/lib64/bionic/libc.so (abort+156) (BuildId: 0257aa74157970557f23d711617c919e)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #01 pc 00000000008df3bc  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_abort_process+52) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #02 pc 00000000008dd6fc  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_fatal+128) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #03 pc 00000000008db554  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_debug_assert+140) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #04 pc 000000000092f140  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #05 pc 000000000092c954  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #06 pc 0000000000929660  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_affinity_initialize+60) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #07 pc 00000000008e6e64  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #08 pc 00000000008df860  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_parallel_initialize+276) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #09 pc 00000000008e10f4  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmp_fork_call+160) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #10 pc 00000000008d2394  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (__kmpc_fork_call+240) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #11 pc 00000000005c7e6c  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #12 pc 00000000002feca4  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (ncnn::cast_float32_to_float16(ncnn::Mat const&, ncnn::Mat&, ncnn::Option const&)+164) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #13 pc 00000000003ccd0c  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #14 pc 00000000003476c0  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #15 pc 0000000000329a8c  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (ncnn::Net::load_model(ncnn::DataReader const&)+664) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #16 pc 000000000032a930  /data/app/~~py3ZfhAyEfPsl7E4lFMamA==/com.swishai.mobile.test-XDW9XxszIiR16p4k-1pmwQ==/base.apk!libncnn.so (offset 0x254c000) (ncnn::Net::load_model(AAssetManager*, char const*)+84) (BuildId: b824f843719382f27f944c2f43c94f49d32f65cf)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #17 pc 0000000000002f10  /data/app/~~Yl5XgOep4xd0KgvlJnenzQ==/com.swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk!libswish_ncnn.so (offset 0x348000) (Java_com_swishai_mobile_NcnnRuntime_create+136) (BuildId: 1c89769f226a698eb5c4a4a32adf8b005e68c94f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #18 pc 0000000000288270  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+144) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #19 pc 0000000000270fc0  /apex/com.android.art/lib64/libart.so (art_quick_invoke_static_stub+640) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #20 pc 00000000006a47c0  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2484) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #21 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #22 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #23 pc 000000000001177c  [anon:dalvik-classes3.dex extract....swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk] (com.swishai.mobile.NcnnRuntime.<init>+0)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #24 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #25 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #26 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #27 pc 000000000000b858  [anon:dalvik-classes3.dex extract....swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk] (com.swishai.mobile.Detector.<init>+0)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #28 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #29 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #30 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #31 pc 000000000000f8dc  [anon:dalvik-classes3.dex extract....swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk] (com.swishai.mobile.MainActivity.lambda$loadModels$14+0)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #32 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #33 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #34 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #35 pc 000000000000def0  [anon:dalvik-classes3.dex extract....swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk] (com.swishai.mobile.MainActivity.$r8$lambda$0vS7LBFd5Ks4TEx6wr2rx_ZG0n4+0)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #36 pc 00000000006a477c  /apex/com.android.art/lib64/libart.so (bool art::interpreter::DoCall<false>(art::ArtMethod*, art::Thread*, art::ShadowFrame&, art::Instruction const*, unsigned short, bool, art::JValue*)+2416) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #37 pc 00000000004a1b2c  /apex/com.android.art/lib64/libart.so (void art::interpreter::ExecuteSwitchImplCpp<false>(art::interpreter::SwitchImplContext*)+684) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #38 pc 00000000004b2178  /apex/com.android.art/lib64/libart.so (ExecuteSwitchImplAsm+8) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.331 13890 13890 F DEBUG   :       #39 pc 000000000000cfe0  [anon:dalvik-classes3.dex extract....swishai.mobile-dI_tlZHIFy_N3ZqJst413w==/base.apk] (com.swishai.mobile.MainActivity$$ExternalSyntheticLambda0.run+0)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #40 pc 00000000004b1584  /apex/com.android.art/lib64/libart.so (artQuickToInterpreterBridge+1216) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #41 pc 00000000002883a8  /apex/com.android.art/lib64/libart.so (art_quick_to_interpreter_bridge+88) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #42 pc 0000000002201e10  /memfd:jit-cache (deleted) (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor.runWorker+448)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #43 pc 0000000002201b94  /memfd:jit-cache (deleted) (offset 0x2000000) (java.util.concurrent.ThreadPoolExecutor$Worker.run+132)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #44 pc 0000000002004d8c  /memfd:jit-cache (deleted) (offset 0x2000000) (java.lang.Thread.run+140)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #45 pc 0000000000270cf4  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+612) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #46 pc 000000000023ba68  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+224) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #47 pc 000000000055c204  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1400) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #48 pc 000000000055bc78  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+12) (BuildId: a47994c420371ffbd05d16fc9a15ac9f)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #49 pc 0000000000082cdc  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+232) (BuildId: 0257aa74157970557f23d711617c919e)
+10-07 05:33:17.332 13890 13890 F DEBUG   :       #50 pc 00000000000757e0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+64) (BuildId: 0257aa74157970557f23d711617c919e)

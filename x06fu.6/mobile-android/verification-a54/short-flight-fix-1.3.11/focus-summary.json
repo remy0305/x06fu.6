@@ -1,0 +1,23 @@
+[
+  {
+    "name": "投籃5(2-4)",
+    "shots": 3,
+    "made": 2,
+    "frames": 323,
+    "focus": 173
+  },
+  {
+    "name": "投籃4(3-8)",
+    "shots": 8,
+    "made": 3,
+    "frames": 294,
+    "focus": 178
+  },
+  {
+    "name": "two_score_three_miss",
+    "shots": 5,
+    "made": 2,
+    "frames": 118,
+    "focus": 48
+  }
+]

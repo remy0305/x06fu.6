@@ -1,0 +1,6 @@
+
+Algorithm : SHA256
+Hash      : F222A65C4465A944539E1C622B642DBF92798D63B715D4B134BC01AAB1EE90F0
+Path      : C:\Users\<user>\Desktop\x06fu.6\SwishAI-master\mobile-android\dist\SwishAI-Android-Island-1.4.0.apk
+
+

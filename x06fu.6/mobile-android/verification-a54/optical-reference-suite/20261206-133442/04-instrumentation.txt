@@ -1,0 +1,8 @@
+
+com.swishai.mobile.OpticalReferenceTest:.
+
+Time: 52.606
+
+OK (1 test)
+
+

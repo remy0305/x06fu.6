@@ -1,0 +1,19 @@
+﻿{
+    "date":  "2026-10-04",
+    "device":  "Samsung SM-A5460 (Galaxy A54)",
+    "android":  "16 / API 36",
+    "pageSize":  4096,
+    "version":  "1.2.1",
+    "apkSha256":  "F9DB44A0FAAC865479901F520629C7F95792BF26983DFC1080358CD1DE6B050A",
+    "jvmTests":  58,
+    "deviceTests":  6,
+    "deviceFailures":  0,
+    "permissionDeniedScreenVerified":  true,
+    "permissionRestored":  true,
+    "latestLiveFps":  7.1,
+    "latestInferenceMs":  149,
+    "liveObservationSeconds":  15,
+    "currentSessionLoggedErrors":  0,
+    "actualBasketballShotAccuracyTested":  false,
+    "alignment16KbWarningObserved":  true
+}

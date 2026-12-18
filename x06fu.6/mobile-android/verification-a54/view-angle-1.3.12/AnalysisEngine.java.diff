@@ -1,0 +1,59 @@
+--- 1.3.11/AnalysisEngine.java
++++ 1.3.12/AnalysisEngine.java
+@@ -29,6 +29,7 @@
+     private double lastArcEnd=-100;
+     private boolean arcActive;
+     private double lastStrongBallTime=-100;
++    private Detection lastStrongBall;
+     public Detection trackedBall;
+     private Detection hoop; private double hoopSeen=-100, lastShot=-100,lastMake=-100,lastSignal=-100,stateTime=-100;
+     private Detection pendingHoop;
+@@ -56,7 +57,7 @@
+     private static double distance(Point a,Detection b){return Math.hypot(a.x-b.x(),a.y-b.y());}
+     public Point updateBall(List<Detection> detections,double t,int width,int height){
+         trackedBall=null;double diagonal=Math.hypot(width,height);
+-        if(!trail.isEmpty()&&t-trail.get(trail.size()-1).t>.65){trail.clear();nearHand=false;separationFrames=0;lastStrongBallTime=-100;}
++        if(!trail.isEmpty()&&t-trail.get(trail.size()-1).t>.65){trail.clear();nearHand=false;separationFrames=0;lastStrongBallTime=-100;lastStrongBall=null;}
+         Point previous=trail.isEmpty()?null:trail.get(trail.size()-1);
+         if(previous!=null&&t<=previous.t())return null;
+         float predictedX=previous==null?0:previous.x(),predictedY=previous==null?0:previous.y();
+@@ -76,7 +77,19 @@
+             boolean strong=d.confidence>=.15;
+             boolean continuation=!strong&&d.confidence>=.08&&moving&&t-lastStrongBallTime<=.6
+                 &&Math.hypot(d.x()-px,d.y()-py)<=diagonal*(.025+Math.min(.1,(t-previous.t())*.35));
+-            if(!strong&&!continuation)continue;
++            // A high-confidence first ball has no velocity yet. One weaker rising observation
++            // near an established rim may supply point two; it never starts a trail by itself.
++            boolean secondPoint=!strong&&d.confidence>=.1&&trail.size()==1&&previous!=null
++                &&lastStrongBall!=null&&lastStrongBall.confidence>=.3&&previous.t()==lastStrongBallTime
++                &&t-previous.t()<=.45&&hoop!=null&&t-hoopSeen<=1
++                &&Math.abs(previous.x()-hoop.x())<=2*hoop.width()&&Math.abs(d.x()-hoop.x())<=2*hoop.width()
++                &&previous.y()>=hoop.y1()-2*hoop.height()&&previous.y()<=hoop.y2()+hoop.height()
++                &&d.y()>=hoop.y1()-4*hoop.height()&&d.y()<=hoop.y2()+hoop.height()
++                &&previous.y()-d.y()>=Math.max(4,.12*hoop.height())
++                &&d.width()>=.5*lastStrongBall.width()&&d.width()<=1.8*lastStrongBall.width()
++                &&d.height()>=.4*lastStrongBall.height()&&d.height()<=2*lastStrongBall.height()
++                &&Math.hypot(d.x()-px,d.y()-py)<=diagonal*(.025+Math.min(.1,(t-previous.t())*.35));
++            if(!strong&&!continuation&&!secondPoint)continue;
+             boolean duplicate=false;for(Detection b:balls)if(YoloDecoder.iou(b,d)>.25){duplicate=true;break;}if(!duplicate)balls.add(d);
+         }
+         if(balls.isEmpty())return null;
+@@ -92,7 +105,7 @@
+             if(balls.size()>1&&score.applyAsDouble(balls.get(1))-score.applyAsDouble(balls.get(0))<Math.max(10,balls.get(0).width())){trail.clear();nearHand=false;return null;}
+             selected=balls.get(0);
+         }
+-        trackedBall=selected;if(selected.confidence>=.15)lastStrongBallTime=t;
++        trackedBall=selected;if(selected.confidence>=.15){lastStrongBallTime=t;lastStrongBall=selected;}
+         Point point=new Point(t,selected.x(),selected.y());trail.add(point);
+         trail.removeIf(p->t-p.t>1.5);return point;
+     }
+@@ -201,7 +214,7 @@
+             Shot shot=shots.get(shots.size()-1);shot.outcome="確認未進";state=shot.outcome;stateTime=t;
+         }
+     }
+-    public void reset(){lastArcEnd=lastStrongBallTime=-100;trackedBall=null;arcActive=false;debug.reset();shots.clear();trail.clear();history.clear();hoopPath.clear();made=0;arm=null;elbow=forearm=null;release=null;hoop=pendingHoop=null;pendingHoopHits=pendingHoopStrongHits=pendingHoopSupportedHits=0;pendingHoopStart=pendingHoopSeen=-100;approach=null;crossed=nearHand=latched=false;lastShot=lastMake=lastSignal=hoopSeen=stateTime=nearTime=-100;state="正常偵測";separationFrames=0;}
+-    public void clearTemporal(){lastArcEnd=lastStrongBallTime=-100;trackedBall=null;arcActive=false;debug.reset();trail.clear();history.clear();hoopPath.clear();weakBalls.clear();weakSignals.clear();arm=null;elbow=forearm=null;release=null;hoop=pendingHoop=null;pendingHoopHits=pendingHoopStrongHits=pendingHoopSupportedHits=0;pendingHoopStart=pendingHoopSeen=-100;approach=null;crossed=nearHand=false;hoopSeen=nearTime=-100;separationFrames=0;}
++    public void reset(){lastStrongBall=null;lastArcEnd=lastStrongBallTime=-100;trackedBall=null;arcActive=false;debug.reset();shots.clear();trail.clear();history.clear();hoopPath.clear();made=0;arm=null;elbow=forearm=null;release=null;hoop=pendingHoop=null;pendingHoopHits=pendingHoopStrongHits=pendingHoopSupportedHits=0;pendingHoopStart=pendingHoopSeen=-100;approach=null;crossed=nearHand=latched=false;lastShot=lastMake=lastSignal=hoopSeen=stateTime=nearTime=-100;state="正常偵測";separationFrames=0;}
++    public void clearTemporal(){lastStrongBall=null;lastArcEnd=lastStrongBallTime=-100;trackedBall=null;arcActive=false;debug.reset();trail.clear();history.clear();hoopPath.clear();weakBalls.clear();weakSignals.clear();arm=null;elbow=forearm=null;release=null;hoop=pendingHoop=null;pendingHoopHits=pendingHoopStrongHits=pendingHoopSupportedHits=0;pendingHoopStart=pendingHoopSeen=-100;approach=null;crossed=nearHand=false;hoopSeen=nearTime=-100;separationFrames=0;}
+ }
+ 

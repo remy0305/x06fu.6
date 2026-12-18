@@ -1,0 +1,460 @@
+{
+  "device": "Samsung Galaxy A54 SM-A5460",
+  "input": 416,
+  "pose": false,
+  "angles": false,
+  "production_unchanged": true,
+  "note": "Replay benchmark on real phone, not live camera FPS. Reference agreement is not annotated recall.",
+  "summaries": [
+    {
+      "experiment": "fp16",
+      "backend": "NCNN_CPU4_FP16",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 7.881384380136927,
+      "run_fps": [
+        7.935,
+        7.829
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        395,
+        395
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp16",
+      "backend": "NCNN_CPU4_FP16",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 7.674160738428139,
+      "run_fps": [
+        7.635,
+        7.713
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        1
+      ],
+      "processed_frames": [
+        129,
+        130
+      ],
+      "ball_frames": [
+        102,
+        102
+      ],
+      "reference_balls": 161,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp16",
+      "backend": "NCNN_VULKAN_FP16",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 4.7585668430284205,
+      "run_fps": [
+        4.779,
+        4.739
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        397,
+        397
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp16",
+      "backend": "NCNN_VULKAN_FP16",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 4.655830273995539,
+      "run_fps": [
+        4.685,
+        4.626
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        0,
+        0
+      ],
+      "processed_frames": [
+        79,
+        78
+      ],
+      "ball_frames": [
+        60,
+        62
+      ],
+      "reference_balls": 101,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp16",
+      "backend": "ONNX_CPU4",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 6.2735920391076965,
+      "run_fps": [
+        6.475,
+        6.084
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        396,
+        396
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp16",
+      "backend": "ONNX_CPU4",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 6.011172494008202,
+      "run_fps": [
+        5.993,
+        6.029
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        1
+      ],
+      "processed_frames": [
+        101,
+        102
+      ],
+      "ball_frames": [
+        83,
+        83
+      ],
+      "reference_balls": 131,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "LITERT_CPU4",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 4.304357985157219,
+      "run_fps": [
+        4.391,
+        4.221
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        396,
+        396
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "LITERT_CPU4",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 4.2441946578348775,
+      "run_fps": [
+        4.355,
+        4.133
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        1,
+        0
+      ],
+      "processed_frames": [
+        74,
+        70
+      ],
+      "ball_frames": [
+        64,
+        52
+      ],
+      "reference_balls": 90,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "NCNN_CPU4",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 6.44520424919133,
+      "run_fps": [
+        6.403,
+        6.488
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        396,
+        396
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "NCNN_CPU4",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 6.306371606019598,
+      "run_fps": [
+        6.347,
+        6.266
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        1,
+        1
+      ],
+      "processed_frames": [
+        107,
+        106
+      ],
+      "ball_frames": [
+        87,
+        80
+      ],
+      "reference_balls": 128,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "NCNN_VULKAN",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 3.4486533225891325,
+      "run_fps": [
+        3.427,
+        3.471
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        396,
+        396
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "NCNN_VULKAN",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 3.4388965087000836,
+      "run_fps": [
+        3.431,
+        3.447
+      ],
+      "shots": [
+        4,
+        5
+      ],
+      "made": [
+        0,
+        1
+      ],
+      "processed_frames": [
+        58,
+        58
+      ],
+      "ball_frames": [
+        42,
+        48
+      ],
+      "reference_balls": 74,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "ONNX_CPU4",
+      "mode": "all_frames",
+      "runs": 2,
+      "average_analysis_fps": 6.2551612478764165,
+      "run_fps": [
+        6.403,
+        6.114
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        2,
+        2
+      ],
+      "processed_frames": [
+        503,
+        503
+      ],
+      "ball_frames": [
+        396,
+        396
+      ],
+      "reference_balls": 644,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    },
+    {
+      "experiment": "fp32",
+      "backend": "ONNX_CPU4",
+      "mode": "latest_only",
+      "runs": 2,
+      "average_analysis_fps": 6.193170068725983,
+      "run_fps": [
+        6.345,
+        6.041
+      ],
+      "shots": [
+        5,
+        5
+      ],
+      "made": [
+        1,
+        1
+      ],
+      "processed_frames": [
+        107,
+        102
+      ],
+      "ball_frames": [
+        84,
+        83
+      ],
+      "reference_balls": 134,
+      "missed_reference_balls": 0,
+      "extra_high_confidence_balls": 0,
+      "missed_reference_percent": 0.0
+    }
+  ],
+  "errors": [
+    {
+      "backend": "LITERT_GPU",
+      "pass": 0,
+      "status": "error",
+      "error": "java.lang.IllegalArgumentException: Internal error: Failed to apply delegate: Following operations are not supported by GPU delegate:\nSPLIT: Operation is not supported.\n206 operations will run on the GPU, and the remaining 162 operations will run on the CPU.\nCan not open OpenCL library on this device - undefined symbol: clEnqueueReleaseEGLObjectsKHR\nFalling back to OpenGL\nTfLiteGpuDelegate Init: Batch size mismatch, expected 1 but got 169\nTfLiteGpuDelegate Prepare: delegate is not initialized\nNode number 368 (TfLiteGpuDelegateV2) failed to p",
+      "experiment": "fp32"
+    },
+    {
+      "backend": "LITERT_GPU",
+      "pass": 1,
+      "status": "error",
+      "error": "java.lang.IllegalArgumentException: Internal error: Failed to apply delegate: Following operations are not supported by GPU delegate:\nSPLIT: Operation is not supported.\n206 operations will run on the GPU, and the remaining 162 operations will run on the CPU.\nCan not open OpenCL library on this device - undefined symbol: clEnqueueReleaseEGLObjectsKHR\nFalling back to OpenGL\nTfLiteGpuDelegate Init: Batch size mismatch, expected 1 but got 169\nTfLiteGpuDelegate Prepare: delegate is not initialized\nNode number 368 (TfLiteGpuDelegateV2) failed to p",
+      "experiment": "fp32"
+    }
+  ]
+}

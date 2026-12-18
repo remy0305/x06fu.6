@@ -1,0 +1,17 @@
+{
+  "feature": "raised held ball followed by observed hand separation",
+  "unitTests": {
+    "tests": 158,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "build": "testDebugUnitTest assembleDebug lintDebug: BUILD SUCCESSFUL",
+  "lint": {
+    "errors": 0,
+    "warnings": 5
+  },
+  "apk": "dist/SwishAI-Android-debug.apk",
+  "sha256": "8ec2c19a91f4b5bb7bdb520a71a929794d3b9acdfb7b31ba41eb6b547f0e0673",
+  "deviceVerification": "not performed"
+}

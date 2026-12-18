@@ -1,0 +1,16 @@
+pose=true 等待投籃　球追蹤 7.8 FPS／117 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 8.3 FPS／118 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 7.8 FPS／125 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 7.1 FPS／148 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 6.8 FPS／171 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 6.7 FPS／134 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 6.7 FPS／139 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=true 等待投籃　球追蹤 7.1 FPS／131 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.9 FPS／161 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.7 FPS／131 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.6 FPS／143 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 7.2 FPS／124 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 7.1 FPS／143 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.3 FPS／152 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.3 FPS／154 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡
+pose=false 等待投籃　球追蹤 6.6 FPS／152 ms NCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡

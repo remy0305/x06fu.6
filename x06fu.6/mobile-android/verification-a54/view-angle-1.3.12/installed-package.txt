@@ -1,0 +1,285 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        a2cdb96 com.swishai.mobile/.MainActivity filter c056317
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        d466304 com.swishai.mobile/androidx.profileinstaller.ProfileInstallReceiver filter 37319b3
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        d466304 com.swishai.mobile/androidx.profileinstaller.ProfileInstallReceiver filter 23b90ed
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        d466304 com.swishai.mobile/androidx.profileinstaller.ProfileInstallReceiver filter dd31b22
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        d466304 com.swishai.mobile/androidx.profileinstaller.ProfileInstallReceiver filter d48ab70
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (e77bbe2):
+    sourcePackage=com.swishai.mobile
+    uid=10159 gids=[] type=0 prot=signature
+    perm=PermissionInfo{7060b73 com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.swishai.mobile/androidx.startup.InitializationProvider:
+    Provider{3021a30 com.swishai.mobile/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.swishai.mobile.androidx-startup]:
+    Provider{3021a30 com.swishai.mobile/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{cfff6a9 com.swishai.mobile}
+
+Key Set Manager:
+  [com.swishai.mobile]
+      Signing KeySets: 363
+
+Packages:
+  Package [com.swishai.mobile] (5d9b42e):
+    appId=10159
+    pkg=Package{c2bebcf com.swishai.mobile}
+    codePath=/data/app/~~b_Ss291WzZDy7UUoP6yS0g==/com.swishai.mobile-akomsrPnrjWlVwZPxAdFXA==
+    resourcePath=/data/app/~~b_Ss291WzZDy7UUoP6yS0g==/com.swishai.mobile-akomsrPnrjWlVwZPxAdFXA==
+    legacyNativeLibraryDir=/data/app/~~b_Ss291WzZDy7UUoP6yS0g==/com.swishai.mobile-akomsrPnrjWlVwZPxAdFXA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=18 minSdk=26 targetSdk=35
+    minExtensionVersions=[]
+    versionName=1.3.12
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-10-08 16:18:47
+    lastUpdateTime=2026-10-08 16:18:49
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    category=manifest: -1, override: -1, by user: -1
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{6bef11d version:2, signatures:[fa52a886], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    componentsDeclared=6
+    declared permissions:
+      com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.CAMERA
+    install permissions:
+      com.swishai.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=2113318 deDataInode=2059837 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=4
+      dataDir=/data/user/0/com.swishai.mobile
+      firstInstallTime=2026-10-04 16:01:45
+      uninstallReason=0
+      runtime permissions:
+        android.permission.CAMERA: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+    User 150: ceDataInode=0 deDataInode=0 installed=false hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=null
+      firstInstallTime=1970-01-01 08:00:00
+      uninstallReason=0
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+    com.swishai.mobile.test:
+      com.swishai.mobile
+    com.swishai.mobile:
+      com.swishai.mobile.test
+  queries via component:
+    com.samsung.android.bixby.agent:
+      com.swishai.mobile
+    com.android.settings.intelligence:
+      com.swishai.mobile
+    com.samsung.android.mocca:
+      com.swishai.mobile
+    com.google.android.apps.accessibility.voiceaccess:
+      com.swishai.mobile
+    com.google.android.as:
+      com.swishai.mobile
+    com.google.android.as.oss:
+      com.swishai.mobile
+    com.mcdonalds.mobileapp:
+      com.swishai.mobile
+    com.samsung.android.spay:
+      com.swishai.mobile
+    com.microsoft.office.outlook:
+      com.swishai.mobile
+    com.facebook.katana:
+      com.swishai.mobile
+    com.google.android.play.games:
+      com.swishai.mobile
+    jp.naver.line.android:
+      com.swishai.mobile
+    com.instagram.android:
+      com.swishai.mobile
+    com.facebook.orca:
+      com.swishai.mobile
+    jp.pxv.android:
+      com.swishai.mobile
+    tms.tw.governmentcase.longway:
+      com.swishai.mobile
+    com.sparkslab.dcardreader:
+      com.swishai.mobile
+    notes.notepad.checklist.calendar.todolist.notebook:
+      com.swishai.mobile
+    com.ksxkq.autoclick:
+      com.swishai.mobile
+    com.mahotech.www.waters:
+      com.swishai.mobile
+    com.gogoro.goshare:
+      com.swishai.mobile
+    com.eslite.tw:
+      com.swishai.mobile
+  queryable via interaction:
+    User 0:
+      [com.samsung.android.messageguardsync,com.tencent.soter.soterserver,com.samsung.android.motionphoto.app,com.samsung.android.fmm,com.samsung.android.cameraxservice,com.samsung.android.app.dressroom,com.sec.android.smartfpsadjuster,org.ifaa.aidl.manager,com.samsung.android.stickercenter,com.android.location.fused,com.sec.android.diagmonagent,com.samsung.android.smartswitchassistant,com.samsung.android.bbc.bbcagent,com.samsung.android.mdecservice,com.samsung.android.sskds,com.sec.bcservice,com.samsung.android.providers.factory,com.android.inputdevices,com.samsung.android.lool,com.android.providers.settings,android,com.samsung.accessibility,com.samsung.android.smartface,com.sem.factoryapp,com.sec.imslogger,com.sec.imsservice,com.samsung.android.aircommandmanager,com.sec.modem.settings,com.sec.android.app.factorykeystring,com.android.server.telecom,com.samsung.android.knox.zt.framework,com.samsung.gpuwatchapp,com.samsung.android.bixby.wakeup,com.sec.android.app.RilPhoneNumberService,com.sec.automation,com.sec.android.emergencylauncher,com.samsung.sec.android.teegris.tui_service,com.samsung.android.app.omcagent,com.sec.usbsettings,com.sec.android.app.servicemodeapp,com.samsung.android.brightnessbackupservice,com.samsung.android.forest,com.sec.facatfunction,com.samsung.android.vtcamerasettings,com.samsung.android.emergency,com.sec.android.app.parser,com.samsung.android.photoremasterservice,com.samsung.android.knox.mpos,com.samsung.android.da.daagent,com.sec.android.sdhms,com.samsung.android.vexfwk.service,com.samsung.slsi.telephony.silentlogging,com.sec.factory.camera,com.samsung.android.globalpostprocmgr,com.samsung.android.knox.attestation,com.skms.android.agent,com.sec.android.iaft,com.sec.sve,com.sec.app.RilErrorNotifier,com.sec.epdg,com.wssyncmldm,com.samsung.SMT,com.samsung.android.dqagent,com.samsung.android.wifi.ai,com.android.localtransport,com.sec.android.app.hwmoduletest,com.android.keychain,com.android.settings,com.sec.android.app.wlantest,com.sec.android.soagent,com.sec.android.app.SecSetupWizard,com.android.dynsystem,com.sec.mhs.smarttethering,com.sec.android.CcInfo,com.samsung.aasaservice,com.samsung.android.biometrics.app.setting,com.samsung.android.provider.filterprovider,com.samsung.android.themecenter,com.samsung.android.svcagent,com.sec.android.app.quicktool,com.samsung.sait.sohservice,com.samsung.android.ese,com.samsung.android.knox.pushmanager,com.samsung.android.hdmapp]:
+        com.swishai.mobile
+      com.google.android.inputmethod.latin:
+        com.swishai.mobile
+    User 150:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.swishai.mobile]
+    path: /data/app/~~b_Ss291WzZDy7UUoP6yS0g==/com.swishai.mobile-akomsrPnrjWlVwZPxAdFXA==/base.apk
+      arm64: [status=run-from-apk] [reason=unknown] [primary-abi]
+        [location is error]
+
+SPEG state:
+  Event #0: 28-12-2025 18:37:45.992 Success org.chromium.webapk.aa8dea84cf38e0990_v2 took 2447 ms
+
+Profile utilization state:
+  Current state:
+    Version: 2.1.2
+    Start reason: boot-no-update
+    Start time: not started
+    Finish time: not finished
+    PU_StatusWatcher:
+      Initial thermal status: 0
+      Thermal status: 0
+      Screen off: false
+      Low battery: true
+    PU_DexoptTrigger:
+      Dexopt concurrency: 4
+      Dexopting: false
+    PU_Storage:
+      Stored apps:
+        jp.naver.line.android 23
+        com.facebook.katana 41
+        com.google.android.apps.youtube.creator 60
+        com.spotify.music 66
+        com.burockgames.timeclocker 69
+        jp.co.ponos.battlecatstw 74
+        com.google.android.youtube 75
+        com.instagram.android 76
+        com.shopee.tw 78
+        com.sec.android.app.camera 83
+        com.sec.android.gallery3d 109
+        com.google.android.apps.youtube.music 125
+        works.jubilee.timetree 128
+        com.android.chrome 131
+        com.google.android.apps.messaging 133
+        com.sec.android.app.clockpackage 135
+        com.unigents.unigents 139
+        com.google.android.apps.maps 141
+        com.sec.android.app.voicenote 143
+        com.sec.android.app.shealth 147
+        com.ksxkq.autoclick 149
+        com.samsung.android.dialer 151
+        com.google.android.gm 159
+        com.samsung.android.messaging 159
+        com.android.settings 160
+        com.google.android.googlequicksearchbox 163
+        com.samsung.android.calendar 165
+        com.android.vending 169
+        com.samsung.android.app.routines 169
+        com.samsung.android.app.watchmanager 169
+        com.samsung.android.app.notes 176
+        com.samsung.android.app.contacts 181
+        com.esunbank 187
+        com.google.android.apps.tachyon 189
+        com.samsung.android.app.find 197
+    Stored PU state:
+      Service:
+        Version: 2.1.2
+        Start reason: boot-after-mainline-update
+        Start time: Thu Oct 01 18:42:10 GMT+08:00 2026 ts=1790851330643
+        Finish time: Thu Oct 01 19:00:54 GMT+08:00 2026 ts=1790852454608
+        Took time 1123sec
+      Watcher:
+        Initial thermal status: 1
+        Thermal status: 0
+        Screen off: true
+        Low battery: false
+      Metrics:
+        Predicted and launched apps: 8
+        Predicted apps: 23
+        Launched apps: 8
+        Best f1Score: 0.7058823, prefixCount: 9, precision: 0.6666667, recall: 0.75
+      Trigger:
+        Dexopt concurrency: 4
+        Dexopting: false
+        Hot apps list:
+          com.google.android.youtube, w=36, s=OPTIMIZED, optTimeMs=1790852366086, cancelCount=2, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=72573, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          jp.naver.line.android, w=38, s=OPTIMIZED, optTimeMs=1790852364416, cancelCount=2, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=70988, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.facebook.katana, w=42, s=OPTIMIZED, optTimeMs=1790852399848, cancelCount=2, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=106041, filter=speed-profile]
+          com.google.android.apps.youtube.creator, w=42, s=OPTIMIZED, optTimeMs=1790852274460, cancelCount=2, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=27289, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.sec.android.gallery3d, w=54, s=OPTIMIZED, optTimeMs=1790852274527, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-mainline-update, dex2oatTimeMs=0, filter=speed-profile]
+          com.spotify.music, w=70, s=OPTIMIZED, optTimeMs=1790852305693, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=14827, filter=speed-profile]
+          com.instagram.android, w=81, s=OPTIMIZED, optTimeMs=1790852360439, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=21802, filter=speed-profile]
+          com.sec.android.app.camera, w=90, s=OPTIMIZED, optTimeMs=1790852360543, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-mainline-update, dex2oatTimeMs=0, filter=speed-profile]
+          com.burockgames.timeclocker, w=99, s=OPTIMIZED, optTimeMs=1790852365937, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=4266, filter=speed-profile]
+          jp.co.ponos.battlecatstw, w=104, s=OPTIMIZED, optTimeMs=1790852369754, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2823, filter=speed-profile], [primaryDex=false, reason=profile-utilization, dex2oatTimeMs=451, filter=speed-profile], [primaryDex=false, reason=profile-utilization, dex2oatTimeMs=539, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.ksxkq.autoclick, w=105, s=OPTIMIZED, optTimeMs=1790852368782, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2286, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.google.android.apps.youtube.music, w=108, s=OPTIMIZED, optTimeMs=1790852375930, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=9440, filter=speed-profile]
+          com.android.chrome, w=111, s=OPTIMIZED, optTimeMs=1790852377420, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=1964, filter=speed-profile], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2821, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify], [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=2394, filter=speed-profile], [primaryDex=true, reason=vdex-dm, dex2oatTimeMs=0, filter=verify]
+          com.samsung.android.dialer, w=120, s=OPTIMIZED, optTimeMs=1790852369853, cancelCount=0, dexopt=SKIPPED, [primaryDex=true, reason=boot-after-mainline-update, dex2oatTimeMs=0, filter=speed-profile]
+          com.google.android.gm, w=125, s=OPTIMIZED, optTimeMs=1790852384707, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=14426, filter=speed-profile]
+          works.jubilee.timetree, w=130, s=OPTIMIZED, optTimeMs=1790852414414, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=37998, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          com.gogoro.goshare, w=132, s=OPTIMIZED, optTimeMs=1790852392396, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=14531, filter=speed-profile]
+          com.wisdomgarden.trpc, w=136, s=OPTIMIZED, optTimeMs=1790852391378, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=6362, filter=speed-profile]
+          com.google.android.googlequicksearchbox, w=139, s=OPTIMIZED, optTimeMs=1790852451247, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=59416, filter=speed-profile]
+          com.android.vending, w=147, s=OPTIMIZED, optTimeMs=1790852454603, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=61440, filter=speed-profile], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify], [primaryDex=false, reason=vdex, dex2oatTimeMs=0, filter=verify]
+          tw.com.youbike.plus, w=148, s=OPTIMIZED, optTimeMs=1790852409486, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=9357, filter=speed-profile]
+          com.sec.android.app.clockpackage, w=151, s=OPTIMIZED, optTimeMs=1790852431394, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=20870, filter=speed-profile]
+          com.sec.android.app.voicenote, w=153, s=OPTIMIZED, optTimeMs=1790852442677, cancelCount=0, dexopt=PERFORMED, [primaryDex=true, reason=profile-utilization, dex2oatTimeMs=27506, filter=speed-profile]
+    Stored SCPM state:
+      packages-9a07:
+        [                                            ]
+      disable-2bb4:
+        [                                            ]
+
+HeimdAllFS state:
+  [com.swishai.mobile]
+    path: /data/app/~~b_Ss291WzZDy7UUoP6yS0g==/com.swishai.mobile-akomsrPnrjWlVwZPxAdFXA==/base.apk
+    Compressed? False
+  [ Summary ]
+    # of packages: 1 / # of packages in DATA: 1 (1)
+    Compressed apks info - sum of orig size: 24436 / sum of compr size : 24436
+  [Lfo status]

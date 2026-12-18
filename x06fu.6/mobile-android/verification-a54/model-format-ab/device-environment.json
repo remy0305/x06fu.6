@@ -1,0 +1,13 @@
+{
+  "device_serial": "R5CX23H20SR",
+  "model": "SM-A5460",
+  "android_release": "16",
+  "page_size": 4096,
+  "power_state_during_test": "Awake, USB powered, stay-on enabled",
+  "official_app_version": "1.3.8",
+  "official_app_version_code": 14,
+  "installed_official_apk_sha256": "9a6234ddd048217f59ed3953a2c7886f10ebd1b57a80b2ea80abed5acee72dc0",
+  "matches_original_official_apk": true,
+  "test_package": "com.swishai.mobile.test",
+  "live_camera_integration_tested": false
+}

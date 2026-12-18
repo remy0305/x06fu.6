@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.CameraSessionTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.003">
+  <properties/>
+  <testcase name="previewFailureRejectsOldFramesAndAutomaticallyResumes" classname="com.swishai.mobile.CameraSessionTest" time="0.001"/>
+  <testcase name="permissionRecoveryRetainsStartRequest" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="backgroundSuspendsAndReturningAutomaticallyResumes" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="modelRecoveryRetainsStartRequest" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="duplicateStartHasOneFrameGeneration" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="deniedPermissionNeverStarts" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="loadingDisablesStart" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="modelFailureAllowsRetryWithoutClosingPreview" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="resetInvalidatesQueuedFrameButKeepsAnalysis" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="twentyRestartsRejectOldWork" classname="com.swishai.mobile.CameraSessionTest" time="0.001"/>
+  <testcase name="stopDoesNotUnbindPreview" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <testcase name="stopWhileSuspendedPreventsAutomaticResume" classname="com.swishai.mobile.CameraSessionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

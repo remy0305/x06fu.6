@@ -1,0 +1,44 @@
+INSTRUMENTATION_STATUS: class=com.swishai.mobile.NcnnShortFlightReplayTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.swishai.mobile.NcnnShortFlightReplayTest:
+INSTRUMENTATION_STATUS: test=nineFpsClipsMatchMeasuredCameraRate
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.swishai.mobile.NcnnShortFlightReplayTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: No fabricated extra scores: live-rate-05
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.replay(NcnnShortFlightReplayTest.java:46)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.nineFpsClipsMatchMeasuredCameraRate(NcnnShortFlightReplayTest.java:21)
+
+INSTRUMENTATION_STATUS: stream=
+Error in nineFpsClipsMatchMeasuredCameraRate(com.swishai.mobile.NcnnShortFlightReplayTest):
+java.lang.AssertionError: No fabricated extra scores: live-rate-05
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.replay(NcnnShortFlightReplayTest.java:46)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.nineFpsClipsMatchMeasuredCameraRate(NcnnShortFlightReplayTest.java:21)
+
+INSTRUMENTATION_STATUS: test=nineFpsClipsMatchMeasuredCameraRate
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 83.362
+There was 1 failure:
+1) nineFpsClipsMatchMeasuredCameraRate(com.swishai.mobile.NcnnShortFlightReplayTest)
+java.lang.AssertionError: No fabricated extra scores: live-rate-05
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.replay(NcnnShortFlightReplayTest.java:46)
+	at com.swishai.mobile.NcnnShortFlightReplayTest.nineFpsClipsMatchMeasuredCameraRate(NcnnShortFlightReplayTest.java:21)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

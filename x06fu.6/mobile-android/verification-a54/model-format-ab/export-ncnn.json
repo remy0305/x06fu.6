@@ -1,0 +1,11 @@
+{
+  "format": "ncnn",
+  "source_weight_sha256": "4c8154213d668011960e65b17a409d1f456821399826967b016c8f3e45c80453",
+  "input_size": 416,
+  "weights_retrained": false,
+  "exported": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\mobile-android\\verification-a54\\model-format-ab\\models\\yolo11n_ncnn_model",
+  "files": {
+    "models\\yolo11n_ncnn_model\\model.ncnn.bin": "aeca4f60c82a848fbd1526b28267149c380e3de85c8c61bab5d993548559ab8a",
+    "models\\yolo11n_ncnn_model\\model.ncnn.param": "d9254e4e1d746f4df3dcea7d366865a97ab42d24f19f534ec282aae24397d420"
+  }
+}

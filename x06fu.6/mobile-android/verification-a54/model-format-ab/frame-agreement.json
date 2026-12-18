@@ -1,0 +1,442 @@
+[
+  {
+    "backend": "ONNX_CPU4",
+    "run": 0,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.0,
+    "min_matched_ball_iou": 1.0,
+    "largest_confidence_difference": {
+      "frame": 0,
+      "absolute_error": 0.0,
+      "reference_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ],
+      "candidate_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ]
+    }
+  },
+  {
+    "backend": "LITERT_CPU4",
+    "run": 0,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 1.9073486328125e-06,
+    "min_matched_ball_iou": 0.9999842623548721,
+    "largest_confidence_difference": {
+      "frame": 425,
+      "absolute_error": 1.9073486328125e-06,
+      "reference_box": [
+        0,
+        0.45457184314727783,
+        145.87411499023438,
+        227.43338012695312,
+        162.17486572265625,
+        248.88621520996094
+      ],
+      "candidate_box": [
+        0,
+        0.454569935798645,
+        145.8740997314453,
+        227.43338012695312,
+        162.1748504638672,
+        248.88621520996094
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_CPU4",
+    "run": 0,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 3.725290298461914e-06,
+    "min_matched_ball_iou": 0.9999872166803331,
+    "largest_confidence_difference": {
+      "frame": 28,
+      "absolute_error": 3.725290298461914e-06,
+      "reference_box": [
+        0,
+        0.22781828045845032,
+        123.71807861328125,
+        128.09986877441406,
+        138.68765258789062,
+        153.72161865234375
+      ],
+      "candidate_box": [
+        0,
+        0.22781455516815186,
+        123.71806335449219,
+        128.09986877441406,
+        138.68763732910156,
+        153.72161865234375
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_VULKAN",
+    "run": 0,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 1.430511474609375e-06,
+    "min_matched_ball_iou": 0.9999871595680478,
+    "largest_confidence_difference": {
+      "frame": 147,
+      "absolute_error": 1.430511474609375e-06,
+      "reference_box": [
+        0,
+        0.3018169403076172,
+        296.35687255859375,
+        54.249176025390625,
+        311.0531005859375,
+        71.2885971069336
+      ],
+      "candidate_box": [
+        0,
+        0.3018155097961426,
+        296.35687255859375,
+        54.24916458129883,
+        311.0531005859375,
+        71.2885971069336
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_VULKAN",
+    "run": 1,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 1.430511474609375e-06,
+    "min_matched_ball_iou": 0.9999871595680478,
+    "largest_confidence_difference": {
+      "frame": 147,
+      "absolute_error": 1.430511474609375e-06,
+      "reference_box": [
+        0,
+        0.3018169403076172,
+        296.35687255859375,
+        54.249176025390625,
+        311.0531005859375,
+        71.2885971069336
+      ],
+      "candidate_box": [
+        0,
+        0.3018155097961426,
+        296.35687255859375,
+        54.24916458129883,
+        311.0531005859375,
+        71.2885971069336
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_CPU4",
+    "run": 1,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 3.725290298461914e-06,
+    "min_matched_ball_iou": 0.9999872166803331,
+    "largest_confidence_difference": {
+      "frame": 28,
+      "absolute_error": 3.725290298461914e-06,
+      "reference_box": [
+        0,
+        0.22781828045845032,
+        123.71807861328125,
+        128.09986877441406,
+        138.68765258789062,
+        153.72161865234375
+      ],
+      "candidate_box": [
+        0,
+        0.22781455516815186,
+        123.71806335449219,
+        128.09986877441406,
+        138.68763732910156,
+        153.72161865234375
+      ]
+    }
+  },
+  {
+    "backend": "LITERT_CPU4",
+    "run": 1,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 1.9073486328125e-06,
+    "min_matched_ball_iou": 0.9999842623548721,
+    "largest_confidence_difference": {
+      "frame": 425,
+      "absolute_error": 1.9073486328125e-06,
+      "reference_box": [
+        0,
+        0.45457184314727783,
+        145.87411499023438,
+        227.43338012695312,
+        162.17486572265625,
+        248.88621520996094
+      ],
+      "candidate_box": [
+        0,
+        0.454569935798645,
+        145.8740997314453,
+        227.43338012695312,
+        162.1748504638672,
+        248.88621520996094
+      ]
+    }
+  },
+  {
+    "backend": "ONNX_CPU4",
+    "run": 1,
+    "dataset": "fp32-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.0,
+    "min_matched_ball_iou": 1.0,
+    "largest_confidence_difference": {
+      "frame": 0,
+      "absolute_error": 0.0,
+      "reference_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ],
+      "candidate_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ]
+    }
+  },
+  {
+    "backend": "ONNX_CPU4",
+    "run": 0,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.0,
+    "min_matched_ball_iou": 1.0,
+    "largest_confidence_difference": {
+      "frame": 0,
+      "absolute_error": 0.0,
+      "reference_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ],
+      "candidate_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_CPU4_FP16",
+    "run": 0,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [
+      206,
+      409
+    ],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.33546844124794006,
+    "min_matched_ball_iou": 0.6910671709805092,
+    "largest_confidence_difference": {
+      "frame": 358,
+      "absolute_error": 0.33546844124794006,
+      "reference_box": [
+        0,
+        0.15769562125205994,
+        289.1125793457031,
+        45.59267807006836,
+        304.384521484375,
+        63.29454040527344
+      ],
+      "candidate_box": [
+        0,
+        0.4931640625,
+        291.44232177734375,
+        44.80769348144531,
+        305.48077392578125,
+        62.115386962890625
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_VULKAN_FP16",
+    "run": 0,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.3169490694999695,
+    "min_matched_ball_iou": 0.695959196818046,
+    "largest_confidence_difference": {
+      "frame": 144,
+      "absolute_error": 0.3169490694999695,
+      "reference_box": [
+        0,
+        0.3036563992500305,
+        264.53948974609375,
+        57.076229095458984,
+        280.3018798828125,
+        75.75505828857422
+      ],
+      "candidate_box": [
+        0,
+        0.62060546875,
+        267.5,
+        56.68269348144531,
+        281.73077392578125,
+        74.85577392578125
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_VULKAN_FP16",
+    "run": 1,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.3169490694999695,
+    "min_matched_ball_iou": 0.695959196818046,
+    "largest_confidence_difference": {
+      "frame": 144,
+      "absolute_error": 0.3169490694999695,
+      "reference_box": [
+        0,
+        0.3036563992500305,
+        264.53948974609375,
+        57.076229095458984,
+        280.3018798828125,
+        75.75505828857422
+      ],
+      "candidate_box": [
+        0,
+        0.62060546875,
+        267.5,
+        56.68269348144531,
+        281.73077392578125,
+        74.85577392578125
+      ]
+    }
+  },
+  {
+    "backend": "NCNN_CPU4_FP16",
+    "run": 1,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [
+      206,
+      409
+    ],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.33546844124794006,
+    "min_matched_ball_iou": 0.6910671709805092,
+    "largest_confidence_difference": {
+      "frame": 358,
+      "absolute_error": 0.33546844124794006,
+      "reference_box": [
+        0,
+        0.15769562125205994,
+        289.1125793457031,
+        45.59267807006836,
+        304.384521484375,
+        63.29454040527344
+      ],
+      "candidate_box": [
+        0,
+        0.4931640625,
+        291.44232177734375,
+        44.80769348144531,
+        305.48077392578125,
+        62.115386962890625
+      ]
+    }
+  },
+  {
+    "backend": "ONNX_CPU4",
+    "run": 1,
+    "dataset": "fp16-frames",
+    "frames": 503,
+    "high_conf_reference_instances": 322,
+    "missing_ball_frames_at_conf_015": [],
+    "missing_ball_frames_at_conf_030": [],
+    "max_matched_ball_confidence_error": 0.0,
+    "min_matched_ball_iou": 1.0,
+    "largest_confidence_difference": {
+      "frame": 0,
+      "absolute_error": 0.0,
+      "reference_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ],
+      "candidate_box": [
+        0,
+        0.3871205449104309,
+        80.42955780029297,
+        282.3882141113281,
+        101.57264709472656,
+        303.5235595703125
+      ]
+    }
+  }
+]

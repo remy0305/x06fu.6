@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.AnalysisEngineTest" tests="32" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.269">
+  <properties/>
+  <testcase name="staleTrailIsCleared" classname="com.swishai.mobile.AnalysisEngineTest" time="0.009"/>
+  <testcase name="wristSeparationAloneNoLongerCounts" classname="com.swishai.mobile.AnalysisEngineTest" time="0.008"/>
+  <testcase name="multipleBallsDoNotStartOneTrail" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="separateMakesCountTwice" classname="com.swishai.mobile.AnalysisEngineTest" time="0.037"/>
+  <testcase name="missingBallCannotConfirmArc" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="straightLateBallNoLongerCounts" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="heldBelowNeverScores" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="weakHoopConsensusDoesNotBackfillCrossings" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="unseenMakeInfersOneAttempt" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="elbowCanExceedNinety" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="cropObservationsRefreshHoopWithoutMovingActiveLines" classname="com.swishai.mobile.AnalysisEngineTest" time="0.003"/>
+  <testcase name="expiredRecentHoopNeedsTwoMatchingSupportedObservations" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="weakMatchedHoopContinuesConfirmedCrossing" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="twoParabolicFlightsCountTwice" classname="com.swishai.mobile.AnalysisEngineTest" time="0.003"/>
+  <testcase name="classOneAloneNeverScores" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="recordedUserClipsPreserveMadeAndUseArcEvidence" classname="com.swishai.mobile.AnalysisEngineTest" time="0.185"/>
+  <testcase name="loweredHandDribbleIsNotAShot" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="shiftedWeakHoopNeedsNewConsensus" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="forearmIsIndependent" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="intermittentGeometryDoesNotSeed" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="oldOrShiftedHoopCannotUseFastReacquisition" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="allVeryWeakHoopsCannotSeed" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="longConsistentWeakHoopNeedsIndependentSupportedHits" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="jumpingBallIsRejectedFromTrail" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="poseClassAloneNoLongerCounts" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="letterboxMappingReturnsOriginalPixels" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="decoderRejectsWrongClassCount" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="isolatedLowConfidenceHoopCannotSeed" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="invisibleWristHasNoAngle" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="rimBounceNeverScores" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <testcase name="sixWeakConsistentHoopsCanSeed" classname="com.swishai.mobile.AnalysisEngineTest" time="0.001"/>
+  <testcase name="decoderNmsIsClassAware" classname="com.swishai.mobile.AnalysisEngineTest" time="0.0"/>
+  <system-out><![CDATA[890289c7-bf2f-43b6-9885-4643b38adb0a arc attempts=6 made=1
+ec4b4427-981e-4215-98b5-b4f19a941ef2 arc attempts=8 made=3
+f04481b3-1f7d-4f94-9a44-58ff27153af9 arc attempts=0 made=0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

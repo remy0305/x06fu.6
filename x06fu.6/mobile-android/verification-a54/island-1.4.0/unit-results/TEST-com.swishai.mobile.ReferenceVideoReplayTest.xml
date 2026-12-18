@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.ReferenceVideoReplayTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.188">
+  <properties/>
+  <testcase name="fiveShotClipAtSixFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.033"/>
+  <testcase name="fourShotClipAtTwelveFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.013"/>
+  <testcase name="actualContinuousPhoneEvidenceRecoversTerminalStateLeak" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.014"/>
+  <testcase name="fourShotClipAtSixFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.005"/>
+  <testcase name="fiveShotClipAtTwelveFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.036"/>
+  <testcase name="distantFourShotClipAtSixFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.026"/>
+  <testcase name="distantFourShotClipAtTwelveFps" classname="com.swishai.mobile.ReferenceVideoReplayTest" time="0.059"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

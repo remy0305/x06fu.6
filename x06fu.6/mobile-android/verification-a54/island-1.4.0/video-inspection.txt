@@ -1,0 +1,33 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'verification-a54/island-1.4.0/island-training-verification.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    creation_time   : 2026-10-19T10:11:32.000000Z
+    com.android.version: 16
+  Duration: 00:00:12.99, start: 0.000000, bitrate: 2052 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, smpte170m/bt470bg/smpte170m, progressive), 540x720, 2051 kb/s, 6.62 fps, 7.25 tbr, 90k tbn (default)
+      Metadata:
+        creation_time   : 2026-10-19T10:11:32.000000Z
+        handler_name    : VideoHandle
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> png (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to 'verification-a54/island-1.4.0/annotated-video-frame.png':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: isommp42
+    com.android.version: 16
+    encoder         : Lavf61.7.100
+  Stream #0:0(eng): Video: png, rgb24(pc, gbr/bt470bg/smpte170m, progressive), 540x720, q=2-31, 200 kb/s, 7.25 fps, 7.25 tbn (default)
+      Metadata:
+        creation_time   : 2026-10-19T10:11:32.000000Z
+        handler_name    : VideoHandle
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.100 png
+[image2 @ 0000013e800a73c0] The specified filename 'verification-a54/island-1.4.0/annotated-video-frame.png' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0000013e800a73c0] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0000013e80094f80] video:138KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.27 bitrate=N/A speed=2.83x    

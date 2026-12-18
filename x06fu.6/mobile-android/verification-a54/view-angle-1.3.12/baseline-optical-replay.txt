@@ -1,0 +1,167 @@
+8098.956644697 0:0:IDLE::球軌跡不足：1 / 4 點
+8099.056611082 0:0:IDLE::球軌跡不足：2 / 4 點
+8099.289841889 0:0:IDLE::球軌跡不足：3 / 4 點
+8099.423099889 0:0:IDLE::球尚未有足夠上升軌跡
+8102.355074887 0:0:IDLE::球路曲率或上升速度不符拋物線
+8103.021437733 0:0:IDLE::球路最高點不足或預估距離過遠
+8103.65446954 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡
+8103.887699694 0:0:IDLE::球尚未有足夠上升軌跡
+8103.987661232 0:0:IDLE::未偵測到球；請讓球與籃框清楚入鏡
+8105.453638462 0:0:ABOVE_HOOP::球軌跡不足：1 / 4 點
+8105.586915269 0:0:ABOVE_HOOP::球軌跡不足：2 / 4 點
+8105.720183769 0:0:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8105.820137423 0:0:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8105.953409346 1:0:ABOVE_HOOP::已確認框上下降投籃；出手角度無法確認
+8106.086677807 1:1:MADE:Above > Entry > Center > Exit (downward):已確認框上下降投籃；出手角度無法確認
+8106.219973384 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8106.653098345 1:1:MADE:Above > Entry > Center > Exit (downward):已確認框上下降投籃；出手角度無法確認
+8106.786353653 1:1:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8106.919630461 1:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8108.418938152 1:1:BALL_DETECTED::球軌跡不足：1 / 4 點
+8108.552207306 1:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8108.952019036 1:1:BALL_DETECTED::球軌跡不足：2 / 4 點
+8109.085293882 1:1:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8109.185249651 1:1:ABOVE_HOOP::球軌跡中斷超過 0.45 秒
+8109.318523997 2:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8109.585058459 2:1:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8109.71834192 2:1:UNKNOWN:Sparse crossing ended with weak ball detection:未偵測到球；請讓球與籃框清楚入鏡
+8109.951559728 2:1:UNKNOWN:Sparse crossing ended with weak ball detection:已確認本次拋物線出手，持續追蹤
+8110.084835458 2:1:UNKNOWN:Sparse crossing ended with weak ball detection:未偵測到球；請讓球與籃框清楚入鏡
+8110.418011189 2:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8110.551276766 2:1:BALL_DETECTED::已確認本次拋物線出手，持續追蹤
+8110.717898343 2:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8110.817852996 2:1:BALL_DETECTED::球軌跡不足：3 / 4 點
+8111.051057227 2:1:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8111.317601534 2:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8112.150544226 2:1:BALL_DETECTED::球軌跡不足：1 / 4 點
+8112.317139534 2:1:BALL_DETECTED::球軌跡不足：2 / 4 點
+8112.417104803 2:1:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8112.683628072 2:1:BALL_DETECTED::球軌跡不足：3 / 4 點
+8112.816899649 2:1:ABOVE_HOOP::球路曲率或上升速度不符拋物線
+8112.950172572 3:1:ABOVE_HOOP::已確認近框短球路；出手角度無法確認
+8113.083439456 3:1:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8113.349981533 3:1:INSIDE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8113.483259841 3:2:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤
+8113.616527494 3:2:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8114.016354686 3:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8114.51610834 3:2:BALL_DETECTED::球軌跡不足：1 / 4 點
+8114.649386224 3:2:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8114.949247416 3:2:ABOVE_HOOP::球軌跡不足：2 / 4 點
+8115.082514339 3:2:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8115.215793032 3:2:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8115.349059839 3:2:ABOVE_HOOP::球尚未有足夠上升軌跡
+8115.482334801 4:2:ABOVE_HOOP::已確認框上下降投籃；出手角度無法確認
+8115.615599647 4:2:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8115.74888557 4:2:ABOVE_HOOP::已確認框上下降投籃；出手角度無法確認
+8116.0154228 4:2:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8116.215344992 4:3:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8116.448556531 4:3:MADE:Above > Entry > Center > Exit (downward):已確認框上下降投籃；出手角度無法確認
+8116.581819684 4:3:MADE:Above > Entry > Center > Exit (downward):球軌跡中斷超過 0.45 秒
+8116.848371915 4:3:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8117.014966607 4:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8117.414769838 4:3:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8117.681311684 4:3:ABOVE_HOOP::球軌跡中斷超過 0.45 秒
+8117.847909568 5:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8118.381008799 5:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8118.514266875 5:3:ENTERING_HOOP::已確認本次拋物線出手，持續追蹤
+8118.647532606 5:3:MISS:Ball left scoring zone before crossing exit line:已確認本次拋物線出手，持續追蹤
+8118.914090452 5:3:MISS:Ball left scoring zone before crossing exit line:球尚未有足夠上升軌跡
+8119.047347337 5:3:MISS:Ball left scoring zone before crossing exit line:未偵測到球；請讓球與籃框清楚入鏡
+8119.213954144 5:3:BALL_DETECTED::球尚未有足夠上升軌跡
+8119.480487529 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8120.18015799 5:3:BALL_DETECTED::球軌跡不足：1 / 4 點
+8120.31343872 5:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8120.446698951 5:3:ABOVE_HOOP::球軌跡不足：2 / 4 點
+8120.57997772 5:3:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8120.713273297 6:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8121.079742874 6:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8121.213035604 6:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8121.47955545 6:3:MISS:Ball left scoring zone before crossing exit line:未偵測到球；請讓球與籃框清楚入鏡
+8121.612830758 6:3:MISS:Ball left scoring zone before crossing exit line:已確認本次拋物線出手，持續追蹤
+8121.912694104 6:3:MISS:Ball left scoring zone before crossing exit line:未偵測到球；請讓球與籃框清楚入鏡
+8122.24587445 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8122.512419296 6:3:BALL_DETECTED::球軌跡不足：1 / 4 點
+8122.645680642 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8122.912227641 6:3:BALL_DETECTED::球軌跡不足：2 / 4 點
+8123.078821757 6:3:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8123.24540541 6:3:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8123.412001372 6:3:ABOVE_HOOP::球路曲率或上升速度不符拋物線
+8123.545266064 7:3:ABOVE_HOOP::已確認本次拋物線出手，持續追蹤
+8123.678542795 7:3:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8123.945081141 7:4:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤
+8124.078352025 7:4:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8124.344904256 7:4:MADE:Above > Entry > Center > Exit (downward):已確認本次拋物線出手，持續追蹤
+8124.51150814 7:4:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8124.644759294 7:4:BALL_DETECTED::已確認本次拋物線出手，持續追蹤
+8124.811350448 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8130.208849982 7:4:ABOVE_HOOP::球軌跡不足：1 / 4 點
+8130.308814713 7:4:ABOVE_HOOP::球軌跡不足：2 / 4 點
+8130.442076982 7:4:ABOVE_HOOP::球軌跡不足：3 / 4 點
+8130.608665098 7:4:ABOVE_HOOP::球路曲率或上升速度不符拋物線
+8130.775257828 7:4:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8131.175078636 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡中斷超過 0.45 秒
+8131.341667866 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡
+8131.90806802 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8132.174614558 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8132.34120125 7:4:BALL_DETECTED::球軌跡不足：2 / 4 點
+8132.507791288 7:4:BALL_DETECTED::球軌跡不足：3 / 4 點
+8132.707714904 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8133.474020326 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8133.607283326 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8136.539273901 7:4:ABOVE_HOOP::球軌跡不足：1 / 4 點
+8136.672537324 7:4:INSIDE_HOOP::球軌跡不足：2 / 4 點
+8136.805822285 7:4:INSIDE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8137.27225167 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡不足：3 / 4 點
+8137.438848939 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡
+8137.5721144 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:球軌跡中斷超過 0.45 秒
+8137.738706092 7:4:UNKNOWN:Ball reappeared outside scoring zone after occlusion:未偵測到球；請讓球與籃框清楚入鏡
+8137.871977631 7:4:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8138.005256861 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8138.205153092 7:4:BALL_DETECTED::球路最高點不足或預估距離過遠
+8138.405066169 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8140.537417667 7:4:ABOVE_HOOP::球位置跳動／多球歧義，無法連續追蹤
+8140.670690667 7:4:UNKNOWN:Ball identity uncertain: size changed during crossing:球軌跡不足：1 / 4 點
+8140.803956359 7:4:UNKNOWN:Ball identity uncertain: size changed during crossing:未偵測到球；請讓球與籃框清楚入鏡
+8141.103835705 7:4:UNKNOWN:Ball identity uncertain: size changed during crossing:球軌跡不足：2 / 4 點
+8141.237090551 7:4:UNKNOWN:Ball identity uncertain: size changed during crossing:未偵測到球；請讓球與籃框清楚入鏡
+8141.636897205 7:4:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤
+8141.770185628 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8142.070040474 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8142.203307166 7:4:BALL_DETECTED::球軌跡不足：2 / 4 點
+8142.369904204 7:4:BALL_DETECTED::球軌跡不足：3 / 4 點
+8142.503173127 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8142.936339743 7:4:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8143.536032704 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8143.702634011 7:4:BALL_DETECTED::球路最高點不足或預估距離過遠
+8143.902545896 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8144.335675934 7:4:BALL_DETECTED::球軌跡中斷超過 0.45 秒
+8144.668833087 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8145.735030202 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8145.868281279 7:4:BALL_DETECTED::球軌跡不足：2 / 4 點
+8146.034877856 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8146.501319586 7:4:ABOVE_HOOP::球位置跳動／多球歧義，無法連續追蹤
+8146.667921509 7:4:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8146.801183163 7:4:INSIDE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8147.934000316 7:4:UNKNOWN:Ball tracking lost before exit:球軌跡不足：1 / 4 點
+8148.100579931 7:4:UNKNOWN:Ball tracking lost before exit:未偵測到球；請讓球與籃框清楚入鏡
+8148.900218969 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8150.06633343 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8150.19962116 7:4:BALL_DETECTED::球位置跳動／多球歧義，無法連續追蹤
+8150.366206237 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8151.399061813 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8151.565642083 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8156.92983354 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8157.096423194 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8158.062636309 7:4:BALL_DETECTED::球軌跡不足：1 / 4 點
+8158.195922039 7:4:BALL_DETECTED::未偵測到球；請讓球與籃框清楚入鏡
+8159.695213077 7:4:ABOVE_HOOP::球軌跡不足：1 / 4 點
+8159.82848923 7:4:ABOVE_HOOP::未偵測到球；請讓球與籃框清楚入鏡
+8160.161668769 7:4:BELOW_HOOP::球軌跡不足：2 / 4 點
+8160.294940846 8:5:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：3 / 4 點
+8160.528174153 8:5:MADE:Above > Entry > Center > Exit (downward):球軌跡中斷超過 0.45 秒
+8160.861345384 8:5:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+8161.594333652 8:5:MADE:Above > Entry > Center > Exit (downward):球軌跡不足：1 / 4 點
+8161.727615191 8:5:MADE:Above > Entry > Center > Exit (downward):未偵測到球；請讓球與籃框清楚入鏡
+GROUP 1791443341288/11/10 shots=8 made=5
+TOTAL shots=8 made=5
+

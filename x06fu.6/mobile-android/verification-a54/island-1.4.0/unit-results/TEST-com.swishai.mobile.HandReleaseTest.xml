@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.HandReleaseTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.01">
+  <properties/>
+  <testcase name="noHeldObservationCannotCount" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <testcase name="loweringBallCannotCount" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <testcase name="raisedHeldThenSeparatedCountsAtBothResolutions" classname="com.swishai.mobile.HandReleaseTest" time="0.008"/>
+  <testcase name="missingPoseAndPauseDiscardHeldEvidence" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <testcase name="armMotionWithoutBallRiseCannotCount" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <testcase name="movingAwayFromRimCannotCount" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <testcase name="slowGapCannotConfirmRelease" classname="com.swishai.mobile.HandReleaseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

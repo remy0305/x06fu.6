@@ -1,0 +1,20 @@
+0.0 0:0:IDLE:
+1.3333333333333333 1:0:IDLE:
+1.6666666666666667 1:0:ABOVE_HOOP:
+2.8333333333333335 1:0:MISS:Ball did not cross entry inside scoring zone
+4.833333333333333 2:0:MISS:Ball did not cross entry inside scoring zone
+5.0 2:0:ABOVE_HOOP:
+6.333333333333333 2:0:MISS:Ball did not cross entry inside scoring zone
+8.5 3:0:MISS:Ball did not cross entry inside scoring zone
+8.833333333333334 3:0:ABOVE_HOOP:
+9.166666666666666 3:0:ENTERING_HOOP:
+9.5 3:0:INSIDE_HOOP:
+9.666666666666666 3:1:MADE:Above > Entry > Center > Exit (downward)
+10.333333333333334 3:1:BALL_DETECTED:
+11.833333333333334 4:1:BALL_DETECTED:
+12.166666666666666 4:1:ABOVE_HOOP:
+12.666666666666666 4:1:INSIDE_HOOP:
+12.833333333333334 4:2:MADE:Above > Entry > Center > Exit (downward)
+GROUP reference-01/1/1 shots=4 made=2
+TOTAL shots=4 made=2
+

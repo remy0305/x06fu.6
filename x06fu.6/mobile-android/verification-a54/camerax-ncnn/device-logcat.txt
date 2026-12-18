@@ -1,0 +1,284 @@
+--------- beginning of main
+10-05 21:29:15.706  5536  5536 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:29:15.708  5536  5536 I SwishAI : Angles=false Pose needed=false
+10-05 21:29:15.742  5536  5536 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:29:15.801  5536  5536 I SwishAI : Camera provider requested; generation=3
+10-05 21:29:15.854  5536  5536 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:29:16.998  5536  5536 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:29:17.157  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:19.240  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.6 camera=29.6 draw=11.6 callback_to_draw_ms=123.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:21.329  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.5 camera=29.6 draw=10.5 callback_to_draw_ms=133.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:23.348  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.4 camera=29.6 draw=10.5 callback_to_draw_ms=127.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:25.379  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.8 camera=29.6 draw=10.2 callback_to_draw_ms=134.6 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:27.407  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.4 camera=29.6 draw=10.2 callback_to_draw_ms=132.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:29.563  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.6 camera=29.6 draw=10.1 callback_to_draw_ms=134.9 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:31.565  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.5 camera=29.6 draw=10.2 callback_to_draw_ms=134.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:33.654  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.5 camera=29.6 draw=10.2 callback_to_draw_ms=133.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:35.748  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.5 camera=29.6 draw=10.1 callback_to_draw_ms=133.9 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:37.841  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.0 camera=29.6 draw=9.7 callback_to_draw_ms=138.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:39.899  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.7 camera=29.6 draw=9.8 callback_to_draw_ms=137.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:41.970  5536  5634 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.8 camera=29.6 draw=9.8 callback_to_draw_ms=137.6 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:29:42.012  5536  5536 I SwishAI-CameraTest: {"mode":"actual_camera_fps","trial":0,"wall_ms":1791206982008,"backend":"NCNN_FP16_CPU","input_size":416,"skeleton":false,"angles":false,"captured":591,"completed":197,"drawn":197,"camera_callback_fps":29.549166879435905,"analysis_fps":9.825771513022003,"overlay_draw_fps":9.826053504263147,"processing_ms":100.61818677664972,"callback_to_completion_ms":125.09237888832489,"callback_to_draw_ms":137.6357966395939,"statistics":"投籃 0　進球 0　命中率 0.0%","shots":0,"made":0,"expected_shots":null,"expected_made":null,"status":"等待投籃　球追蹤 9.8 FPS／96 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡","kept_running":true}
+10-05 21:29:43.292  5536  5536 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:29:43.310  5536  5536 I SwishAI : Activity destroyed
+10-05 21:29:43.540  5514  5514 I AndroidRuntime: VM exiting with result code 0.
+10-05 21:35:31.590  8199  8199 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:35:31.679  8199  8199 I SwishAI : Model loading
+10-05 21:35:31.698  8199  8199 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:35:31.801  8199  8199 I SwishAI : Camera provider requested; generation=1
+10-05 21:35:31.971  8199  8199 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:35:32.045  8199  8199 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:40:11.598  8199  8199 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:40:11.613  8199  8199 I SwishAI : Model loading
+10-05 21:40:11.615  8199  8199 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:40:11.667  8199  8199 I SwishAI : Camera provider requested; generation=1
+10-05 21:40:11.695  8199  8199 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:40:11.822  8199  8199 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:40:12.226  8199  8199 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:40:12.387  9348  9348 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:40:12.394  9348  9348 I AndroidRuntime: Using default boot image
+10-05 21:40:12.394  9348  9348 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:40:12.396  9348  9348 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:40:12.591  9348  9348 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+10-05 21:40:13.934  9348  9348 D AndroidRuntime: Shutting down VM
+10-05 21:41:43.966 10001 10001 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:41:43.980 10001 10001 I AndroidRuntime: Using default boot image
+10-05 21:41:43.980 10001 10001 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:41:43.982 10001 10001 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:41:43.998  9999  9999 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:41:44.142  9999  9999 I SwishAI : Model loading
+10-05 21:41:44.161  9999  9999 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:41:44.311  9999  9999 I SwishAI : Camera provider requested; generation=1
+10-05 21:41:44.439 10001 10001 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+10-05 21:41:44.788  9999  9999 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:41:44.793  9999  9999 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:41:46.860 10001 10001 D AndroidRuntime: Shutting down VM
+10-05 21:42:14.463 10390 10390 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:42:14.473 10390 10390 I AndroidRuntime: Using default boot image
+10-05 21:42:14.473 10390 10390 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:42:14.474 10390 10390 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:42:14.670 10390 10390 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+10-05 21:42:20.100 10412 10412 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:42:20.186 10412 10412 I SwishAI : Model loading
+10-05 21:42:20.205 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:42:20.334 10412 10412 I SwishAI : Camera provider requested; generation=1
+10-05 21:42:20.357 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:42:20.650 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:21.372 10412 10412 I SwishAI : Initialize/resume continuous analysis token=3
+10-05 21:42:21.488 10412 10412 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:42:21.515 10412 10412 I SwishAI : Camera provider requested; generation=3
+10-05 21:42:21.544 10412 10412 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:42:22.418 10412 10412 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:42:22.564 10412 10540 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:22.699 10412 10412 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:42:22.736 10412 10412 I SwishAI : Camera provider requested; generation=5
+10-05 21:42:22.782 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:23.801 10412 10412 I SwishAI : Initialize/resume continuous analysis token=7
+10-05 21:42:25.069 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:42:25.078 10412 10412 I SwishAI : Activity destroyed
+10-05 21:42:25.336 10412 10412 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:42:25.386 10412 10412 I SwishAI : Model loading
+10-05 21:42:25.390 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:42:25.558 10412 10412 I SwishAI : Camera provider requested; generation=1
+10-05 21:42:25.600 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:25.997 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:42:26.492 10412 10412 I SwishAI : Initialize/resume continuous analysis token=3
+10-05 21:42:26.494 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.498 10412 10412 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:42:26.499 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.501 10412 10412 I SwishAI : Initialize/resume continuous analysis token=7
+10-05 21:42:26.502 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.504 10412 10412 I SwishAI : Initialize/resume continuous analysis token=9
+10-05 21:42:26.506 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.508 10412 10412 I SwishAI : Initialize/resume continuous analysis token=11
+10-05 21:42:26.511 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.514 10412 10412 I SwishAI : Initialize/resume continuous analysis token=13
+10-05 21:42:26.516 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.518 10412 10412 I SwishAI : Initialize/resume continuous analysis token=15
+10-05 21:42:26.520 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.522 10412 10412 I SwishAI : Initialize/resume continuous analysis token=17
+10-05 21:42:26.523 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.525 10412 10412 I SwishAI : Initialize/resume continuous analysis token=19
+10-05 21:42:26.527 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.529 10412 10412 I SwishAI : Initialize/resume continuous analysis token=21
+10-05 21:42:26.531 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:26.533 10412 10412 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:42:26.534 10412 10412 I SwishAI : Angles=false Pose needed=false
+10-05 21:42:26.535 10412 10412 I SwishAI : Skeleton=true Pose needed=true
+10-05 21:42:26.536 10412 10412 I SwishAI : Angles=true Pose needed=true
+10-05 21:42:26.537 10412 10412 I SwishAI : Reset statistics generation=23
+10-05 21:42:26.538 10412 10412 I SwishAI : Initialize/resume continuous analysis token=24
+10-05 21:42:26.877 10412 11044 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=25.7 draw=0.0 callback_to_draw_ms=0.0 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:27.648 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:42:27.748 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:42:27.796 10412 10412 I SwishAI : Camera provider requested; generation=3
+10-05 21:42:27.829 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:28.700 10412 10412 I SwishAI : Initialize/resume continuous analysis token=26
+10-05 21:42:28.856 10412 11044 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:28.914 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:42:29.519 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:42:29.528 10412 10412 I SwishAI : Activity destroyed
+10-05 21:42:29.668 10412 10412 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:42:29.697 10412 10412 I SwishAI : Model loading
+10-05 21:42:29.703 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:42:29.780 10412 10412 I SwishAI : Camera provider requested; generation=1
+10-05 21:42:29.801 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:29.961 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:42:30.833 10412 10412 I SwishAI : Initialize/resume continuous analysis token=3
+10-05 21:42:30.931 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:33.114 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.6 camera=29.6 draw=9.1 callback_to_draw_ms=149.5 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:35.246 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.7 camera=29.6 draw=9.6 callback_to_draw_ms=145.5 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:37.279 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.9 camera=29.6 draw=9.6 callback_to_draw_ms=144.3 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:38.898 10412 10412 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:42:38.900 10412 10412 I SwishAI : Angles=false Pose needed=false
+10-05 21:42:39.314 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.8 camera=29.6 draw=9.6 callback_to_draw_ms=143.4 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:41.407 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.6 camera=29.6 draw=9.6 callback_to_draw_ms=143.3 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:43.455 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.2 camera=29.6 draw=9.6 callback_to_draw_ms=144.2 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:45.549 10412 11440 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.5 camera=29.6 draw=9.6 callback_to_draw_ms=143.6 image=480x640 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:47.716 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:42:47.753 10412 10412 I SwishAI : Activity destroyed
+10-05 21:42:47.943 10412 10412 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:42:47.997 10412 10412 I SwishAI : Model loading
+10-05 21:42:48.002 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:42:48.101 10412 10412 I SwishAI : Camera provider requested; generation=1
+10-05 21:42:48.123 10412 10412 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:42:48.573 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:42:49.245 10412 10412 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:42:49.248 10412 10412 I SwishAI : Angles=false Pose needed=false
+10-05 21:42:49.260 10412 10412 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:42:49.300 10412 10412 I SwishAI : Camera provider requested; generation=3
+10-05 21:42:49.335 10412 10412 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:42:50.580 10412 10412 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:42:50.672 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:52.777 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.9 camera=29.6 draw=9.9 callback_to_draw_ms=135.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:54.827 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.8 camera=29.6 draw=9.4 callback_to_draw_ms=141.6 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:56.997 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.3 camera=29.6 draw=8.1 callback_to_draw_ms=156.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:42:59.001 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.6 camera=29.6 draw=8.3 callback_to_draw_ms=156.4 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:01.116 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.5 camera=29.6 draw=8.4 callback_to_draw_ms=155.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:03.153 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.8 camera=29.6 draw=8.2 callback_to_draw_ms=156.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:05.270 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.2 camera=29.6 draw=8.2 callback_to_draw_ms=157.2 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:07.296 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.0 camera=29.6 draw=8.1 callback_to_draw_ms=157.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:09.341 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.3 camera=29.6 draw=8.0 callback_to_draw_ms=159.5 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:11.436 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.1 camera=29.6 draw=8.0 callback_to_draw_ms=159.9 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:13.583 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.9 camera=29.6 draw=8.0 callback_to_draw_ms=159.5 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:15.598 10412 10412 I SwishAI-CameraTest: {"mode":"actual_camera_fps","trial":0,"wall_ms":1791207795594,"backend":"NCNN_FP16_CPU","input_size":416,"skeleton":false,"angles":false,"captured":592,"completed":160,"drawn":160,"camera_callback_fps":29.599272279073404,"analysis_fps":7.9839769247737635,"overlay_draw_fps":7.984118863285764,"processing_ms":123.92614653125004,"callback_to_completion_ms":147.65138786249997,"callback_to_draw_ms":160.14818811249998,"statistics":"投籃 0　進球 0　命中率 0.0%","shots":0,"made":0,"expected_shots":null,"expected_made":null,"status":"等待投籃　球追蹤 7.7 FPS／125 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡","kept_running":true}
+10-05 21:43:15.678 10412 11738 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.9 camera=29.6 draw=8.0 callback_to_draw_ms=160.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:16.220 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:43:16.240 10412 10412 I SwishAI : Activity destroyed
+10-05 21:43:16.462 10412 10412 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:43:16.506 10412 10412 I SwishAI : Model loading
+10-05 21:43:16.510 10412 10412 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:43:16.568 10412 10412 I SwishAI : Camera provider requested; generation=1
+10-05 21:43:16.587 10412 10412 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:43:16.912 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:43:17.668 10412 10412 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:43:17.670 10412 10412 I SwishAI : Angles=false Pose needed=false
+10-05 21:43:18.879 10412 10412 I SwishAI : Initialize/resume continuous analysis token=3
+10-05 21:43:18.883 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:43:18.886 10412 10412 I SwishAI : Inference backend requested=CPU4
+10-05 21:43:18.893 10412 10412 I SwishAI : Model loading
+10-05 21:43:19.594 10412 10412 I SwishAI : Models ready backend=CPU4 input=320
+10-05 21:43:19.716 10412 10412 I SwishAI : Initialize/resume continuous analysis token=6
+10-05 21:43:19.932 10412 12130 I SwishAI : Tracking backend=CPU4 input=512 fps=0.0 camera=29.6 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:22.009 10412 12130 I SwishAI : Tracking backend=CPU4 input=512 fps=4.7 camera=29.6 draw=4.8 callback_to_draw_ms=241.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:22.229 10412 10412 I SwishAI : Stop inference; preview remains bound
+10-05 21:43:22.234 10412 10412 I SwishAI : Inference backend requested=NCNN_FP16_CPU
+10-05 21:43:22.237 10412 10412 I SwishAI : Model loading
+10-05 21:43:22.410 10412 10412 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:43:22.461 10412 10412 I SwishAI : Initialize/resume continuous analysis token=9
+10-05 21:43:24.040 10412 12130 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=7.9 camera=29.6 draw=8.0 callback_to_draw_ms=167.2 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:43:25.667 10412 10412 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:43:25.671 10412 10412 I SwishAI : Activity destroyed
+10-05 21:43:25.717 10390 10390 I AndroidRuntime: VM exiting with result code 0.
+10-05 21:44:44.587 12484 12484 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:44:44.670 12484 12484 I SwishAI : Model loading
+10-05 21:44:44.684 12484 12484 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:44:44.781 12484 12484 I SwishAI : Camera provider requested; generation=1
+10-05 21:44:44.997 12484 12484 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:44:45.067 12484 12484 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:45:17.078 12802 12802 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:45:17.177 12802 12802 I SwishAI : Model loading
+10-05 21:45:17.195 12802 12802 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:45:17.296 12802 12802 I SwishAI : Camera provider requested; generation=1
+10-05 21:45:17.395 12802 12802 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:45:17.551 12802 12802 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:45:17.627 12845 12845 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:45:17.637 12845 12845 I AndroidRuntime: Using default boot image
+10-05 21:45:17.637 12845 12845 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:45:17.643 12845 12845 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:45:17.895 12845 12845 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+10-05 21:45:19.540 12845 12845 D AndroidRuntime: Shutting down VM
+10-05 21:45:50.878 12802 12802 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:45:50.916 12802 12802 I SwishAI : Camera provider requested; generation=3
+10-05 21:45:50.954 12802 12802 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:45:51.681 12802 12802 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:45:51.706 12802 12802 I SwishAI : Camera provider requested; generation=5
+10-05 21:45:51.734 12802 12802 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:46:28.334 13544 13544 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:46:28.346 13544 13544 I AndroidRuntime: Using default boot image
+10-05 21:46:28.346 13544 13544 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:46:28.348 13544 13544 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:46:28.569 13544 13544 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+10-05 21:46:29.506 13558 13558 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:46:29.601 13558 13558 I SwishAI : Model loading
+10-05 21:46:29.623 13558 13558 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:46:29.789 13558 13558 I SwishAI : Camera provider requested; generation=1
+10-05 21:46:30.116 13558 13558 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:46:30.119 13558 13558 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:46:30.845 13558 13558 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:46:30.848 13558 13558 I SwishAI : Angles=false Pose needed=false
+10-05 21:46:30.862 13558 13558 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:46:30.913 13558 13558 I SwishAI : Camera provider requested; generation=3
+10-05 21:46:30.936 13558 13558 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:46:32.147 13558 13558 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:46:32.287 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=30.0 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:34.344 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=12.3 camera=30.0 draw=12.1 callback_to_draw_ms=117.7 image=640x480 ball=2 hoop=0 points=9 shots=0 made=0 reason=未偵測到可靠籃框
+10-05 21:46:36.429 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.5 camera=30.0 draw=11.4 callback_to_draw_ms=122.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:38.504 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.6 camera=30.0 draw=11.8 callback_to_draw_ms=125.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:40.602 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.0 camera=30.0 draw=11.3 callback_to_draw_ms=126.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:42.594 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.6 camera=31.3 draw=11.4 callback_to_draw_ms=126.6 image=640x480 ball=0 hoop=0 points=8 shots=0 made=0 reason=未偵測到可靠籃框
+10-05 21:46:44.722 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.3 camera=29.9 draw=11.4 callback_to_draw_ms=126.6 image=640x480 ball=0 hoop=0 points=10 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:46.751 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.3 camera=30.0 draw=11.2 callback_to_draw_ms=128.8 image=640x480 ball=0 hoop=0 points=10 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:48.803 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=11.2 camera=30.0 draw=11.2 callback_to_draw_ms=128.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:50.889 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.5 camera=30.0 draw=11.1 callback_to_draw_ms=128.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:53.001 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.3 camera=30.0 draw=10.8 callback_to_draw_ms=129.9 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:55.008 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=10.0 camera=30.0 draw=10.7 callback_to_draw_ms=130.6 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:57.094 13558 13611 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.6 camera=30.0 draw=10.6 callback_to_draw_ms=131.8 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:46:57.166 13558 13558 I SwishAI-CameraTest: {"mode":"actual_camera_fps","trial":0,"wall_ms":1791208017162,"backend":"NCNN_FP16_CPU","input_size":416,"skeleton":false,"angles":false,"captured":601,"completed":211,"drawn":211,"camera_callback_fps":30.01388652343586,"analysis_fps":10.57671501666683,"overlay_draw_fps":10.5808358026615,"processing_ms":93.46018095734605,"callback_to_completion_ms":119.14909747393364,"callback_to_draw_ms":131.8243690189573,"statistics":"投籃 0　進球 0　命中率 0.0%","shots":0,"made":0,"expected_shots":null,"expected_made":null,"status":"等待投籃　球追蹤 9.6 FPS／108 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡","kept_running":true}
+10-05 21:46:57.894 13558 13558 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:46:57.905 13558 13558 I SwishAI : Activity destroyed
+10-05 21:46:57.937 13544 13544 I AndroidRuntime: VM exiting with result code 0.
+10-05 21:47:06.415 14174 14174 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+10-05 21:47:06.439 14174 14174 I AndroidRuntime: Using default boot image
+10-05 21:47:06.439 14174 14174 I AndroidRuntime: Leaving lock profiling enabled
+10-05 21:47:06.446 14174 14174 D AndroidRuntime: addProductProperty not brand or 7
+10-05 21:47:06.725 14174 14174 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+10-05 21:47:07.600 14233 14233 I SwishAI : Activity create; device=samsung SM-A5460 Android=36
+10-05 21:47:07.704 14233 14233 I SwishAI : Model loading
+10-05 21:47:07.729 14233 14233 I SwishAI : Foreground; restoring preview without resetting statistics
+10-05 21:47:07.881 14233 14233 I SwishAI : Camera provider requested; generation=1
+10-05 21:47:08.066 14233 14233 I SwishAI : Models ready backend=NCNN_FP16_CPU input=416
+10-05 21:47:08.224 14233 14233 I SwishAI : Preview and analyzer bound; rotation=0 viewport=1080x1328
+10-05 21:47:08.996 14233 14233 I SwishAI : Skeleton=false Pose needed=true
+10-05 21:47:08.998 14233 14233 I SwishAI : Angles=false Pose needed=false
+10-05 21:47:09.027 14233 14233 I SwishAI : Configuration changed; rebind to current crop and rotation
+10-05 21:47:09.060 14233 14233 I SwishAI : Camera provider requested; generation=3
+10-05 21:47:09.095 14233 14233 I SwishAI : Preview and analyzer bound; rotation=1 viewport=1337x996
+10-05 21:47:10.299 14233 14233 I SwishAI : Initialize/resume continuous analysis token=5
+10-05 21:47:10.465 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=0.0 camera=30.0 draw=0.0 callback_to_draw_ms=0.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:12.642 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.7 camera=30.0 draw=9.8 callback_to_draw_ms=143.6 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:14.688 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.3 camera=30.0 draw=9.5 callback_to_draw_ms=145.0 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:16.720 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.4 camera=30.0 draw=9.4 callback_to_draw_ms=146.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:18.745 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.3 camera=30.0 draw=8.8 callback_to_draw_ms=150.7 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:20.813 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=9.2 camera=30.0 draw=8.9 callback_to_draw_ms=149.5 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:22.937 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.4 camera=30.0 draw=8.8 callback_to_draw_ms=151.2 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:24.982 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.7 camera=30.0 draw=8.7 callback_to_draw_ms=153.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:27.098 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.5 camera=30.0 draw=8.7 callback_to_draw_ms=153.3 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:29.201 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.1 camera=30.0 draw=8.6 callback_to_draw_ms=155.1 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:31.261 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.7 camera=30.0 draw=8.6 callback_to_draw_ms=154.8 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:33.336 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=8.7 camera=30.0 draw=8.6 callback_to_draw_ms=154.9 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:35.308 14233 14233 I SwishAI-CameraTest: {"mode":"actual_camera_fps","trial":0,"wall_ms":1791208055306,"backend":"NCNN_FP16_CPU","input_size":416,"skeleton":false,"angles":false,"captured":600,"completed":169,"drawn":169,"camera_callback_fps":30.013864504828597,"analysis_fps":8.429303409525124,"overlay_draw_fps":8.43637232169294,"processing_ms":117.2520566331361,"callback_to_completion_ms":143.6317884674556,"callback_to_draw_ms":157.22495072781064,"statistics":"投籃 0　進球 0　命中率 0.0%","shots":0,"made":0,"expected_shots":null,"expected_made":null,"status":"等待投籃　球追蹤 6.8 FPS／157 ms\nNCNN FP16 CPU · 416　未偵測到球；請讓球與籃框清楚入鏡","kept_running":true}
+10-05 21:47:35.507 14233 14294 I SwishAI : Tracking backend=NCNN_FP16_CPU input=416 fps=6.2 camera=28.1 draw=8.4 callback_to_draw_ms=157.2 image=640x480 ball=0 hoop=0 points=0 shots=0 made=0 reason=未偵測到球；請讓球與籃框清楚入鏡
+10-05 21:47:36.321 14233 14233 I SwishAI : Background; inference suspended, continuous analysis request retained
+10-05 21:47:36.329 14233 14233 I SwishAI : Activity destroyed
+10-05 21:47:36.359 14174 14174 I AndroidRuntime: VM exiting with result code 0.

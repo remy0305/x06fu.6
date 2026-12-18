@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swishai.mobile.HoopFocusTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-19T10:12:34" hostname="DESKTOP-UBE3S3C" time="0.003">
+  <properties/>
+  <testcase name="ascendingCropCoversPredictedHeadroomAndStaysBounded" classname="com.swishai.mobile.HoopFocusTest" time="0.002"/>
+  <testcase name="earlyNearVerticalFlightLeavesRoomAboveOldCropBoundary" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="staleOrDistantBallDoesNotLockFocus" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="missingHoopSearchAlternatesOverlappingRegions" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="liveReacquisitionKeepsPeriodicFullScan" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="approachingBallAndHoopStayInsideCrop" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="portraitEdgeCropNeverLeavesImage" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="restoreUsesOffsetWithoutChangingScaleOrConfidence" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <testcase name="periodicFullScanIsMandatory" classname="com.swishai.mobile.HoopFocusTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

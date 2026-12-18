@@ -1,0 +1,15 @@
+--- 1.3.11/BallArc.java
++++ 1.3.12/BallArc.java
+@@ -29,7 +29,11 @@
+             &&c.y()-endVelocity*endVelocity/(4*acceleration)<hoop.y1();
+         if((Math.min(b.y(),c.y())>=hoop.y1()&&!approachingAbove)||a.y()<hoop.y1()-hoop.height())return null;
+         double start=Math.abs(a.x()-hoop.x()),end=Math.abs(c.x()-hoop.x());
+-        if(start>4*hoop.width()||end>2*hoop.width()||end>=start-.15*hoop.width())return null;
++        // Looking along the shot direction projects x almost vertically. Keep all time/height/
++        // curvature gates and accept a narrow aligned flight without requiring horizontal gain.
++        boolean aligned=start<=.6*hoop.width()&&end<=.6*hoop.width()
++            &&Math.abs(c.x()-a.x())<=.35*hoop.width()&&Math.min(b.y(),c.y())<hoop.y1();
++        if(start>4*hoop.width()||end>2*hoop.width()||(!aligned&&end>=start-.15*hoop.width()))return null;
+         if(Math.abs(c.x()-b.x())>2*hoop.width()||Math.abs(b.x()-a.x())>2*hoop.width())return null;
+         return a;
+     }
