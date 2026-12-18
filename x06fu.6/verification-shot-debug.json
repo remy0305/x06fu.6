@@ -1,0 +1,104 @@
+{
+  "made": {
+    "state": "MADE",
+    "conditions": {
+      "Ball detected": true,
+      "Basket detected": true,
+      "Ball moving downward": true,
+      "Ball above hoop": false,
+      "Ball inside hoop X range": true,
+      "Ball crossed entry line": true,
+      "Ball crossed center line": true,
+      "Ball crossed exit line": true
+    },
+    "values": {
+      "Hoop X1": 100.0,
+      "Hoop Y1": 100.0,
+      "Hoop X2": 200.0,
+      "Hoop Y2": 200.0,
+      "Ball X": 150.0,
+      "Ball Y": 220.0,
+      "Previous Ball X": 150.0,
+      "Previous Ball Y": 160.0,
+      "Velocity X": 0.0,
+      "Velocity Y": 1799.9999999999995,
+      "Relative X": 0.0,
+      "Relative Y": 0.7
+    },
+    "transitions": [
+      [
+        0.0,
+        "BALL_DETECTED"
+      ],
+      [
+        0.0,
+        "ABOVE_HOOP"
+      ],
+      [
+        0.033,
+        "ENTERING_HOOP"
+      ],
+      [
+        0.067,
+        "INSIDE_HOOP"
+      ],
+      [
+        0.1,
+        "BELOW_HOOP"
+      ],
+      [
+        0.1,
+        "MADE"
+      ]
+    ],
+    "result": "MADE",
+    "reason": "Above > Entry > Center > Exit (downward)"
+  },
+  "miss": {
+    "state": "MISS",
+    "conditions": {
+      "Ball detected": true,
+      "Basket detected": true,
+      "Ball moving downward": true,
+      "Ball above hoop": false,
+      "Ball inside hoop X range": false,
+      "Ball crossed entry line": true,
+      "Ball crossed center line": false,
+      "Ball crossed exit line": false
+    },
+    "values": {
+      "Hoop X1": 100.0,
+      "Hoop Y1": 100.0,
+      "Hoop X2": 200.0,
+      "Hoop Y2": 200.0,
+      "Ball X": 220.0,
+      "Ball Y": 160.0,
+      "Previous Ball X": 150.0,
+      "Previous Ball Y": 110.0,
+      "Velocity X": 2100.0,
+      "Velocity Y": 1500.0,
+      "Relative X": 0.7,
+      "Relative Y": 0.1
+    },
+    "transitions": [
+      [
+        0.0,
+        "BALL_DETECTED"
+      ],
+      [
+        0.0,
+        "ABOVE_HOOP"
+      ],
+      [
+        0.033,
+        "ENTERING_HOOP"
+      ],
+      [
+        0.067,
+        "MISS"
+      ]
+    ],
+    "result": "MISS",
+    "reason": "MISS: Ball left scoring zone before crossing exit line"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "frames": 240,
+  "fps": 30.0,
+  "maxima": {
+    "0": {
+      "confidence": 0.7933074235916138,
+      "frame": 29,
+      "seconds": 0.9666666666666667
+    },
+    "1": {
+      "confidence": 0,
+      "frame": null
+    },
+    "2": {
+      "confidence": 0.8874663710594177,
+      "frame": 66,
+      "seconds": 2.2
+    },
+    "3": {
+      "confidence": 0.5620284676551819,
+      "frame": 168,
+      "seconds": 5.6
+    },
+    "4": {
+      "confidence": 0.8524684309959412,
+      "frame": 30,
+      "seconds": 1.0
+    }
+  },
+  "elapsed": 38.04737209999985,
+  "raw_counts": {
+    "(0.77, 0.25)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.9,
+          "confidence": 0.8482524156570435
+        }
+      ]
+    },
+    "(0.6, 0.25)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.867,
+          "confidence": 0.7001189589500427
+        }
+      ]
+    },
+    "(0.5, 0.25)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.867,
+          "confidence": 0.7001189589500427
+        }
+      ]
+    },
+    "(0.4, 0.25)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.867,
+          "confidence": 0.7001189589500427
+        }
+      ]
+    },
+    "(0.5, 0.15)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.867,
+          "confidence": 0.7001189589500427
+        }
+      ]
+    },
+    "(0.5, 0.1)": {
+      "shots": 1,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.867,
+          "confidence": 0.7001189589500427
+        }
+      ]
+    }
+  }
+}

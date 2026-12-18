@@ -1,0 +1,21 @@
+<resources>
+    <item name="court_calibration" type="id" />
+    <item name="court_map" type="id" />
+    <item name="court_readout" type="id" />
+    <item name="advanced_settings" type="id" />
+    <item name="select_player" type="id" />
+    <item name="training_history" type="id" />
+    <item name="save_training" type="id" />
+    <item name="today_summary" type="id" />
+    <item name="inference_backend" type="id" />
+    <item name="camera_overlay" type="id" />
+    <item name="camera_preview" type="id" />
+    <item name="start_analysis" type="id" />
+    <item name="reset_statistics" type="id" />
+    <item name="analysis_status" type="id" />
+    <item name="statistics" type="id" />
+    <item name="show_skeleton" type="id" />
+    <item name="show_angles" type="id" />
+    <item name="angle_readout" type="id" />
+    <item name="retry_analysis" type="id" />
+</resources>

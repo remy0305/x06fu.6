@@ -1,0 +1,20 @@
+﻿[
+    {
+        "Original":  "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\.venv",
+        "Backup":  "C:\\Users\\<user>\\Desktop\\SwishAI-recovery-20261004\\SwishAI-master\\BE\\.venv",
+        "Reason":  "Obsolete Python 3.14 environment replaced by BE/.venv311; no active launch references.",
+        "Files":  4208,
+        "Bytes":  164399913,
+        "Deleted":  true,
+        "ProtectedPaths":  null
+    },
+    {
+        "Original":  "C:\\Users\\<user>\\Desktop\\x06fu.6\\basketball-shot-analysis-main\\.venv-backup-20261003",
+        "Backup":  "C:\\Users\\<user>\\Desktop\\SwishAI-recovery-20261004\\basketball-shot-analysis-main\\.venv-backup-20261003",
+        "Reason":  "Obsolete environment backup replaced by the current .venv; no active launch references.",
+        "Files":  46964,
+        "Bytes":  2857795712,
+        "Deleted":  true,
+        "ProtectedPaths":  null
+    }
+]

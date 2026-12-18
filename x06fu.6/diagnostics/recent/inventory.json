@@ -1,0 +1,34 @@
+[
+  {
+    "file": "f04481b3-1f7d-4f94-9a44-58ff27153af9.mp4",
+    "frames": 2040,
+    "fps": 30.0,
+    "status": {
+      "status": "completed",
+      "progress": 2040,
+      "total": 2040,
+      "percentage": 100,
+      "stats": {
+        "shots": 7,
+        "baskets": 1,
+        "accuracy": 14.285714285714285
+      }
+    }
+  },
+  {
+    "file": "4c6a4e5d-894f-4d8f-a9db-afdcca7caef1.mp4",
+    "frames": 4565,
+    "fps": 30.0,
+    "status": {
+      "status": "completed",
+      "progress": 4565,
+      "total": 4565,
+      "percentage": 100,
+      "stats": {
+        "shots": 20,
+        "baskets": 5,
+        "accuracy": 25.0
+      }
+    }
+  }
+]

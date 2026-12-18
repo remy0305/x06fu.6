@@ -1,0 +1,44 @@
+{
+  "name": "swishai-island-expo",
+  "version": "0.1.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~58.0.16",
+    "expo-build-properties": "~58.0.11",
+    "expo-constants": "~58.0.12",
+    "expo-dev-client": "~58.0.14",
+    "expo-file-system": "~58.0.10",
+    "expo-linking": "~58.0.13",
+    "expo-router": "~58.0.24",
+    "expo-sqlite": "~58.0.13",
+    "expo-status-bar": "~58.0.3",
+    "expo-system-ui": "~58.0.6",
+    "expo-video": "~58.0.12",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-screens": "~4.30.0",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start --dev-client",
+    "iphone": "expo start --go --lan",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-transform-types --test tests/*.test.mjs",
+    "export:check": "expo export --platform android --platform ios --output-dir export-check",
+    "sync:android": "node scripts/sync-android-engine.mjs",
+    "lint": "expo lint"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

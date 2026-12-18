@@ -1,0 +1,285 @@
+{
+  "frames": 1260,
+  "fps": 30.0,
+  "maxima": {
+    "0": {
+      "confidence": 0.7498714923858643,
+      "frame": 10,
+      "seconds": 0.3333333333333333
+    },
+    "1": {
+      "confidence": 0.21976277232170105,
+      "frame": 548,
+      "seconds": 18.266666666666666
+    },
+    "2": {
+      "confidence": 0.8803101778030396,
+      "frame": 852,
+      "seconds": 28.4
+    },
+    "3": {
+      "confidence": 0.7949280738830566,
+      "frame": 1166,
+      "seconds": 38.86666666666667
+    },
+    "4": {
+      "confidence": 0.86931973695755,
+      "frame": 810,
+      "seconds": 27.0
+    }
+  },
+  "elapsed": 86.83138569999937,
+  "raw_counts": {
+    "(0.77, 0.25)": {
+      "shots": 6,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.267,
+          "confidence": 0.7978658080101013
+        },
+        {
+          "type": "shot",
+          "seconds": 9.8,
+          "confidence": 0.8292257189750671
+        },
+        {
+          "type": "shot",
+          "seconds": 12.933,
+          "confidence": 0.8010899424552917
+        },
+        {
+          "type": "shot",
+          "seconds": 22.4,
+          "confidence": 0.804801881313324
+        },
+        {
+          "type": "shot",
+          "seconds": 26.967,
+          "confidence": 0.7849090695381165
+        },
+        {
+          "type": "shot",
+          "seconds": 39.867,
+          "confidence": 0.816886842250824
+        }
+      ]
+    },
+    "(0.6, 0.25)": {
+      "shots": 7,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.267,
+          "confidence": 0.7978658080101013
+        },
+        {
+          "type": "shot",
+          "seconds": 9.733,
+          "confidence": 0.6954416632652283
+        },
+        {
+          "type": "shot",
+          "seconds": 12.867,
+          "confidence": 0.603935718536377
+        },
+        {
+          "type": "shot",
+          "seconds": 22.367,
+          "confidence": 0.7514216303825378
+        },
+        {
+          "type": "shot",
+          "seconds": 26.833,
+          "confidence": 0.6760309934616089
+        },
+        {
+          "type": "shot",
+          "seconds": 34.167,
+          "confidence": 0.7535102367401123
+        },
+        {
+          "type": "shot",
+          "seconds": 39.833,
+          "confidence": 0.7607232332229614
+        }
+      ]
+    },
+    "(0.5, 0.25)": {
+      "shots": 7,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.267,
+          "confidence": 0.7978658080101013
+        },
+        {
+          "type": "shot",
+          "seconds": 9.733,
+          "confidence": 0.6954416632652283
+        },
+        {
+          "type": "shot",
+          "seconds": 12.8,
+          "confidence": 0.50006103515625
+        },
+        {
+          "type": "shot",
+          "seconds": 22.333,
+          "confidence": 0.565706729888916
+        },
+        {
+          "type": "shot",
+          "seconds": 26.733,
+          "confidence": 0.5233066082000732
+        },
+        {
+          "type": "shot",
+          "seconds": 34.167,
+          "confidence": 0.7535102367401123
+        },
+        {
+          "type": "shot",
+          "seconds": 39.767,
+          "confidence": 0.5038933157920837
+        }
+      ]
+    },
+    "(0.4, 0.25)": {
+      "shots": 7,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.1,
+          "confidence": 0.40354734659194946
+        },
+        {
+          "type": "shot",
+          "seconds": 9.733,
+          "confidence": 0.6954416632652283
+        },
+        {
+          "type": "shot",
+          "seconds": 12.8,
+          "confidence": 0.50006103515625
+        },
+        {
+          "type": "shot",
+          "seconds": 22.333,
+          "confidence": 0.565706729888916
+        },
+        {
+          "type": "shot",
+          "seconds": 26.7,
+          "confidence": 0.4991546869277954
+        },
+        {
+          "type": "shot",
+          "seconds": 34.167,
+          "confidence": 0.7535102367401123
+        },
+        {
+          "type": "shot",
+          "seconds": 39.767,
+          "confidence": 0.5038933157920837
+        }
+      ]
+    },
+    "(0.5, 0.15)": {
+      "shots": 7,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.267,
+          "confidence": 0.7978658080101013
+        },
+        {
+          "type": "basket",
+          "seconds": 1.733,
+          "confidence": 0.17087337374687195
+        },
+        {
+          "type": "shot",
+          "seconds": 9.733,
+          "confidence": 0.6954416632652283
+        },
+        {
+          "type": "shot",
+          "seconds": 12.8,
+          "confidence": 0.50006103515625
+        },
+        {
+          "type": "shot",
+          "seconds": 22.333,
+          "confidence": 0.565706729888916
+        },
+        {
+          "type": "shot",
+          "seconds": 26.733,
+          "confidence": 0.5233066082000732
+        },
+        {
+          "type": "shot",
+          "seconds": 34.167,
+          "confidence": 0.7535102367401123
+        },
+        {
+          "type": "shot",
+          "seconds": 39.767,
+          "confidence": 0.5038933157920837
+        }
+      ]
+    },
+    "(0.5, 0.1)": {
+      "shots": 7,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 0.267,
+          "confidence": 0.7978658080101013
+        },
+        {
+          "type": "basket",
+          "seconds": 1.733,
+          "confidence": 0.17087337374687195
+        },
+        {
+          "type": "shot",
+          "seconds": 9.733,
+          "confidence": 0.6954416632652283
+        },
+        {
+          "type": "shot",
+          "seconds": 12.8,
+          "confidence": 0.50006103515625
+        },
+        {
+          "type": "shot",
+          "seconds": 22.333,
+          "confidence": 0.565706729888916
+        },
+        {
+          "type": "shot",
+          "seconds": 26.733,
+          "confidence": 0.5233066082000732
+        },
+        {
+          "type": "shot",
+          "seconds": 34.167,
+          "confidence": 0.7535102367401123
+        },
+        {
+          "type": "shot",
+          "seconds": 39.767,
+          "confidence": 0.5038933157920837
+        }
+      ]
+    }
+  }
+}

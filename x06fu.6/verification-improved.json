@@ -1,0 +1,72 @@
+{
+  "source": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\diagnostics\\890289c7-bf2f-43b6-9885-4643b38adb0a\\input.mp4",
+  "modes": {
+    "stats_only": {
+      "status": "completed",
+      "progress": 866,
+      "total": 866,
+      "percentage": 100,
+      "stats": {
+        "shots": 5,
+        "baskets": 1,
+        "accuracy": 20.0
+      },
+      "elapsed_seconds": 94.12,
+      "analysis_fps": 9.2,
+      "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\154edce4-1df2-4f8f-8dac-4ce465897505_processed.mp4",
+      "output_frames": 1016,
+      "output_fps": 30.0
+    },
+    "stats_effects": {
+      "status": "completed",
+      "progress": 866,
+      "total": 866,
+      "percentage": 100,
+      "stats": {
+        "shots": 5,
+        "baskets": 1,
+        "accuracy": 20.0
+      },
+      "elapsed_seconds": 90.06,
+      "analysis_fps": 9.62,
+      "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\38388c84-c7e2-44a7-8a8a-c85acb401d38_processed.mp4",
+      "output_frames": 1016,
+      "output_fps": 30.0
+    },
+    "full_tracking": {
+      "status": "completed",
+      "progress": 866,
+      "total": 866,
+      "percentage": 100,
+      "stats": {
+        "shots": 5,
+        "baskets": 1,
+        "accuracy": 20.0
+      },
+      "elapsed_seconds": 97.7,
+      "analysis_fps": 8.86,
+      "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\d626d7b3-02aa-4ab4-a223-eea70b50f1f5_processed.mp4",
+      "output_frames": 1016,
+      "output_fps": 30.0
+    }
+  },
+  "health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true
+  },
+  "model": {
+    "names": {
+      "0": "Ball",
+      "1": "Ball in Basket",
+      "2": "Player",
+      "3": "Basket",
+      "4": "Player Shooting"
+    },
+    "parameters": 2590815,
+    "bytes": 5484570,
+    "yaml": "yolo11n.yaml"
+  },
+  "invalid_video_rejected": true
+}

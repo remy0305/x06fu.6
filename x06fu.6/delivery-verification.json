@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-04",
+  "apk": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\mobile-android\\dist\\SwishAI-Android-debug.apk",
+  "apk_bytes": 75793112,
+  "apk_sha256": "440a4c63ca8e3b3e557d01422f0f5b82b9b680a67025bdf60827fdc77cb13b87",
+  "model_embedded_equals_verified_export": true,
+  "android_jvm_tests": {
+    "name": "com.swishai.mobile.AnalysisEngineTest",
+    "tests": "21",
+    "skipped": "0",
+    "failures": "0",
+    "errors": "0",
+    "timestamp": "2026-10-03T18:40:13",
+    "hostname": "DESKTOP-UBE3S3C",
+    "time": "0.152"
+  },
+  "backend_health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true,
+    "scoring_version": "trajectory-v3",
+    "default_thresholds": {
+      "0": 0.15,
+      "1": 0.25,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5
+    },
+    "basket_cooldown_seconds": 0.5,
+    "pose_model_present": true
+  },
+  "frontend_http_status": 200,
+  "android_device_tests_executed": false,
+  "pending_device_checks": [
+    "Camera permission/lifecycle",
+    "CameraX crop/rotation/mirror alignment",
+    "A54 inference latency and heat",
+    "MediaCodec recording and document export"
+  ],
+  "cleanup": [
+    {
+      "Original": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\.venv",
+      "Backup": "C:\\Users\\<user>\\Desktop\\SwishAI-recovery-20261004\\SwishAI-master\\BE\\.venv",
+      "Reason": "Obsolete Python 3.14 environment replaced by BE/.venv311; no active launch references.",
+      "Files": 4208,
+      "Bytes": 164399913,
+      "Deleted": true,
+      "ProtectedPaths": null
+    },
+    {
+      "Original": "C:\\Users\\<user>\\Desktop\\x06fu.6\\basketball-shot-analysis-main\\.venv-backup-20261003",
+      "Backup": "C:\\Users\\<user>\\Desktop\\SwishAI-recovery-20261004\\basketball-shot-analysis-main\\.venv-backup-20261003",
+      "Reason": "Obsolete environment backup replaced by the current .venv; no active launch references.",
+      "Files": 46964,
+      "Bytes": 2857795712,
+      "Deleted": true,
+      "ProtectedPaths": null
+    }
+  ]
+}

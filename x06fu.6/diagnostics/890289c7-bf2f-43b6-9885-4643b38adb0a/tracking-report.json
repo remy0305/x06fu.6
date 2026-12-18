@@ -1,0 +1,84 @@
+{
+  "raw_basket_frames": 4,
+  "tracked_basket_frames": 0,
+  "counts": {
+    "(0.77, 0.25)": {
+      "shots": 3,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 4.333333333333333,
+          "confidence": 0.8145732283592224
+        },
+        {
+          "type": "shot",
+          "seconds": 23.5,
+          "confidence": 0.7971734404563904
+        },
+        {
+          "type": "shot",
+          "seconds": 27.0,
+          "confidence": 0.8676345944404602
+        }
+      ]
+    },
+    "(0.6, 0.25)": {
+      "shots": 4,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 4.166666666666667,
+          "confidence": 0.6248438954353333
+        },
+        {
+          "type": "shot",
+          "seconds": 9.566666666666666,
+          "confidence": 0.7539290189743042
+        },
+        {
+          "type": "shot",
+          "seconds": 23.5,
+          "confidence": 0.7971734404563904
+        },
+        {
+          "type": "shot",
+          "seconds": 26.933333333333334,
+          "confidence": 0.6563567519187927
+        }
+      ]
+    },
+    "(0.5, 0.25)": {
+      "shots": 5,
+      "baskets": 0,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 4.166666666666667,
+          "confidence": 0.6248438954353333
+        },
+        {
+          "type": "shot",
+          "seconds": 8.766666666666667,
+          "confidence": 0.5007063150405884
+        },
+        {
+          "type": "shot",
+          "seconds": 18.766666666666666,
+          "confidence": 0.5276236534118652
+        },
+        {
+          "type": "shot",
+          "seconds": 23.5,
+          "confidence": 0.7971734404563904
+        },
+        {
+          "type": "shot",
+          "seconds": 26.933333333333334,
+          "confidence": 0.6563567519187927
+        }
+      ]
+    }
+  }
+}

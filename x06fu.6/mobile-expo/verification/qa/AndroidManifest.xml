@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.swishai.island.expo.qa" android:versionCode="1" android:versionName="0.1">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36" />
+    <application android:label="SwishAI device checks" android:testOnly="true" android:allowBackup="false" />
+    <instrumentation android:name="com.swishai.qa.ExpoDeviceChecks" android:targetPackage="com.swishai.island.expo" android:functionalTest="true" />
+</manifest>

@@ -1,0 +1,49 @@
+{
+  "source": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\diagnostics\\ec4b4427-981e-4215-98b5-b4f19a941ef2\\input.mp4",
+  "modes": {
+    "full_tracking": {
+      "status": "completed",
+      "progress": 1260,
+      "total": 1260,
+      "percentage": 100,
+      "stats": {
+        "shots": 8,
+        "baskets": 3,
+        "accuracy": 37.5
+      },
+      "elapsed_seconds": 144.44,
+      "analysis_fps": 8.72,
+      "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\cc02a78b-33aa-41e0-9a1f-1e155de8bca3_processed.mp4",
+      "output_frames": 1410,
+      "output_fps": 30.0
+    }
+  },
+  "health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true,
+    "scoring_version": "trajectory-v2",
+    "default_thresholds": {
+      "0": 0.6,
+      "1": 0.25,
+      "2": 0.7,
+      "3": 0.7,
+      "4": 0.5
+    },
+    "basket_cooldown_seconds": 0.5
+  },
+  "model": {
+    "names": {
+      "0": "Ball",
+      "1": "Ball in Basket",
+      "2": "Player",
+      "3": "Basket",
+      "4": "Player Shooting"
+    },
+    "parameters": 2590815,
+    "bytes": 5484570,
+    "yaml": "yolo11n.yaml"
+  },
+  "invalid_video_rejected": true
+}

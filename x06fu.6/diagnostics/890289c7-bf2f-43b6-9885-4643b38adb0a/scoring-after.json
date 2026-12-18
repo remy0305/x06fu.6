@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "shots": 5,
+    "baskets": 1,
+    "accuracy": 20.0
+  },
+  "events": [
+    {
+      "seconds": 4.133,
+      "shots": 1,
+      "baskets": 0
+    },
+    {
+      "seconds": 8.767,
+      "shots": 2,
+      "baskets": 0
+    },
+    {
+      "seconds": 10.733,
+      "shots": 2,
+      "baskets": 1
+    },
+    {
+      "seconds": 18.767,
+      "shots": 3,
+      "baskets": 1
+    },
+    {
+      "seconds": 23.5,
+      "shots": 4,
+      "baskets": 1
+    },
+    {
+      "seconds": 26.933,
+      "shots": 5,
+      "baskets": 1
+    }
+  ]
+}

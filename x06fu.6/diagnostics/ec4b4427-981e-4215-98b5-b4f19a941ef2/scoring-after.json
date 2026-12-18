@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "shots": 8,
+    "baskets": 3,
+    "accuracy": 37.5
+  },
+  "events": [
+    {
+      "seconds": 0.267,
+      "shots": 1,
+      "baskets": 0
+    },
+    {
+      "seconds": 1.8,
+      "shots": 1,
+      "baskets": 1
+    },
+    {
+      "seconds": 9.733,
+      "shots": 2,
+      "baskets": 1
+    },
+    {
+      "seconds": 12.8,
+      "shots": 3,
+      "baskets": 1
+    },
+    {
+      "seconds": 17.467,
+      "shots": 4,
+      "baskets": 1
+    },
+    {
+      "seconds": 18.333,
+      "shots": 4,
+      "baskets": 2
+    },
+    {
+      "seconds": 22.333,
+      "shots": 5,
+      "baskets": 2
+    },
+    {
+      "seconds": 23.5,
+      "shots": 5,
+      "baskets": 3
+    },
+    {
+      "seconds": 26.733,
+      "shots": 6,
+      "baskets": 3
+    },
+    {
+      "seconds": 34.167,
+      "shots": 7,
+      "baskets": 3
+    },
+    {
+      "seconds": 39.767,
+      "shots": 8,
+      "baskets": 3
+    }
+  ]
+}

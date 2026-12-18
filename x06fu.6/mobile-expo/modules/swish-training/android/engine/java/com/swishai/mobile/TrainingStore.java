@@ -1,0 +1,105 @@
+package com.swishai.mobile;
+
+import android.content.*;
+import android.database.Cursor;
+import android.database.sqlite.*;
+import java.io.File;
+import java.time.*;
+import java.util.*;
+
+/** Local training data and its private video files share one lifecycle. */
+public final class TrainingStore extends SQLiteOpenHelper {
+    public static final long RETENTION_MS=30L*24*60*60*1000;
+    public record Player(long id,String name) { @Override public String toString(){return name;} }
+    private final File videoDirectory;
+    public TrainingStore(Context context){this(context,"training.db");}
+    TrainingStore(Context context,String name){super(context,name,null,3);videoDirectory=new File(context.getFilesDir(),name.equals("training.db")?"training-videos":"test-"+name);}
+    @Override public void onConfigure(SQLiteDatabase db){db.setForeignKeyConstraintsEnabled(true);}
+    @Override public void onCreate(SQLiteDatabase db){
+        db.execSQL("CREATE TABLE players (id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT NOT NULL UNIQUE)");
+        db.execSQL("CREATE TABLE sessions (id INTEGER PRIMARY KEY AUTOINCREMENT,player_id INTEGER NOT NULL REFERENCES players(id),started_at INTEGER NOT NULL,ended_at INTEGER NOT NULL,day TEXT NOT NULL,shots INTEGER NOT NULL DEFAULT 0 CHECK(shots>=0),made INTEGER NOT NULL DEFAULT 0 CHECK(made>=0 AND made<=shots),state TEXT NOT NULL CHECK(state IN ('active','saved','interrupted')))");
+        db.execSQL("CREATE INDEX sessions_player_day ON sessions(player_id,day)");addDetails(db);addShotPoints(db);
+    }
+    private void addDetails(SQLiteDatabase db){
+        for(String column:new String[]{"title TEXT NOT NULL DEFAULT '投籃訓練'","note TEXT NOT NULL DEFAULT ''","duration_ms INTEGER NOT NULL DEFAULT 0","goal_shots INTEGER NOT NULL DEFAULT 0","goal_made INTEGER NOT NULL DEFAULT 0","goal_seconds INTEGER NOT NULL DEFAULT 0","goal_all INTEGER NOT NULL DEFAULT 1","reached_ms INTEGER NOT NULL DEFAULT -1","before_shots INTEGER NOT NULL DEFAULT 0","before_made INTEGER NOT NULL DEFAULT 0","video TEXT NOT NULL DEFAULT ''","deleted_at INTEGER NOT NULL DEFAULT 0","edited INTEGER NOT NULL DEFAULT 0"})db.execSQL("ALTER TABLE sessions ADD COLUMN "+column);
+    }
+    private void addShotPoints(SQLiteDatabase db){db.execSQL("CREATE TABLE shot_points (session_id INTEGER NOT NULL REFERENCES sessions(id) ON DELETE CASCADE,shot_id INTEGER NOT NULL,x REAL,y REAL,outcome TEXT NOT NULL,reason TEXT NOT NULL,PRIMARY KEY(session_id,shot_id))");}
+    @Override public void onUpgrade(SQLiteDatabase db,int oldVersion,int newVersion){if(oldVersion==1)addDetails(db);if(oldVersion<3)addShotPoints(db);}
+    public synchronized void saveShotPoints(long sessionId,List<CourtShotTracker.ShotPoint> points){
+        SQLiteDatabase db=getWritableDatabase();db.beginTransaction();try{
+            db.delete("shot_points","session_id=?",new String[]{""+sessionId});
+            for(var p:points){ContentValues v=new ContentValues();v.put("session_id",sessionId);v.put("shot_id",p.shotId());v.put("x",p.x());v.put("y",p.y());v.put("outcome",p.outcome());v.put("reason",p.reason());db.insertOrThrow("shot_points",null,v);}
+            db.setTransactionSuccessful();
+        }finally{db.endTransaction();}
+    }
+    public synchronized List<CourtShotTracker.ShotPoint> shotPoints(long sessionId){
+        List<CourtShotTracker.ShotPoint> points=new ArrayList<>();
+        try(Cursor c=getReadableDatabase().rawQuery("SELECT shot_id,x,y,outcome,reason FROM shot_points WHERE session_id=? ORDER BY shot_id",new String[]{""+sessionId})){
+            while(c.moveToNext())points.add(new CourtShotTracker.ShotPoint(c.getInt(0),c.isNull(1)?null:c.getDouble(1),c.isNull(2)?null:c.getDouble(2),c.getString(3),c.getString(4)));
+        }return points;
+    }
+    public synchronized List<Player> players(){
+        List<Player> result=new ArrayList<>();try(Cursor c=getReadableDatabase().rawQuery("SELECT id,name FROM players ORDER BY id",null)){while(c.moveToNext())result.add(new Player(c.getLong(0),c.getString(1)));}return result;
+    }
+    private static String playerName(String raw){String name=raw.strip();if(name.isEmpty()||name.codePointCount(0,name.length())>30)throw new IllegalArgumentException("請輸入 1～30 字的姓名或暱稱");return name;}
+    public synchronized Player addPlayer(String raw){
+        String name=playerName(raw);ContentValues values=new ContentValues();values.put("name",name);
+        try{return new Player(getWritableDatabase().insertOrThrow("players",null,values),name);}catch(SQLiteConstraintException e){throw new IllegalArgumentException("這個姓名已存在，請加上暱稱區分",e);}
+    }
+    public synchronized void renamePlayer(long id,String raw){
+        ContentValues v=new ContentValues();v.put("name",playerName(raw));
+        try{getWritableDatabase().update("players",v,"id=?",new String[]{""+id});}catch(SQLiteConstraintException e){throw new IllegalArgumentException("這個姓名已存在",e);}
+    }
+    public synchronized long start(long playerId,long now,ZoneId zone){return start(playerId,now,zone,new TrainingGoal(0,0,0,true));}
+    public synchronized long start(long playerId,long now,ZoneId zone,TrainingGoal goal){
+        ContentValues v=new ContentValues();v.put("player_id",playerId);v.put("started_at",now);v.put("ended_at",now);v.put("day",Instant.ofEpochMilli(now).atZone(zone).toLocalDate().toString());v.put("state","active");
+        v.put("goal_shots",goal.shots());v.put("goal_made",goal.made());v.put("goal_seconds",goal.seconds());v.put("goal_all",goal.all()?1:0);
+        return getWritableDatabase().insertOrThrow("sessions",null,v);
+    }
+    public synchronized void update(long id,int shots,int made,long now){update(id,shots,made,now,null);}
+    public synchronized void update(long id,int shots,int made,long now,TrainingProgress progress,List<CourtShotTracker.ShotPoint> points){
+        SQLiteDatabase db=getWritableDatabase();db.beginTransaction();
+        try{update(id,shots,made,now,progress);if(points!=null)saveShotPoints(id,points);db.setTransactionSuccessful();}finally{db.endTransaction();}
+    }
+    public synchronized void update(long id,int shots,int made,long now,TrainingProgress progress){
+        if(shots<0||made<0||made>shots)throw new IllegalArgumentException("無效的投籃統計");
+        ContentValues v=new ContentValues();v.put("shots",shots);v.put("made",made);v.put("ended_at",now);
+        if(progress!=null){v.put("duration_ms",progress.elapsed(android.os.SystemClock.elapsedRealtime()));v.put("reached_ms",progress.reachedMs());v.put("before_shots",progress.beforeShots());v.put("before_made",progress.beforeMade());}
+        getWritableDatabase().update("sessions",v,"id=? AND state='active'",new String[]{""+id});
+    }
+    public synchronized void finish(long id,boolean save,long now){
+        if(save){ContentValues v=new ContentValues();v.put("state","saved");v.put("ended_at",now);getWritableDatabase().update("sessions",v,"id=? AND state='active'",new String[]{""+id});}
+        else trash(id,now);
+    }
+    public synchronized void recoverInterrupted(){getWritableDatabase().execSQL("UPDATE sessions SET state='interrupted' WHERE state='active'");}
+    private static final String COLUMNS="id,player_id,started_at,ended_at,day,shots,made,state,title,note,duration_ms,goal_shots,goal_made,goal_seconds,goal_all,reached_ms,before_shots,before_made,video,deleted_at,edited";
+    private TrainingStats.Result read(Cursor c){return new TrainingStats.Result(c.getLong(0),c.getLong(1),c.getLong(2),c.getLong(3),c.getString(4),c.getInt(5),c.getInt(6),c.getString(7),c.getString(8),c.getString(9),c.getLong(10),new TrainingGoal(c.getInt(11),c.getInt(12),c.getInt(13),c.getInt(14)!=0),c.getLong(15),c.getInt(16),c.getInt(17),c.getString(18),c.getLong(19),c.getInt(20)!=0);}
+    public synchronized List<TrainingStats.Result> results(long playerId){return query("player_id=? AND deleted_at=0",new String[]{""+playerId});}
+    public synchronized List<TrainingStats.Result> trash(){return query("deleted_at>0",null);}
+    private List<TrainingStats.Result> query(String where,String[] args){
+        List<TrainingStats.Result> result=new ArrayList<>();try(Cursor c=getReadableDatabase().rawQuery("SELECT "+COLUMNS+" FROM sessions WHERE "+where+" ORDER BY day DESC,started_at DESC,id DESC",args)){while(c.moveToNext())result.add(read(c));}return result;
+    }
+    public synchronized TrainingStats.Result get(long id){var rows=query("id=?",new String[]{""+id});if(rows.isEmpty())throw new IllegalArgumentException("找不到紀錄");return rows.get(0);}
+    public synchronized void edit(long id,long playerId,String date,String title,String note,int shots,int made,long durationMs){
+        LocalDate.parse(date);if(title.strip().isEmpty()||title.length()>80||note.length()>2000)throw new IllegalArgumentException("訓練名稱限 1～80 字，備註最多 2000 字");
+        if(shots<0||made<0||made>shots||durationMs<0||durationMs>7L*86400*1000)throw new IllegalArgumentException("進球不可大於出手，時間與球數不可為負數");
+        ContentValues v=new ContentValues();v.put("player_id",playerId);v.put("day",date);v.put("title",title.strip());v.put("note",note);v.put("shots",shots);v.put("made",made);v.put("duration_ms",durationMs);v.put("edited",1);
+        if(getWritableDatabase().update("sessions",v,"id=? AND deleted_at=0 AND state!='active'",new String[]{""+id})!=1)throw new IllegalArgumentException("這筆紀錄目前無法編輯");
+    }
+    public synchronized void trash(long id,long now){ContentValues v=new ContentValues();v.put("deleted_at",now);v.put("state","saved");getWritableDatabase().update("sessions",v,"id=? AND deleted_at=0",new String[]{""+id});}
+    public synchronized void restore(long id,long now){
+        var r=get(id);if(r.deletedAt()<=0||now-r.deletedAt()>=RETENTION_MS)throw new IllegalArgumentException("紀錄已過 30 天還原期限");
+        ContentValues v=new ContentValues();v.put("deleted_at",0);getWritableDatabase().update("sessions",v,"id=?",new String[]{""+id});
+    }
+    public synchronized void purgeExpired(long now){
+        for(var r:trash())if(now-r.deletedAt()>=RETENTION_MS){File file=videoFile(r.video());if(file==null||!file.exists()||file.delete())getWritableDatabase().delete("sessions","id=? AND deleted_at=?",new String[]{""+r.id(),""+r.deletedAt()});}
+    }
+    public File videoFile(String name){
+        if(name==null||name.isEmpty())return null;
+        if(!name.matches("training-[0-9]+\\.mp4"))throw new IllegalArgumentException("無效的影片路徑");return new File(videoDirectory,name);
+    }
+    public synchronized File prepareVideo(long id){
+        if(!videoDirectory.isDirectory()&&!videoDirectory.mkdirs())throw new IllegalStateException("無法建立影片資料夾");
+        String name="training-"+id+".mp4";ContentValues v=new ContentValues();v.put("video",name);getWritableDatabase().update("sessions",v,"id=? AND state='active'",new String[]{""+id});return videoFile(name);
+    }
+}

@@ -1,0 +1,59 @@
+{
+  "source": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\diagnostics\\f04481b3-1f7d-4f94-9a44-58ff27153af9\\input.mp4",
+  "prefix_frames": 240,
+  "source_fps": 30.0,
+  "checks": {
+    "invalid_options_rejected": true,
+    "duplicate_analysis_rejected": true,
+    "live_preview_jpeg": true,
+    "first_miss_not_scored": true,
+    "records_download": true,
+    "h264_and_source_playback_speed": true,
+    "switches_left_hand_and_stop": true
+  },
+  "health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true,
+    "scoring_version": "trajectory-v4-debug",
+    "default_thresholds": {
+      "0": 0.15,
+      "1": 0.25,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5
+    },
+    "basket_cooldown_seconds": 0.5,
+    "pose_model_present": true
+  },
+  "status": {
+    "status": "completed",
+    "progress": 240,
+    "total": 240,
+    "percentage": 100,
+    "stats": {
+      "shots": 1,
+      "baskets": 0,
+      "accuracy": 0.0
+    },
+    "analysis_state": "無法判定",
+    "shot_records": [
+      {
+        "shot": 1,
+        "time_seconds": 0.867,
+        "source": "YOLO 投籃動作或確認穿框",
+        "result": "無法判定",
+        "release_time": 0.5,
+        "elbow_angle": 87.59,
+        "forearm_elevation_2d": 75.27,
+        "initial_ball_angle_2d": null,
+        "release_method": "球與手腕連續分離"
+      }
+    ]
+  },
+  "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\4daae725-3c71-4f0a-8bfd-04b994176ee9_processed.mp4",
+  "output_frames": 390,
+  "output_fps": 30.0,
+  "codec": "h264"
+}

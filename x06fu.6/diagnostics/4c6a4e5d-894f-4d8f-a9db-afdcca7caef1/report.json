@@ -1,0 +1,130 @@
+{
+  "frames": 240,
+  "fps": 30.0,
+  "maxima": {
+    "0": {
+      "confidence": 0.7824169397354126,
+      "frame": 89,
+      "seconds": 2.966666666666667
+    },
+    "1": {
+      "confidence": 0.41355183720588684,
+      "frame": 108,
+      "seconds": 3.6
+    },
+    "2": {
+      "confidence": 0.8782516121864319,
+      "frame": 69,
+      "seconds": 2.3
+    },
+    "3": {
+      "confidence": 0.747902512550354,
+      "frame": 119,
+      "seconds": 3.966666666666667
+    },
+    "4": {
+      "confidence": 0.773681104183197,
+      "frame": 80,
+      "seconds": 2.6666666666666665
+    }
+  },
+  "elapsed": 38.068480899999486,
+  "raw_counts": {
+    "(0.77, 0.25)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.667,
+          "confidence": 0.773681104183197
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    },
+    "(0.6, 0.25)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.567,
+          "confidence": 0.6090635061264038
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    },
+    "(0.5, 0.25)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.567,
+          "confidence": 0.6090635061264038
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    },
+    "(0.4, 0.25)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.533,
+          "confidence": 0.4776305556297302
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    },
+    "(0.5, 0.15)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.567,
+          "confidence": 0.6090635061264038
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    },
+    "(0.5, 0.1)": {
+      "shots": 1,
+      "baskets": 1,
+      "events": [
+        {
+          "type": "shot",
+          "seconds": 2.567,
+          "confidence": 0.6090635061264038
+        },
+        {
+          "type": "basket",
+          "seconds": 3.6,
+          "confidence": 0.41355183720588684
+        }
+      ]
+    }
+  }
+}

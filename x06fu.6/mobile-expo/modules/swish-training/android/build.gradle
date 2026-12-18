@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.library'
+    id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.swishtraining'
+version = '0.1.0'
+
+// Snapshot made by npm run sync:android; included in cloud build archives as well.
+def original = file('engine')
+android {
+    namespace 'com.swishai.mobile'
+    defaultConfig { minSdk 26 }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        coreLibraryDesugaringEnabled true
+    }
+    sourceSets.main {
+        java.srcDirs += [new File(original, 'java')]
+        res.srcDirs += [new File(original, 'res')]
+        assets.srcDirs += [new File(original, 'assets')]
+        jniLibs.srcDirs += [new File(original, 'jniLibs')]
+    }
+    androidResources { noCompress 'onnx', 'task' }
+}
+
+dependencies {
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.camera:camera-core:1.4.1'
+    implementation 'androidx.camera:camera-camera2:1.4.1'
+    implementation 'androidx.camera:camera-lifecycle:1.4.1'
+    implementation 'androidx.camera:camera-view:1.4.1'
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.23.2'
+    implementation 'com.google.mediapipe:tasks-vision:0.10.26.1'
+}

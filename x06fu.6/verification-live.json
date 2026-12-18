@@ -1,0 +1,30 @@
+{
+  "frontend_http": 200,
+  "proxied_health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true,
+    "scoring_version": "trajectory-v1",
+    "default_thresholds": {
+      "0": 0.6,
+      "1": 0.25,
+      "2": 0.7,
+      "3": 0.7,
+      "4": 0.5
+    },
+    "basket_cooldown_seconds": 0.5
+  },
+  "custom_threshold_start": 200,
+  "stop_status": {
+    "status": "stopped",
+    "progress": 1,
+    "total": 403,
+    "percentage": 0,
+    "stats": {
+      "shots": 0,
+      "baskets": 0,
+      "accuracy": 0.0
+    }
+  }
+}

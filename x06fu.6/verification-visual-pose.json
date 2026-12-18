@@ -1,0 +1,74 @@
+{
+  "source": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\diagnostics\\890289c7-bf2f-43b6-9885-4643b38adb0a\\input.mp4",
+  "modes": {
+    "full_tracking": {
+      "status": "completed",
+      "progress": 450,
+      "total": 450,
+      "percentage": 100,
+      "stats": {
+        "shots": 2,
+        "baskets": 1,
+        "accuracy": 50.0
+      },
+      "analysis_state": "正常偵測",
+      "shot_records": [
+        {
+          "shot": 1,
+          "time_seconds": 4.133,
+          "source": "YOLO 投籃動作或確認穿框",
+          "result": "無法判定",
+          "release_time": 4.333,
+          "elbow_angle": 169.52,
+          "forearm_elevation_2d": 65.62,
+          "initial_ball_angle_2d": 51.59,
+          "release_method": "球與手腕連續分離"
+        },
+        {
+          "shot": 2,
+          "time_seconds": 8.767,
+          "source": "YOLO 投籃動作或確認穿框",
+          "result": "確認進球",
+          "release_time": null,
+          "elbow_angle": null,
+          "forearm_elevation_2d": null,
+          "initial_ball_angle_2d": null
+        }
+      ],
+      "elapsed_seconds": 137.1,
+      "analysis_fps": 3.28,
+      "output": "C:\\Users\\<user>\\Desktop\\x06fu.6\\SwishAI-master\\BE\\processed\\811a4ebd-8c9e-48a3-b4a8-0f0cb2ce92ec_processed.mp4",
+      "output_frames": 600,
+      "output_fps": 30.0
+    }
+  },
+  "health": {
+    "server": "running",
+    "model_file_present": true,
+    "model_loaded": true,
+    "analysis_ready": true,
+    "scoring_version": "trajectory-v3",
+    "default_thresholds": {
+      "0": 0.6,
+      "1": 0.25,
+      "2": 0.7,
+      "3": 0.7,
+      "4": 0.5
+    },
+    "basket_cooldown_seconds": 0.5,
+    "pose_model_present": true
+  },
+  "model": {
+    "names": {
+      "0": "Ball",
+      "1": "Ball in Basket",
+      "2": "Player",
+      "3": "Basket",
+      "4": "Player Shooting"
+    },
+    "parameters": 2590815,
+    "bytes": 5484570,
+    "yaml": "yolo11n.yaml"
+  },
+  "invalid_video_rejected": true
+}
